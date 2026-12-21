@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دليل مذاكرة الأدب</title>
+<meta name="claude:search" content="A bilingual Arabic and English study guide for a university Fiction literature course. Each unit has key terms, diagrams, character tables, excerpt analysis, model essays and practice questions: multiple choice, fill in the blanks and one-line short answers. Covers Beloved, The Old Man and the Sea, The Open Window, The Three Sillies and The Wolf and the Lamb.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Spectral:ital,wght@0,500;0,600;1,500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf5);--mut:light-dark(#5b5866,#a6a5b8);--ac:light-dark(#1d2bd8,#8f99ff);--band:light-dark(#1d2bd8,#151a5c);--ln:light-dark(#e3e3ea,#272a3d);--pn:light-dark(#f4f5fb,#151726);--ok:light-dark(#0a7a3f,#4fd48a);--bad:light-dark(#c0262d,#ff7f84);--hi:light-dark(#fff1bf,#3b3414)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+.en{font-family:Spectral,Georgia,serif;direction:ltr;text-align:left;unicode-bidi:isolate;display:block;line-height:1.5}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+h2,h3{line-height:1.25;margin:0}
+.scroll{overflow-x:auto}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:#fff;padding:28px 0 30px}
+header h1{font-size:clamp(32px,8vw,48px);line-height:1.05;margin:0}
+header .en{color:#dfe2ff;font-size:19px;margin-top:6px;text-align:right;direction:rtl}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:22px}
+.map div{background:rgba(255,255,255,.12);border-radius:14px;padding:12px 14px}
+.map b{display:block;font-family:Spectral,serif;font-size:19px;direction:ltr;text-align:left}
+.map span{font-size:15px;color:#e6e8ff;display:block}
+.map .key{background:#fff;color:#14110f}
+.map .key span{color:#3b3a45}
+</style>
+<header>
+<div class="wrap">
+<h1>دليل مذاكرة الأدب</h1>
+<span class="en">Fiction · 340 ENG-3</span>
+<div class="map" id="map"></div>
+</div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--ln)}
+nav .scroll{display:flex;gap:8px;padding:10px 16px;max-width:900px;margin:0 auto}
+nav a{flex:none;text-decoration:none;color:var(--ink);border:1px solid var(--ln);border-radius:99px;padding:8px 14px;font-size:15px;min-height:44px;display:flex;align-items:center;gap:6px}
+nav a.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+nav a .d{color:var(--ok);font-weight:700}
+nav a.on .d{color:#fff}
+</style>
+<nav><div class="scroll" id="nav"></div></nav>
+
+<style>
+main{padding:24px 0 60px}
+section{margin:0 0 34px}
+section>h3{font-size:22px;margin-bottom:12px}
+.lead h2{font-size:clamp(28px,7vw,40px);font-family:Spectral,serif;direction:ltr;text-align:left}
+.lead p{color:var(--mut);margin:6px 0 0}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:99px;padding:1px 10px}
+.t-m{background:var(--bad);color:#fff}.t-u{background:var(--ac);color:#fff}.t-s{background:var(--ln);color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{background:var(--pn);border-radius:14px;padding:14px 16px}
+.card .en{font-size:20px;font-weight:600}
+.card .tr{font-weight:700;color:var(--ac)}
+.card p{margin:4px 0 8px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th{text-align:start;font-size:14px;color:var(--mut);font-weight:600;padding:6px 8px;border-bottom:2px solid var(--ln)}
+td{padding:9px 8px;border-bottom:1px solid var(--ln);vertical-align:top}
+td.en,th.en{display:table-cell}td.en{font-weight:600}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{position:relative;padding:8px 44px 8px 0;border-right:2px solid var(--ln);margin-right:15px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;right:-16px;top:8px;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;font-size:14px;font-weight:700;display:grid;place-items:center}
+.steps li.hot::before{background:var(--bad)}
+.steps h4{margin:14px 0 4px;font-size:17px}
+.trap{background:var(--hi);border-radius:14px;padding:14px 16px}
+.trap ul{margin:6px 0 0;padding-right:20px}
+.bars div{margin:8px 0}
+.bars i{display:block;height:26px;border-radius:6px;background:var(--ac)}
+.chain{display:flex;flex-wrap:wrap;gap:8px;direction:ltr}
+.chain div{flex:1 1 150px;background:var(--pn);border-radius:12px;padding:10px 12px;border-top:4px solid var(--ac)}
+.chain b{font-family:Spectral,serif;font-size:18px;display:block}
+.chain span{display:block;direction:rtl;text-align:right;font-size:15px}
+svg text{font-family:Spectral,serif;fill:currentColor}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--ln)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mut);font-size:13px;font-family:"IBM Plex Sans Arabic",sans-serif}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<main><div class="wrap" id="app"></div></main>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{border:1px solid var(--ln);background:var(--bg);border-radius:99px;padding:8px 16px;min-height:44px}
+.tabs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.q{border:1px solid var(--ln);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.q .en.qq{font-size:18px;margin-bottom:10px}
+.opts{display:grid;gap:8px}
+.opts button{direction:ltr;text-align:left;font-family:Spectral,serif;font-size:17px;border:1px solid var(--ln);background:var(--bg);border-radius:10px;padding:10px 12px;min-height:44px}
+.opts button.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}
+.opts button.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,transparent)}
+.why{margin-top:8px;font-size:16px}
+.why b.ok{color:var(--ok)}.why b.no{color:var(--bad)}
+.fib .en{font-size:18px}
+.fib input{font:16px Spectral,serif;width:9em;max-width:100%;border:0;border-bottom:2px solid var(--ac);background:transparent;color:var(--ink);padding:2px 4px;text-align:center}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.btn{border:0;background:var(--ac);color:#fff;border-radius:10px;padding:8px 16px;min-height:44px}
+.btn.ghost{background:var(--pn);color:var(--ink)}
+.ans{margin-top:10px;padding:10px 12px;background:var(--pn);border-radius:10px}
+.quote{font-family:Spectral,serif;font-style:italic;font-size:21px;direction:ltr;text-align:left;margin:0 0 4px;line-height:1.4}
+.who{font-size:15px;color:var(--mut)}
+.an ul{margin:8px 0;padding-right:20px}
+.model{direction:ltr;text-align:left;font-family:Spectral,serif;font-size:17px;line-height:1.6}
+.model p{margin:0 0 6px}
+.score{font-weight:700;color:var(--ac)}
+.done{display:flex;justify-content:center;margin-top:30px}
+.home li{margin:6px 0}
+.home a{color:var(--ac);font-weight:700}
+</style>
+
+<script>
+{
+const T={m:["t-m","احفظ"],u:["t-u","افهم"],s:["t-s","اقرأ بس"]};
+const tag=k=>`<span class="tag ${T[k][0]}">${T[k][1]}</span>`;
+
+/* ---------- DATA ---------- */
+const U=[
+{id:"beloved",chip:"Beloved",en:"Beloved — Toni Morrison",pri:"m",
+sum:["رواية عن أم كانت عبدة وهربت، وقتلت بنتها عشان ما ترجع للعبودية.","أهم وحدة: منها أسئلة التحليل والمقالي، غير الاختيار والفراغات."],
+blocks:[
+["tbl","معلومات لازم تحفظها",["",""],"ae",[
+["الكاتبة","Toni Morrison"],["اسمها الحقيقي","Chloe Anthony Wofford"],["أول رواية لها","The Bluest Eye (1970)"],["سنة الرواية","1987"],["الجوائز","Pulitzer Prize · Nobel Prize 1993"],["ميزتها","First African American woman to win the Nobel"],["نوع العمل","Novel"],["المكان","Cincinnati, Ohio · 124 Bluestone Road"],["زمن الحاضر","1873"],["المزرعة القديمة","Sweet Home, Kentucky"],["البطلة","Sethe"],["الذروة","The women exorcise Beloved"],["أول جملة","“124 was spiteful.”"]]],
+["tbl","الشخصيات",["Character","مين هو"],"ea",[
+["Sethe","البطلة. أم هربت من العبودية، وقتلت بنتها الكبيرة عشان ما ترجع عبدة."],
+["Denver","بنتها الصغيرة. كانت وحيدة وخايفة، بعدين طلعت تطلب مساعدة الناس. ترمز للأمل."],
+["Beloved","البنت المقتولة، رجعت بجسم بنت شابة. ترمز لجرح العبودية والماضي اللي ما يموت."],
+["Paul D","رجّال من مزرعة سويت هوم. قفل ذكرياته في قلبه، كأن قلبه علبة تبغ."],
+["Baby Suggs","أم زوجها. كانت تعظ الناس في مكان اسمه الساحة، وتعلّمهم يحبون نفسهم."],
+["Halle","زوجها. شاف اللي صار لها في الحظيرة وانهار وجن."],
+["Schoolteacher","الشرير. يعامل العبيد كأنهم حيوانات يقيسها. يرمز لقسوة العبودية الباردة."],
+["Stamp Paid","يساعد العبيد يهربون. عبّر بسيث النهر."],
+["Mr. & Mrs. Garner","أصحاب مزرعة سويت هوم. عبودية طيبة بالظاهر، لكنها تبقى عبودية."],
+["Amy Denver","بنت بيضاء ساعدت سيث وولّدتها. سيث سمّت بنتها على اسمها."],
+["Lady Jones","معلّمة. ساعدت دنفر لما طلبت المساعدة."],
+["Ella","قادت النساء اللي طردوا بيلوفد."]]],
+["steps","القصة بالترتيب",[
+{t:"الماضي: مزرعة سويت هوم",i:["سيث تنباع لعائلة غارنر وعمرها ١٣ سنة، وتتزوج هالي.","يموت السيد غارنر، ويجي المدرّس، ويصير الوضع أقسى.","يحاولون يهربون. يقتلون سيكسو ويمسكون بول دي.","أولاد أخو المدرّس يسرقون حليب سيث، وهالي يشوف ويجن. يجلدونها، وجرحها في ظهرها شكله شجرة.","تهرب. البنت إيمي تساعدها وتولد دنفر في قارب، وستامب بيد يعبّرها النهر.","بعد ٢٨ يوم يجي المدرّس ياخذهم. سيث تقتل بنتها الكبيرة، وتكتب على قبرها: محبوبة."]},
+{t:"الحاضر: سنة ١٨٧٣",i:["بول دي يوصل البيت ١٢٤ ويطرد الشبح.","تظهر بنت غريبة اسمها بيلوفد.","بول دي يعرف بقصة القتل ويطلع من البيت.","بيلوفد تسيطر على سيث وتستهلكها.","دنفر تطلع من البيت لأول مرة من ١٢ سنة وتطلب مساعدة.","*الذروة: النساء يتجمعون ويطردون بيلوفد، فتختفي.","بول دي يرجع ويقول لسيث إنها هي أغلى شي عندها."]}]],
+["tbl","المواضيع",["Theme","الفكرة"],"ea",[
+["The haunting legacy of slavery","العبودية ما تنتهي بالحرية. أثرها يبقى في النفس."],
+["Motherhood under oppression","حب الأم تحت العبودية يوصلها لقرار مستحيل."],
+["Memory and “rememory”","الذكرى قوية لدرجة إنها كأنها شي حي موجود."],
+["Identity","الشخصيات تحاول ترجع إنسانيتها بعد ما عاملوهم كأنهم أملاك."],
+["Community","المجتمع خذل سيث أول، وبعدين أنقذها."],
+["Freedom","الحرية الحقيقية حرية النفس، مو بس الجسم."]]],
+["tbl","الرموز",["Symbol","معناه"],"ea",[
+["124","البيت المسكون: الذنب والألم المدفون."],["The tree scar","جرح ظهرها: جروح العبودية اللي ما تروح."],["The tobacco tin","قلب بول دي المقفول على ذكرياته."],["Beloved","الماضي اللي يرجع ولازم نواجهه."]]],
+["p","طريقة السرد",["القصة مو بالترتيب. تنقل بين الحاضر والماضي بذكريات متقطعة.","نفس الحدث ينحكى أكثر من مرة، وكل مرة نعرف شي زيادة.","ليش؟ لأن الصدمة تخلي الذاكرة متقطعة كذا."],["Non-linear · flashbacks · two time planes"]]
+],
+an:[
+["124 was spiteful. Full of a baby's venom.","Opening line, p. 3",["البيت كأنه إنسان حي وغاضب، وهذا تشخيص.","كلمة السم تعني إن غضب الشبح مؤذي، مو بس حزين.","الفكرة: الألم المدفون يسمم الحياة."],["This is the opening line of the novel.","Morrison personifies the house as a living, angry thing.","The word “venom” shows that the ghost's rage is poisonous.","It connects to the theme of the haunting legacy of slavery."]],
+["They were a twosome, saying ‘Your daddy’ and ‘Sweet Home’…","Denver, p. 25",["سيث وبيلوفد صاروا ثنائي، ودنفر برّا.","الذكريات المشتركة اللي المفروض لدنفر صارت لهم هم.","الفكرة: وحدة دنفر وحاجتها لأحد."],["This line describes Sethe and Beloved from Denver's view.","Their bond is close and it shuts Denver out.","Denver feels like an outsider in her own family.","It shows her loneliness and her need for connection."]],
+["“Is there a wedding?” … “You are one sweet child.”","Sethe and Mrs. Garner, p. 50",["سيث تسأل ببراءة إذا فيه عرس.","السيدة غارنر تضحك عليها وتعاملها كأنها طفلة.","الفكرة: العبودية حرمت العبيد حتى من الزواج."],["Sethe asks Mrs. Garner if there will be a wedding.","Mrs. Garner laughs and treats her like a child.","This shows that slavery denied enslaved people the right to marry.","It shows the dehumanizing paternalism of slavery."]],
+["Would it be all right? Would it be all right to go ahead and feel?","Sethe, p. 72",["سيث تبغى تحب بول دي، لكنها خايفة.","ماضيها خلّى المشاعر شي خطير عليها.","الفكرة: آثار العبودية النفسية."],["Sethe thinks about her new life with Paul D.","She wants to love and hope, but she is afraid.","Her past suffering makes feelings feel dangerous.","This shows the lasting psychological scars of slavery."]],
+["Me? Me?","Beloved, p. 283",["بيلوفد تطالب سيث تحطها قبل كل شي.","حاجتها للحب صارت أنانية ومدمرة.","الفكرة: الدين اللي تحس فيه سيث، والذنب."],["Beloved asks Sethe to put her first.","Her need for love becomes selfish and destructive.","It shows the guilt and the debt that Sethe feels.","The child sees the killing as abandonment."]],
+["It was not a story to pass on.","Narrator, p. 324",["عبارة لها معنيين: لا تتجاهلها، ولا تحكيها.","القصة مؤلمة لدرجة ما تنحكى، ومهمة لدرجة ما تنسى.","الفكرة: واجب التذكر."],["This line comes at the end of the novel.","“Pass on” has two meanings: to ignore and to tell others.","The story is too painful to tell but too important to forget.","It shows our duty to remember the history of slavery."]],
+["You your best thing, Sethe.","Paul D, the ending",["سيث تقول إن بيلوفد كانت أغلى شي عندها.","بول دي يرد: أنتِ أغلى شي.","الفكرة: الشفاء يبدأ لما الشخص يقدّر نفسه."],["Paul D says this to Sethe at the end of the novel.","Sethe has lost Beloved and wants to die.","Paul D tells her that she has value herself.","It shows hope, healing and self-worth."]]
+],
+es:[
+["Discuss the aptness of the title “Beloved”.",["The title Beloved is very suitable for the novel.","First, “Beloved” is the only word on the headstone of Sethe's dead baby daughter.","Second, Beloved is the name of the strange young woman who comes to 124. Most characters believe she is the dead daughter in a body.","Third, the title has a wider meaning. It stands for all the people lost to slavery, who were loved but forgotten.","In conclusion, the title is apt because it is personal, symbolic and historical at the same time."]],
+["How does Sethe's killing of her daughter reflect the theme of motherhood?",["Sethe kills her daughter because she does not want her to become a slave.","This act shows a mother's love under the extreme cruelty of slavery.","Slavery took away a mother's right to her own children, so Sethe faced an impossible choice.","In her act, love and destruction are mixed together.","The novel does not simply call Sethe a villain. It shows how slavery corrupted motherhood.","In conclusion, the killing is a tragic act of love, not an act of hate."]],
+["Discuss the climax of the novel “Beloved”.",["The climax comes when the women of the community, led by Ella, gather outside 124 to drive Beloved away.","At that moment Mr. Bodwin arrives. Sethe thinks he is Schoolteacher and runs at him with an ice pick.","In the confusion, Beloved disappears and never returns.","This moment ends Sethe's isolation. The community that once failed her now saves her.","In conclusion, the climax shows that healing comes through community."]],
+["Examine the narrative structure of “Beloved”.",["The narrative structure of Beloved is non-linear and fragmented.","The story moves between two time planes: the present in Cincinnati in 1873 and the past at Sweet Home in Kentucky.","The past comes through flashbacks, and the same event is told many times from different points of view.","Each time, the reader learns a little more.","This structure mirrors how trauma breaks memory. Morrison calls this “rememory”.","In conclusion, the structure itself shows that painful history cannot be told in a straight line."]]
+],
+mcq:[
+["What is the main setting of Beloved?",["Atlanta, Georgia","Cincinnati, Ohio","New Orleans, Louisiana","Baltimore, Maryland"],1,"الأحداث في سينسيناتي، ولاية أوهايو."],
+["Who is the protagonist of Beloved?",["Paul D","Denver","Sethe","Baby Suggs"],2,"البطلة هي سيث."],
+["What does the character Beloved mainly symbolize?",["Hope for a new start","The haunting legacy of slavery","The beauty of childhood","Family strength"],1,"بيلوفد ترمز لجرح العبودية اللي ما يموت."],
+["Who preaches self-love in the Clearing?",["Sethe","Stamp Paid","Baby Suggs","Ella"],2,"بيبي ساغز تعظ الناس في الساحة."],
+["What is the climax of the novel?",["Paul D leaves 124","The women exorcise Beloved","Sethe escapes Sweet Home","Baby Suggs dies"],1,"الذروة: النساء يطردون بيلوفد."],
+["What is “rememory”?",["Trying to forget","A memory so strong it seems to have a physical presence","A community party","Denver's imaginary friend"],1,"ذكرى قوية كأنها موجودة قدامك."],
+["Paul D's “tobacco tin” is a metaphor for:",["His money","His heart, where he locks his memories","A gift for Sethe","His freedom"],1,"علبة التبغ هي قلبه المقفول."],
+["Schoolteacher represents:",["Redemption","Cold, scientific dehumanization","Kind paternal care","Moral reason"],1,"المدرّس يمثل القسوة الباردة اللي تعامل الإنسان كحيوان."],
+["How does the narrative structure reflect the themes?",["Strict linear order","Fragmented flashbacks that mirror traumatic memory","One omniscient view only","It ignores the past"],1,"السرد متقطع مثل الذاكرة المصدومة."],
+["Who helps Sethe give birth to Denver?",["Lady Jones","Amy Denver","Ella","Mrs. Garner"],1,"إيمي دنفر ولّدتها، وعشان كذا سمّتها دنفر."],
+["What does the scar on Sethe's back represent?",["Her beauty","The lasting wounds of slavery","Her African roots","Her love for Halle"],1,"الجرح يرمز لجروح العبودية الدائمة."],
+["What happens to Beloved at the end?",["She marries","She disappears after the community acts","She kills Sethe","She becomes a teacher"],1,"تختفي بعد ما المجتمع يتدخل."]
+],
+fib:[
+["Toni Morrison won the Nobel Prize in ___.","1993","سنة الجائزة"],
+["Sethe lives in the house at 124 ___ Road.","Bluestone","اسم الشارع"],
+["The plantation in Kentucky is called ___.","Sweet Home","اسم المزرعة"],
+["Paul D keeps his memories in the tobacco ___ of his heart.","tin","علبة"],
+["Morrison's word for a memory that feels alive is ___.","rememory","الذكرى الحية"],
+["Sethe names her baby after Amy ___.","Denver","اسم البنت اللي ساعدتها"],
+["The women who exorcise Beloved are led by ___.","Ella","قائدة النساء"],
+["Morrison's first novel was The ___ Eye.","Bluest","أول رواية لها"],
+["The novel begins in the year ___.","1873","سنة البداية"],
+["Sethe's husband is ___.","Halle","زوجها"]
+],
+sa:[
+["Why did Sethe kill her daughter?","To save her from a life of slavery.","عشان تنقذها من العبودية."],
+["What happened to Halle?","He saw Sethe's milk being stolen and went mad.","شاف اللي صار لسيث وجن."],
+["Who owned Sweet Home?","The Garners.","عائلة غارنر."],
+["Why does the community avoid 124?","Because Sethe killed her daughter there.","لأن سيث قتلت بنتها هناك."],
+["What does Sethe's scar look like?","A tree.","شجرة."],
+["How did Paul D escape the chain gang?","Heavy rain flooded the camp and the men escaped.","المطر أغرق السجن وهربوا."],
+["Why did Sethe choose Halle?","He was kind and bought his mother's freedom.","كان طيب واشترى حرية أمه."],
+["Why is Paul D disgusted by Sethe's scar?","It reminds him of the violence he wants to forget.","يذكّره بالعنف اللي يبغى ينساه."]
+]},
+
+{id:"oldman",chip:"Old Man",en:"The Old Man and the Sea — Ernest Hemingway",pri:"m",
+sum:["قصة صياد كبير في السن يصطاد سمكة ضخمة، والقروش تاكلها وهو راجع.","منها أسئلة التحليل والمقالي، غير الاختيار والفراغات."],
+blocks:[
+["tbl","معلومات لازم تحفظها",["",""],"ae",[
+["الكاتب","Ernest Hemingway (1899–1961)"],["جيله","The Lost Generation"],["أسلوبه","Simple style · the Iceberg theory"],["سنة القصة","1952"],["نوع العمل","Novella"],["المكان","A Cuban fishing village · the Gulf Stream"],["البطل","Santiago"],["أيام بدون صيد","84"],["مدة المعركة","3 days"],["السمكة","A marlin, 18 feet long"],["الذروة","Santiago kills the marlin"],["الجملة المشهورة","“A man can be destroyed but not defeated.”"]]],
+["tbl","الشخصيات",["Character","مين هو"],"ea",[
+["Santiago","صياد كوبي كبير في السن، فقير وصبور، له ٨٤ يوم بدون صيد."],
+["Manolin","الولد اللي يحب سانتياغو. أهله نقلوه لقارب ثاني، لكنه يهتم فيه ويجيب له أكل."],
+["Martin","صاحب المقهى. يعطيهم أكل وشرب."],
+["Perico","يعطيه الجرايد. سانتياغو عطاه راس السمكة."],
+["Rogelio","يساعده في الشبكة."],
+["The marlin","سمكة ضخمة. خصم قوي وشريف، وسانتياغو يسميها أخوه."],
+["The sharks","تاكل السمكة. ترمز للدمار اللي ما له عقل."],
+["The fishermen","يشفقون عليه بالسر."]]],
+["steps","القصة بالترتيب",[
+{t:"قبل البحر",i:["سانتياغو له ٨٤ يوم ما صاد شي.","مانولين يساعده ويجيب له أكل، ويتكلمون عن البيسبول."]},
+{t:"المعركة: ٣ أيام",i:["في اليوم ٨٥ يبحر بعيد لين تيار الخليج.","الظهر تعلق سمكة ضخمة وتسحب القارب.","يلف الخيط على ظهره، ويده اليسار تتشنج.","السمكة تقفز، ويشوف حجمها وينصدم.","*في اليوم الثالث يقتلها بالحربة: هذي الذروة."]},
+{t:"الرجوع",i:["يربط السمكة في جنب القارب لأنها كبيرة.","القروش تهجم وتاخذ الحربة، فيربط السكين في المجداف.","يوصل وما بقى إلا الهيكل والراس والذيل.","الصيادين يقيسون الهيكل وينبهرون.","ينام ويحلم بالأسود، ومانولين جالس جنبه."]}]],
+["tbl","المواضيع",["Theme","الفكرة"],"ea",[
+["Perseverance","الصبر والإصرار رغم الصعوبة."],["Man vs. nature","الإنسان يواجه الطبيعة، بس يحترمها."],["Pride and honor","يبغى يثبت نفسه ويرجع كرامته."],["Isolation","الوحدة، في البحر وفي حياته."],["Life and death","دورة الفوز والخسارة والموت."],["Defeat and victory","خسر السمكة، لكن ما انهزم من داخله."]]],
+["tbl","الرموز",["Symbol","معناه"],"ea",[
+["The marlin","التحدي الأكبر والخصم الشريف."],["The sharks","الدمار اللي ياخذ تعبك."],["The sea","الحياة والموت. يشوفه أنثى: تحن وتقسى."],["The lions","الشباب والقوة والسلام."],["The skiff","حياته الضعيفة."]]],
+["tbl","أنواع الصراع",["Conflict","مثاله"],"ea",[
+["Man vs. nature","سانتياغو ضد السمكة والبحر."],["Man vs. self","ضد تعبه وشكّه في نفسه."],["Man vs. society","الناس يشوفونه فاشل بعد ٨٤ يوم."],["Man vs. death","جسمه يكبر ويضعف."],["Man vs. fate","القروش تاخذ تعبه وهو ما يقدر يسوي شي."]]]
+],
+an:[
+["He only dreamed of places now and of the lions on the beach.","p. 25",["ما عاد يحلم بالمعارك ولا بزوجته.","الأسود ترمز للشباب والقوة والسلام.","الفكرة: الوحدة، والراحة في الذكريات والطبيعة."],["This line shows what Santiago dreams about.","He no longer dreams of people or great events, only of lions.","The lions symbolize youth, strength and peace.","It shows his isolation and his comfort in memory and nature."]],
+["Then he felt the gentle touch and the line began to pay out.","p. 45",["أول لحظة تعلق فيها السمكة.","هنا يبدأ الصراع الأساسي.","السمكة قوية وهادية، يعني خصم يستاهل."],["This is the moment the marlin takes the bait.","It marks the start of the central conflict.","The fish moves slowly and strongly, so it is a worthy opponent.","The battle is about respect more than conquest."]],
+["Fish, I love you and respect you very much.","Santiago, p. 66",["يحب السمكة ويحترمها، وبنفس الوقت ناوي يقتلها.","هذا تناقض مقصود.","الفكرة: قانون الشرف عند همنغواي."],["Santiago speaks to the marlin.","He loves and respects the fish, but he will still kill it.","This paradox shows Hemingway's code of honor.","A man can admire his opponent in a fair fight."]],
+["The shark was not an accident.","p. 107",["القروش لحقت دم السمكة.","معركة ما فيها شرف، عكس معركة السمكة.","الفكرة: قوى مدمرة تاخذ تعبك."],["The first shark comes after the marlin's blood.","Unlike the marlin, the sharks fight in an ugly, unfair way.","They destroy Santiago's prize.","They symbolize mindless, destructive forces."]],
+["A man can be destroyed but not defeated.","Santiago, p. 103",["أشهر جملة في القصة.","الجسم ينكسر، لكن الروح ما تنهزم.","الهزيمة الحقيقية إنك تستسلم."],["This is the most famous line of the novella.","Santiago can lose his body and his prize.","But he is not defeated, because he never gives up.","It shows that the human spirit stays strong."]],
+["The old man was dreaming about the lions.","The ending, p. 127",["النهاية ترجع للبداية.","روحه سليمة رغم الخسارة.","الولد جنبه يعني الحكمة تنتقل للجيل الجاي."],["This is the last line of the novella.","The ending goes back to the lions from the beginning.","His spirit is still whole after his loss.","The boy beside him shows that wisdom passes to the next generation."]]
+],
+es:[
+["Santiago's experience is both a defeat and a victory. Explain.",["Santiago's journey is a defeat in material terms but a victory in spiritual terms.","It is a defeat because he returns with only the skeleton of the marlin. The sharks eat the fish, so he gets no money.","It is a victory because he hooks and kills the greatest fish of his life with skill and courage.","He never gives up, and he keeps his honor.","As he says, “a man can be destroyed but not defeated.”","In conclusion, he loses the fish but he wins respect, pride and the love of Manolin."]],
+["Examine the symbolism in “The Old Man and the Sea”.",["Hemingway uses many symbols in the novella.","The marlin is Santiago's greatest challenge and a worthy opponent.","The sharks are destruction. They take away what he worked for.","The sea is life and death. It gives and it takes.","The lions are youth, strength and peace.","The skiff is his small and fragile life.","In conclusion, these symbols show the struggle of man against nature and time."]],
+["Discuss the aptness of the title “The Old Man and the Sea”.",["The title is very apt.","“The Old Man” is Santiago. He stands for humanity: old and weak, but strong in spirit.","“The Sea” stands for nature. It is beautiful and cruel at the same time.","The story is about the relationship between them: struggle and respect.","The title is simple, like Hemingway's style.","In conclusion, the title sums up the whole story: one man against a great force."]],
+["Examine the conflicts in the novella.",["The novella has several conflicts.","Man vs. nature: Santiago fights the marlin for three days.","Man vs. self: he fights his pain, his tired body and his doubts.","Man vs. society: the village sees him as a failure after 84 days.","Man vs. death and fate: he grows old, and the sharks take his prize.","In conclusion, these conflicts show his strength and the dignity of the struggle."]]
+],
+mcq:[
+["What does the marlin most clearly symbolize?",["The cruelty of nature","A worthy opponent and noble conquest","The greed of man","Santiago's lost youth"],1,"السمكة خصم شريف يستاهل."],
+["Santiago's dreams of lions suggest:",["Fear of predators","A link to his youth, strength and a purer world","A wish to travel","Death"],1,"الأسود: الشباب والقوة."],
+["“A man can be destroyed but not defeated” means:",["Body is more important than mind","The body can break, but the spirit can stay unbroken","You always win if you try","Defeat is part of life"],1,"الجسم ينكسر، الروح لا."],
+["How does Hemingway describe the sea?",["Calm and predictable","Feminine: both loving and cruel","Only hostile","A symbol of heaven"],1,"البحر أنثى: تحن وتقسى."],
+["The sharks mainly symbolize:",["A new heroic challenge","Mindless forces that destroy hard-won gains","A new villain","Danger in the sea"],1,"القروش: دمار بدون عقل."],
+["Why do the fishermen measure the skeleton?",["To mock him","To recognize the greatness of his catch","To prove he lied","Out of science"],1,"اعتراف بعظمة صيده."],
+["The relationship between Santiago and Manolin shows:",["Comedy","Mentorship, legacy and loyalty","The young replacing the old","Romance"],1,"المعلّم والتلميذ."],
+["Hemingway's “Iceberg theory” means:",["Simple plot","Deep meaning hidden under a simple surface","Only action","A short story"],1,"القليل ظاهر، والكثير تحت."],
+["“I killed him in self-defense” is ironic because:",["The marlin attacked first","Santiago hunted the fish for days","He hated the fish","The sharks came anyway"],1,"هو اللي لاحق السمكة، مو هي."],
+["How many days did Santiago go without a fish?",["40","84","85","100"],1,"٨٤ يوم."],
+["The climax of the novella is when:",["Santiago leaves the village","Santiago kills the marlin","The sharks eat the fish","Manolin cries"],1,"الذروة: يقتل السمكة."],
+["The ending with the lions shows:",["He quits fishing","His spirit stays strong","He is hallucinating","He wants to hunt lions"],1,"روحه سليمة."]
+],
+fib:[
+["Santiago went ___ days without catching a fish.","84","عدد الأيام"],
+["The boy who loves Santiago is ___.","Manolin","اسم الولد"],
+["Santiago's favorite baseball player is Joe ___.","DiMaggio","لاعب البيسبول"],
+["Santiago sails far out into the Gulf ___.","Stream","تيار الخليج"],
+["Santiago gives the marlin's head to ___.","Perico","صاحب الجرايد"],
+["Hemingway's style of leaving things out is called the ___ theory.","iceberg","جبل الجليد"],
+["Santiago dreams of ___ on the beach.","lions","الأسود"],
+["After losing the harpoon, he ties his knife to an ___.","oar","المجداف"],
+["The struggle with the marlin lasts ___ days.","three|3","عدد أيام المعركة"],
+["Hemingway belongs to the ___ Generation.","Lost","الجيل الضائع"]
+],
+sa:[
+["Why can't Manolin fish with Santiago?","His parents moved him to a luckier boat.","أهله نقلوه لقارب أحسن حظ."],
+["What is the significance of the sea?","It means both life and death.","الحياة والموت."],
+["What does the marlin symbolize?","Santiago's greatest challenge.","أكبر تحدي في حياته."],
+["Why did Santiago cut the line of the second fish?","To keep his focus on the big marlin.","عشان يركز على السمكة الكبيرة."],
+["What memory gave Santiago confidence?","An arm-wrestling match that lasted a full day.","مباراة مصارعة أيدي طولت يوم كامل."],
+["What is left of the marlin at the end?","Only the skeleton, the head and the tail.","الهيكل والراس والذيل."],
+["What does the ending mean?","His spirit is still strong.","روحه لسا قوية."]
+]},
+
+{id:"window",chip:"Open Window",en:"The Open Window — Saki",pri:"u",
+sum:["قصة قصيرة عن بنت تألف قصة شبح وتخوّف ضيف أعصابه تعبانة."],
+blocks:[
+["tbl","معلومات لازم تحفظها",["",""],"ae",[
+["الكاتب","Saki (Hector Hugh Munro, 1870–1916)"],["جنسيته","British"],["نوع العمل","Short story"],["الفترة","The Edwardian period"],["المكان","One room in an English country house"],["الطبقة","Upper-class society"],["الموضوع الأهم","Appearances vs. reality"],["آخر جملة","“Romance at short notice was her specialty.”"]]],
+["tbl","الشخصيات",["Character","مين هو"],"ea",[
+["Framton Nuttel","رجّال أعصابه تعبانة. جا الريف يتعالج، ومعه رسائل تعريف من أخته."],
+["Vera","بنت أخو السيدة، عمرها ١٥. هادية وواثقة، وتألف القصص بسرعة."],
+["Mrs. Sappleton","العمة. تنتظر زوجها وإخوانها يرجعون من الصيد."],
+["Mr. Sappleton & Ronnie","الزوج والأخ. يرجعون من الصيد عادي، ومعهم كلب بني."]]],
+["steps","القصة بالترتيب",[{t:"",i:["فرامتون يوصل بيت السيدة سابلتون، وتستقبله فيرا.","فيرا تتأكد إنه ما يعرف شي عن عمتها.","تألف قصة: قبل ٣ سنين، الزوج والإخوان طلعوا من الشباك يصيدون، وغرقوا في مستنقع.","تقول إن عمتها تخلي الشباك مفتوح تنتظرهم.","العمة تدخل وتتكلم عن رجعتهم عادي، وفرامتون يحسبها مجنونة.","*يطلع ثلاثة رجال ومعهم كلب، بنفس الوصف.","فرامتون يهرب مرعوب.","فيرا تألف قصة ثانية: إنه يخاف من الكلاب."]}]],
+["tbl","المواضيع",["Theme","الفكرة"],"ea",[
+["Appearances vs. reality","الأهم. اللي يبان حقيقي طلع كذب."],["Deception and storytelling","القصة تقدر تخدع وتتحكم بالناس."],["Escapism","فرامتون يهرب من التوتر، وفيرا تهرب من الملل."],["Chaos vs. order","زيارة مرتبة تنقلب فوضى."],["Empowerment","بنت صغيرة تتحكم بالكبار بذكائها."],["Sanity vs. insanity","فرامتون يبان مجنون للعائلة."]]],
+["tbl","الأدوات الأدبية",["Device","مثاله"],"ea",[
+["Symbol: the open window","أول يرمز للحزن، بعدين يرمز للكذب."],["Situational irony","جا يرتاح، وطلع مرعوب أكثر."],["Personification","“a treacherous piece of bog”: المستنقع كأنه خاين."],["Setting","بداية القرن العشرين، غرفة وحدة، طبقة غنية."]]]
+],
+mcq:[
+["Why does Framton visit the countryside?",["To meet relatives","To hunt","To recover from a nervous illness","To write stories"],2,"جا يتعالج من أعصابه."],
+["Who tells Framton the story about the window?",["Mrs. Sappleton","His sister","Vera","Ronnie"],2,"فيرا هي اللي ألّفت القصة."],
+["In Vera's story, the open window symbolizes:",["Freedom","Hope for the dead hunters' return","Social openness","Hospitality"],1,"في قصتها: انتظار رجعة الموتى."],
+["Vera's specialty is:",["Politeness","Romance at short notice","Moral lessons","Music"],1,"تأليف القصص بسرعة."],
+["The central theme is:",["Love","Appearances vs. reality","Colonial life","Faith"],1,"الظاهر عكس الحقيقة."],
+["How does Framton react to the hunters?",["He laughs","He asks Vera","He faints","He runs away in terror"],3,"يهرب مرعوب."],
+["Which society does Saki satirize?",["Medieval","Victorian working class","Edwardian upper class","Colonial India"],2,"الطبقة الغنية في العصر الإدواردي."],
+["“A treacherous piece of bog” is an example of:",["Simile","Personification","Alliteration","Metaphor"],1,"تشخيص: المستنقع كأنه خاين."],
+["The irony is mainly that Framton:",["Learns the truth late","Comes for peace but gets panic","Enjoys the visit","Exposes Vera"],1,"مفارقة الموقف."]
+],
+fib:[
+["Saki's real name is Hector Hugh ___.","Munro","اسم العائلة"],
+["Vera is ___ years old.","15|fifteen","عمرها"],
+["The story belongs to the ___ period.","Edwardian","الفترة"],
+["“Romance at short ___ was her specialty.”","notice","آخر جملة"],
+["Framton came to the country for a nerve ___.","cure","العلاج"],
+["Framton's ___ gave him letters of introduction.","sister","مين عطاه الرسائل"]
+],
+sa:[
+["What is the significance of the title?","The window seems to mean grief, but it shows Vera's lie.","يبان حزن، وهو كذب."],
+["How does Vera get power over adults?","Through her calm storytelling and lies.","بهدوئها وقصصها."],
+["Why is Framton an easy target?","He is nervous and knows nothing about the family.","أعصابه تعبانة وما يعرف شي."],
+["What does the story say about storytelling?","A good story can be stronger than reality.","القصة الحلوة أقوى من الحقيقة."],
+["What is the irony in the story?","He came to rest, but he left in panic.","جا يرتاح وطلع مرعوب."]
+]},
+
+{id:"sillies",chip:"Three Sillies",en:"The Three Sillies — Joseph Jacobs",pri:"u",
+sum:["حكاية شعبية مضحكة عن عائلة تبكي على مصيبة ما صارت أصلاً."],
+blocks:[
+["tbl","معلومات لازم تحفظها",["",""],"ae",[
+["جامع الحكاية","Joseph Jacobs (1854–1916)"],["مين هو","Australian-born British folklorist"],["الكتاب","English Fairy Tales (1890)"],["نوع العمل","Traditional folk fairy tale"],["هدف الكتاب","To preserve English folk tales (vs. the Brothers Grimm)"],["الأداة المضحكة","Speculative fear and exaggerated logic"],["البناء","The Rule of Three"]]],
+["p","انتبه",["جاكوبز ما ألّف الحكاية. هو جمعها من الحكايات الشعبية وكتبها."]],
+["steps","القصة بالترتيب",[
+{t:"في القبو",i:["البنت تنزل القبو تجيب شراب التفاح، وتشوف مطرقة خشب عالقة في السقف.","تتخيل: لو تزوجت وجابت ولد، وطاحت المطرقة على راسه.","تبكي، وتجي أمها وأبوها ويبكون معها.","الخطيب ينزل، يشيل المطرقة، ويقول: لو لقيت ثلاثة أغبى منكم برجع وأتزوجها."]},
+{t:"الثلاثة الأغبياء",i:["عجوز تحاول تطلّع بقرتها السطح تاكل العشب.","رجّال ينط في بنطلونه بدل ما يلبسه عادي.","*أهل قرية يحاولون يطلعون القمر من البركة."]},
+{t:"النهاية",i:["يرجع ويتزوج البنت."]}]],
+["tbl","المواضيع",["Theme","الفكرة"],"ea",[
+["Foolishness","الغباء البشري مبالغ فيه عشان يضحّك."],["Common sense vs. absurd logic","الخطيب عاقل، والعائلة تفكيرها غريب."],["Social critique through humor","تنتقد الخوف الزايد والقلق على شي ما صار."],["Collective behavior","الغباء ينتقل في العائلة."]]],
+["tbl","الأدوات الأدبية",["Device","مثاله"],"ea",[
+["The Rule of Three","ثلاث مقابلات مع ثلاثة أغبياء."],["Flat characters","شخصيات بسيطة بدون عمق."],["Situational irony","اللي يدوّر على الغباء يتزوج منه."],["Hyperbole","المبالغة: يبكون لين يغرق القبو."],["Repetition","نفس الطريقة كل مرة."],["Juxtaposition","العاقل جنب الأغبياء."]]],
+["tbl","الحكاية الشعبية والحكاية الأدبية",["Folk fairy tale","Literary fairy tale"],"ee",[
+["Oral tradition","Written by one author"],["No known author","Known author"],["Repetition and stock characters","Personal artistic style"]]]
+],
+mcq:[
+["Joseph Jacobs is best described as a:",["Victorian novelist","Australian poet","British folklorist and collector of fairy tales","Dramatist"],2,"جامع حكايات شعبية."],
+["The aim of English Fairy Tales (1890) was to:",["Invent moral tales","Translate German stories","Preserve English folk tales","Promote realism"],2,"يحفظ الحكايات الإنجليزية."],
+["The Three Sillies is a:",["Literary fairy tale","Modern short story","Traditional folk fairy tale","Novel"],2,"حكاية شعبية تقليدية."],
+["The central comic device is:",["Tragic irony","Romantic idealism","Speculative fear and exaggerated logic","Magic"],2,"خوف من شي متخيل، ومنطق مبالغ."],
+["Why does the daughter cry?",["She fears the dark","She imagines a future tragedy","Her parents scolded her","She hates the suitor"],1,"تخيّلت مصيبة ما صارت."],
+["The parents' reaction shows:",["Wisdom","Calm","Communal hysteria","Foresight"],2,"هستيريا جماعية."],
+["The Rule of Three refers to:",["Three morals","Three places","Three encounters with sillies","Three generations"],2,"ثلاث مقابلات."],
+["The ending is ironic because:",["The family becomes wise","He avoids marriage","The seeker of foolishness marries into it","The sillies change"],2,"يتزوج من العائلة اللي يضحك عليها."]
+],
+fib:[
+["Jacobs published English Fairy Tales in ___.","1890","السنة"],
+["The daughter sees a ___ stuck in the beam.","mallet","المطرقة"],
+["The villagers try to rake the ___ out of the pond.","moon","القمر"],
+["The story is built on the Rule of ___.","Three","القاعدة"],
+["The old woman tries to get her ___ onto the roof.","cow","البقرة"]
+],
+sa:[
+["Why is it a folk tale, not a literary one?","It comes from oral tradition with no known author.","جاية من الحكي الشعبي، وما لها مؤلف معروف."],
+["What does the cellar scene show?","Irrational fear of something that has not happened.","خوف من شي ما صار."],
+["What role does humor play?","It makes the critique of foolishness fun.","يخلي النقد ممتع."],
+["Why are the characters flat?","They stand for general human types.","يمثلون أنواع عامة من الناس."],
+["Why is the gentleman also silly?","He marries into the family he mocks.","يتزوج من العائلة اللي يضحك عليها."]
+]},
+
+{id:"wolf",chip:"Wolf & Lamb",en:"The Wolf and the Lamb — John Gay",pri:"u",
+sum:["حكاية قصيرة: ذئب يتهم خروف بتهم كاذبة عشان ياكله."],
+blocks:[
+["tbl","معلومات لازم تحفظها",["",""],"ae",[
+["الكاتب","John Gay (early 18th century)"],["أشهر أعماله","The Beggar's Opera (1728)"],["الكتاب","Fables (1727)"],["نوع العمل","Fable (Aesopian)"],["الأداة الأساسية","Allegory"],["النبرة","Grim and cynical"],["الدرس","“Any excuse will serve a tyrant.”"]]],
+["tbl","الحوار: تهمة الذئب ورد الخروف",["Wolf","Lamb"],"ee",[
+["“You muddle the water I am drinking.”","“It runs down from you to me.”"],["“You called me bad names this time last year.”","“I am only six months old.”"],["“Then it was your father.”","(The wolf eats the lamb.)"]]],
+["tbl","الرموز",["Symbol","معناه"],"ea",[
+["The wolf","الظلم والسلطة الفاسدة."],["The lamb","البراءة والضعف."],["The stream","العدل، والذئب يدّعي إن الخروف خرّبه."]]],
+["tbl","الأدوات الأدبية",["Device","مثاله"],"ea",[
+["Allegory","القصة كلها ترمز للأقوياء اللي ياكلون الضعفاء."],["Situational irony","الذئب يدّعي العدل وهو يظلم."],["Verbal irony","الذئب يسمي الخروف مجرم ويسمي نفسه بألقاب عالية."],["Allusion","إشارة لصورة الذئب والخروف في الكتاب المقدس."]]],
+["steps","بناء القصة",[{t:"",i:["الصراع: ذئب قوي ضد خروف ضعيف.","التصاعد: الذئب يرمي تهم كاذبة.","الهبوط: الخروف يرد بالمنطق، والذئب يتجاهله.","*النهاية: الذئب ياكل الخروف."]}]],
+["tbl","المواضيع",["Theme","الفكرة"],"ea",[
+["Abuse of power","القوي يستغل الضعيف."],["Innocence vs. cruelty","البراءة ضد القسوة."],["Corruption of justice","القوة أهم من الحق."],["Reason is useless against malice","المنطق ما ينفع مع اللي نيته شر."]]]
+],
+mcq:[
+["John Gay is best remembered for:",["Paradise Lost","The Waste Land","The Beggar's Opera","Gulliver's Travels"],2,"أشهر أعماله."],
+["The Wolf and the Lamb is a:",["Epic","Novel","Fable","Tragedy"],2,"حكاية على لسان الحيوان."],
+["The main literary device is:",["Realism","Allegory","Stream of consciousness","Romantic symbolism"],1,"رمزية القصة كاملة."],
+["The wolf's first accusation is:",["Stealing food","Mocking him","Muddying the stream","Challenging him"],2,"إنه وسّخ الماء."],
+["The lamb's answers show:",["Aggression","Fear","Rationality","Silence"],2,"يرد بالمنطق."],
+["The central conflict is:",["Man vs. nature","Fate vs. free will","Weakness vs. intelligence","Power vs. innocence"],3,"القوة ضد البراءة."],
+["The tone is:",["Comic","Optimistic","Romantic","Grim and cynical"],3,"متشائمة وقاسية."],
+["The moral is that:",["Intelligence wins","Justice wins","Power often beats truth","Kindness wins"],2,"القوة تغلب الحق."]
+],
+fib:[
+["John Gay's Fables were published in ___.","1727","السنة"],
+["The lamb says he is only six ___ old.","months","العمر"],
+["The moral: “Any excuse will serve a ___.”","tyrant","الظالم"],
+["The stream symbolizes ___.","justice|natural law","العدل"],
+["The fable's main device is ___.","allegory","الرمزية"]
+],
+sa:[
+["Who was John Gay?","An 18th-century English writer of The Beggar's Opera and Fables.","كاتب إنجليزي من القرن ١٨."],
+["Why is it fiction?","It has a story with characters, conflict and an ending.","فيها قصة وشخصيات وصراع ونهاية."],
+["What does the wolf represent?","Tyranny and corrupt power.","الظلم."],
+["What does the lamb represent?","Innocence and weakness.","البراءة."],
+["Why does reason fail?","The wolf acts from malice and power, not reason.","الذئب نيته شر، ما يهمه المنطق."]
+]},
+
+{id:"elements",chip:"Elements",en:"Unit 4: Elements of Fiction",pri:"u",
+sum:["عناصر القصة: الحبكة، الشخصيات، المكان والزمان، وجهة النظر، الموضوع، الأسلوب، وطريقة السرد."],
+blocks:[
+["svg","الحبكة: هرم فرايتاغ",`<svg viewBox="0 0 460 200" role="img" aria-label="Freytag's pyramid" style="width:100%;max-width:560px;color:var(--ink);direction:ltr"><polyline points="10,165 110,165 230,40 350,165 450,165" fill="none" stroke="var(--ac)" stroke-width="4"/><circle cx="230" cy="40" r="7" fill="var(--bad)"/><text x="60" y="190" text-anchor="middle" font-size="17">Exposition</text><text x="160" y="95" text-anchor="end" font-size="17">Rising action</text><text x="230" y="22" text-anchor="middle" font-size="17" font-weight="600">Climax</text><text x="300" y="95" text-anchor="start" font-size="17">Falling action</text><text x="400" y="190" text-anchor="middle" font-size="17">Resolution</text></svg>`],
+["tbl","",["Stage","معناها"],"ea",[["Exposition","البداية: نتعرف على الشخصيات والمكان."],["Rising action","المشكلة تكبر."],["Climax","الذروة: أقوى لحظة."],["Falling action","الأمور تهدأ."],["Resolution","النهاية والحل."]]],
+["tbl","أنواع الشخصيات",["Type","معناها"],"ea",[
+["Protagonist","البطل."],["Antagonist","الخصم أو الشرير."],["Foil","شخصية تبيّن صفات البطل بالتضاد."],["Static","ما تتغير."],["Dynamic","تتغير خلال القصة."],["Flat","بسيطة، صفة أو صفتين."],["Round","معقدة وعميقة."]]],
+["tbl","وجهة النظر",["Point of view","معناها"],"ea",[
+["First person","الراوي شخصية في القصة، يقول: أنا."],["Second person","الراوي يكلمك أنت."],["Third person limited","راوي برّا القصة، يعرف أفكار شخصية وحدة."],["Third person omniscient","راوي يعرف كل شي عن كل الشخصيات."]]],
+["terms","باقي العناصر",[
+["Setting","المكان والزمان","الزمان والمكان والمجتمع. أحياناً المكان يعكس نفسية الشخصية.","u"],
+["Theme","الموضوع","الفكرة الأساسية اللي تتكرر في القصة. مو الدرس المكتوب في الآخر.","m"],
+["Style","الأسلوب","اختيارات الكاتب في الكلمات والجمل والصور والنبرة.","m"],
+["Narrative technique","طريقة السرد","كيف القصة تنحكى: ترتيبها والراوي والقفزات في الزمن.","m"],
+["Unreliable narrator","الراوي اللي ما ينوثق فيه","هذا يعتبر طريقة سرد، مو نوع شخصية.","m"],
+["Flashback","الرجوع للماضي","نقطع القصة ونرجع لحدث قديم.","u"],
+["Foreshadowing","التلميح المسبق","تلميح لشي بيصير بعدين.","u"],
+["Stream of consciousness","تيار الوعي","أفكار الشخصية زي ما تجي. مرتبط بالحداثة.","m"]]],
+["p","الفرق بين الأسلوب وطريقة السرد",["الأسلوب: كيف القصة تحسسك.","طريقة السرد: كيف القصة تنحكى."],["Style = how it feels · Technique = how it is told"]],
+["trap","انتبه",["القصة اللي ما لها نهاية واضحة تتبع ما بعد الحداثة.","الموضوع هو الفكرة المتكررة، مو الدرس المكتوب في الآخر."]]
+],
+mcq:[
+["Which model has exposition, rising action, climax, falling action and resolution?",["Three-act structure","Freytag's Pyramid","Quest structure","Fragmented plot"],1,"هرم فرايتاغ."],
+["A story with no clear ending is typical of:",["Classical realism","Romantic fiction","Postmodern fiction","Gothic fiction"],2,"ما بعد الحداثة."],
+["A character who changes is:",["Static","Flat","Dynamic","Foil"],2,"الشخصية المتغيرة."],
+["A character who shows another's qualities by contrast is a:",["Protagonist","Antagonist","Foil","Archetype"],2,"التضاد."],
+["Which point of view knows the thoughts of many characters?",["First person","Second person","Third person limited","Third person omniscient"],3,"الراوي اللي يعرف كل شي."],
+["Stream of consciousness is linked to:",["Romanticism","Realism","Modernism","Naturalism"],2,"الحداثة."],
+["Themes are best understood as:",["The moral at the end","Repeated ideas explored in the story","The main event","The author's life"],1,"الفكرة المتكررة."],
+["Diction, syntax, imagery and tone belong to:",["Plot","Theme","Style","Setting"],2,"الأسلوب."],
+["An unreliable narrator is an example of:",["Character type","Narrative technique","Point of view","Theme"],1,"طريقة سرد."]
+],
+fib:[
+["The highest point of the plot is the ___.","climax","الذروة"],
+["A round character is complex, but a ___ character is simple.","flat","البسيطة"],
+["The main bad character is the ___.","antagonist","الخصم"],
+["Diction, syntax and tone are part of ___.","style","الأسلوب"],
+["A story told with “I” uses the ___ person point of view.","first","المتكلم"]
+],
+sa:[
+["What is plot?","The ordered chain of events in a story.","تسلسل الأحداث."],
+["Flat vs. round characters?","Flat are simple and unchanged; round are complex.","البسيطة ضد المعقدة."],
+["How can setting do more than give a background?","It can create mood and show a character's feelings.","يصنع جو ويعكس المشاعر."],
+["Why does point of view matter?","It controls what the reader knows and feels.","يتحكم باللي يعرفه القارئ."],
+["Style vs. narrative technique?","Style is word choice; technique is how the story is told.","الكلمات ضد طريقة الحكي."]
+]},
+
+{id:"genres",chip:"Genres",en:"Unit 3: Genres of Fiction",pri:"u",
+sum:["الأنواع السبعة للأدب الخيالي، ومثال كل نوع من أعمال المادة."],
+blocks:[
+["gen","الأنواع السبعة",[
+["Novel","طويلة ومعقدة، فوق ٤٠ ألف كلمة.","Beloved (1987)"],
+["Novella","متوسطة: أطول من القصة القصيرة وأقصر من الرواية.","The Old Man and the Sea (1952)"],
+["Short story","قصيرة ومركزة على أثر واحد.","The Open Window"],
+["Fairy tale","حكاية شعبية فيها سحر وشخصيات نمطية.","The Three Sillies"],
+["Fable","قصيرة، أبطالها حيوانات، وتنتهي بدرس واضح.","The Wolf and the Lamb"],
+["Myth","مقدسة، تشرح أصل الكون والآلهة.","—"],
+["Legend","شبه تاريخية، عن أبطال، فيها شوية حقيقة.","—"]]],
+["tbl","فروقات تنسأل",["النوع","هدفه"],"aa",[
+["الحكاية على لسان الحيوان","تعلّم درس أخلاقي"],
+["الأسطورة","تشرح أصل الكون وأفعال الآلهة"],
+["الحكاية البطولية","شبه تاريخية، فيها شوية حقيقة"]]],
+["tbl","أسماء مهمة",["Name","What to remember"],"ee",[
+["Edgar Allan Poe","Theory of the American short story (1842)"],
+["Saki, The Open Window","Edwardian period"],
+["Joseph Jacobs","English Fairy Tales (1890)"],
+["John Gay","Fables (1727)"],
+["George Orwell, Animal Farm","Political fable"],
+["T.S. Eliot & James Joyce","Myth used to give order to modern chaos"],
+["Washington Irving","Pseudo-legend: The Legend of Sleepy Hollow"],
+["Malory, Le Morte d'Arthur","Arthurian legends"],
+["Beowulf","Anglo-Saxon legend"]]],
+["p","أنواع الرواية",["الرواية لها أنواع كثيرة:"],["picaresque · epistolary · gothic · romantic · realist · historical"]]
+],
+mcq:[
+["What makes the novella different?",["Many subplots","Magic","Developed plot but tighter focus than a novel","Sacred origins"],2,"تطور الشخصيات، مع تركيز أكثر."],
+["Which pair is correct?",["Defoe – epistolary novel","Richardson – adventure novel","George Eliot – intellectual realism","Dickens – novels of manners"],2,"جورج إليوت: الواقعية الفكرية."],
+["The Open Window belongs to which period?",["Victorian Gothic","Modernist","Edwardian","Romantic"],2,"العصر الإدواردي."],
+["The Wolf and the Lamb and Animal Farm show the fable's:",["Sacred origin","Social critique and moral teaching","Historical truth","Magic"],1,"النقد والتعليم."],
+["The main function of a myth is to:",["Tell heroes' deeds","Give a moral with animals","Explain cosmic origins and deep truths","Study character"],2,"تشرح أصل الكون."],
+["Beloved combines historical trauma with:",["The frontier hero","The Jazz Age","Magical realism","Stream of consciousness"],2,"الواقعية السحرية."],
+["Who laid the theory of the American short story?",["Irving","Poe","Hawthorne","Twain"],1,"إدغار آلان بو."],
+["In British Modernism, myth was used to:",["Entertain children","Impose order on cultural fragmentation","Collect folk tales","Show realism"],1,"يعطي نظام للفوضى."]
+],
+fib:[
+["A ___ is a semi-historical story about heroes.","legend","الحكاية البطولية"],
+["A ___ is a sacred story about the origins of the world.","myth","الأسطورة"],
+["A fable ends with an explicit ___.","moral","الدرس"],
+["Washington Irving wrote The Legend of Sleepy ___.","Hollow","اسم القصة"],
+["Orwell's Animal Farm is a political ___.","fable","النوع"]
+],
+sa:[
+["Fable vs. myth?","A fable teaches a moral; a myth explains origins.","تعلّم ضد تشرح."],
+["Legend vs. myth?","A legend is semi-historical; a myth is sacred.","شبه تاريخية ضد مقدسة."],
+["Where does the novella sit?","Between the short story and the novel.","بين القصة القصيرة والرواية."],
+["Give a British example of an old form used for modern critique.","Orwell's Animal Farm.","مزرعة الحيوان."]
+]},
+
+{id:"movements",chip:"Movements",en:"Unit 2B: Movements in Fiction",pri:"u",
+sum:["خمس حركات أدبية بالترتيب. كل وحدة جات كرد فعل على اللي قبلها."],
+blocks:[
+["chain","الحركات بالترتيب",[["Romanticism","المشاعر والخيال والطبيعة"],["Realism","الحياة العادية بدقة"],["Naturalism","الإنسان مسيّر بالبيئة والوراثة"],["Impressionism","الإحساس الشخصي واللحظي"],["Modernism","تقطّع وتيار الوعي"]]],
+["tbl","مين يمثل كل حركة",["Movement","British","American"],"eee",[
+["Romanticism","Mary Shelley (Frankenstein)","Emerson, Thoreau · Hawthorne, Poe, Melville"],
+["Realism","George Eliot, Thackeray, Trollope, Hardy","Mark Twain, Henry James, Howells"],
+["Naturalism","Thomas Hardy, George Gissing","Stephen Crane, Dreiser, Norris, Jack London"],
+["Impressionism","Joseph Conrad","Stephen Crane, Willa Cather"],
+["Modernism","Virginia Woolf, James Joyce, D. H. Lawrence","Hemingway, Fitzgerald, Stein, Faulkner"]]],
+["terms","مصطلحات",[
+["Transcendentalists","المتعالون","إيمرسون وثورو. يحتفلون بالحدس والطبيعة.","m"],
+["Dark Romantics","الرومانسيون المظلمون","هوثورن وبو وملفيل. يكتبون عن الذنب والهوس.","m"],
+["Determinism","الحتمية","الإنسان ما يختار. البيئة والوراثة تتحكم فيه.","m"],
+["Lost Generation","الجيل الضائع","همنغواي وفيتزجيرالد وشتاين. لاحظ إن هاولز مو منهم.","m"]]],
+["trap","انتبه",["ستيفن كرين موجود في الطبيعية والانطباعية.","توماس هاردي موجود في الواقعية والطبيعية.","الرومانسية جات ضد العقلانية والتصنيع.","الواقعية جات ضد مثالية الرومانسية."]]
+],
+mcq:[
+["Which movement reacted against rationalism and industrialization?",["Realism","Romanticism","Naturalism","Modernism"],1,"الرومانسية."],
+["Frankenstein is an example of:",["Realism","Naturalism","Romanticism","Modernism"],2,"رومانسية."],
+["Emerson and Thoreau celebrated:",["Guilt","Social class","Intuition and nature","Determinism"],2,"الحدس والطبيعة."],
+["Which author is American Naturalism?",["Virginia Woolf","Howells","Stephen Crane","George Eliot"],2,"ستيفن كرين."],
+["Impressionism focuses on:",["Objective reality","Subjective perception and fleeting sensations","Linear plots","Determinism"],1,"الإحساس الشخصي."],
+["Modernist fiction is known for:",["Clear plots","Idealism","Fragmentation and stream of consciousness","Middle-class life"],2,"التقطّع وتيار الوعي."],
+["The Lost Generation included all EXCEPT:",["Hemingway","Fitzgerald","William Dean Howells","Gertrude Stein"],2,"هاولز مو منهم."],
+["Naturalism is influenced by:",["Romantic emotion","Scientific thought and determinism","Inner consciousness","Myth"],1,"العلم والحتمية."],
+["Which movement shows moral complexity and social change in industrial times?",["Romanticism","Realism","Impressionism","Modernism"],1,"الواقعية."]
+],
+fib:[
+["Naturalism is an extreme form of ___.","Realism","الحركة الأم"],
+["Hawthorne, Poe and Melville are Dark ___.","Romantics","الرومانسيون المظلمون"],
+["Emerson and Thoreau were ___.","Transcendentalists","المتعالون"],
+["Modernism was shaped by World War ___.","I|one|1","رقم الحرب"]
+],
+sa:[
+["Romanticism vs. Realism?","Romanticism is emotion; Realism is ordinary life.","المشاعر ضد الواقع."],
+["Themes of the Dark Romantics?","Guilt, obsession and the dark mind.","الذنب والهوس."],
+["Naturalism vs. Realism?","Naturalism shows people controlled by forces beyond them.","الإنسان مسيّر."],
+["Two features of Modernism?","Fragmentation and stream of consciousness.","التقطّع وتيار الوعي."]
+]},
+
+{id:"intro",chip:"Intro",en:"Unit 1: Introduction to Fiction",pri:"u",
+sum:["الأدب الخيالي: قصص نثرية من خيال الكاتب.","تعرف هنا أصل الكلمة، والطول، والوظائف، والفرق عن الأدب الواقعي."],
+blocks:[
+["terms","المصطلحات",[
+["Fiction","الأدب الخيالي","قصص نثرية عن أحداث وشخصيات من خيال الكاتب.","m"],
+["fictus = “to form”","أصل الكلمة","الكلمة لاتينية، ومعناها يشكّل. سؤال متكرر.","m"],
+["Mimesis","المحاكاة","فكرة أرسطو: الأدب يقلّد الحياة.","m"],
+["Prose","النثر","الكلام العادي، عكس الشعر.","u"],
+["Non-fiction","الأدب الواقعي","كتابة عن أشياء حقيقية، مثل السيرة الذاتية والمذكرات.","u"],
+["Milesian tales","حكايات ميليتوس","من أقدم الكتابات الخيالية في اليونان وإيطاليا.","s"],
+["Heroic romance","الرومانس البطولي","ظهر في أوروبا في العصور الوسطى: سحر وفروسية.","s"]]],
+["bars","الطول بعدد الكلمات",[["Short story: under 10,000",25],["Novella: 20,000 – 40,000",60],["Novel: over 40,000",100]]],
+["tbl","وظائف الأدب الخيالي",["Function","معناها"],"ea",[
+["Interpretation of life","يساعدك تفهم الحياة والناس."],["Entertainment and escape","الترفيه والهروب من الواقع."],["Moral instruction","يعلّم الأخلاق."],["Social criticism and propaganda","ينتقد المجتمع أو ينشر فكرة."]]],
+["tbl","أمثلة",["Work","نوعه"],"ea",[
+["1984 — George Orwell","خيالي، ينتقد الأنظمة الدكتاتورية."],["To Kill a Mockingbird — Harper Lee","خيالي، مستوحى من حياة الكاتبة."],["The Book Thief — Markus Zusak","خيالي."],["The Diary of Anne Frank","واقعي: مذكرات حقيقية."]]],
+["p","التاريخ باختصار",["القصص الأولى كانت مرتبطة بالتاريخ والأساطير.","أشهر الأسماء اليونانية:"],["Homer · Hesiod · Aesop (animal fables)"]]
+],
+mcq:[
+["Fiction comes from the Latin word fictus, which means:",["To imagine","To narrate","To form","To imitate"],2,"يشكّل."],
+["Which concept explains fiction as an imitation of life?",["Catharsis","Mimesis","Hubris","Hamartia"],1,"المحاكاة."],
+["A prose work of more than 40,000 words is a:",["Short story","Novella","Novel","Fable"],2,"الرواية."],
+["Which is NOT fiction?",["Fairy tales","Myths","Biographies","Fables"],2,"السيرة قصة حقيقية."],
+["Early fiction was closely linked to:",["Journalism","Science","History and myth","Psychology"],2,"التاريخ والأساطير."],
+["Which Greek writer is known for animal fables?",["Homer","Hesiod","Aristotle","Aesop"],3,"إيسوب."],
+["Orwell's 1984 is mainly fiction used for:",["Romance","History","Social criticism","Myth"],2,"نقد المجتمع."],
+["A key function of fiction is:",["Legal evidence","Interpreting human experience","Statistics","News"],1,"تفسير التجربة الإنسانية."]
+],
+fib:[
+["Fiction comes from the Latin word ___.","fictus","أصل الكلمة"],
+["Aristotle's idea that art imitates life is called ___.","mimesis","المحاكاة"],
+["A short story has fewer than ___ words.","10,000|10000","العدد"],
+["The Diary of Anne Frank is ___.","non-fiction|nonfiction","واقعي"],
+["___ is known for fables with animals.","Aesop","إيسوب"]
+],
+sa:[
+["Define fiction.","Imaginative prose about invented people and events.","نثر عن أحداث مؤلفة."],
+["What is mimesis?","Aristotle's idea that fiction imitates life.","المحاكاة."],
+["Novel vs. novella?","A novel is over 40,000 words; a novella is 20,000–40,000.","الطول."],
+["Two functions of fiction?","Entertainment and social criticism.","الترفيه والنقد."],
+["Fiction vs. non-fiction?","Fiction is invented; non-fiction is based on facts.","مؤلَّف ضد حقيقي."]
+]},
+
+{id:"history",chip:"History",en:"Unit 2A: History of British & American Fiction",pri:"s",
+sum:["أسماء كثيرة جداً. لا تحفظها كلها.","احفظ الجدول الأول بس، لأن منه تجي الأسئلة. الباقي اقرأه قراءة."],
+blocks:[
+["tbl","احفظ هالجدول",["Work / Author","Known for"],"ee",[
+["Robinson Crusoe — Defoe (1719)","The modern English novel; realism"],
+["Samuel Richardson — Pamela (1740)","The epistolary novel (letters)"],
+["The Castle of Otranto — Walpole (1764)","The first Gothic novel"],
+["Walter Scott — Waverley (1814)","The historical novel"],
+["Thomas Hardy — Tess (1891)","Deterministic tragedy"],
+["Virginia Woolf — Mrs. Dalloway (1925)","Stream of consciousness"],
+["Midnight's Children — Rushdie (1981)","Postcolonial British novel"],
+["Charlotte Temple — Rowson (1791)","The first American bestseller"],
+["Nathaniel Hawthorne — The Scarlet Letter (1850)","The American Romance"],
+["Edgar Allan Poe","Gothic tales; detective fiction"],
+["Hemingway — The Sun Also Rises (1926)","Lost Generation; iceberg theory"],
+["Toni Morrison — Beloved (1987)","Contemporary American fiction"]]],
+["p","ليش طلعت الرواية في القرن ١٨؟",["ثلاثة أسباب:"],["Rising literacy · a growing middle class · commercial publishing"]],
+["chain","بريطانيا",[["15th–18th c.","البدايات"],["19th c.","الرومانسية والفيكتورية"],["1900–1945","الحداثة"],["1945–now","ما بعد الحرب"]]],
+["chain","أمريكا",[["to 1820","البدايات"],["1820–1865","النهضة الأمريكية"],["1865–1914","الواقعية والطبيعية"],["1914–1945","الحداثة"],["1945–now","ما بعد الحرب"]]]
+],
+mcq:[
+["Which work marks the modern English novel through realism?",["Pamela","Tristram Shandy","Robinson Crusoe","The Castle of Otranto"],2,"روبنسون كروزو."],
+["The epistolary novel is best represented by:",["Fielding","Samuel Richardson","Sterne","Smollett"],1,"ريتشاردسون."],
+["Which novel founded the Gothic tradition?",["The Monk","Udolpho","Frankenstein","The Castle of Otranto"],3,"قلعة أوترانتو."],
+["Walter Scott developed the:",["Psychological novel","Gothic romance","Historical novel","Social novel"],2,"الرواية التاريخية."],
+["Which Victorian is linked to deterministic tragedy?",["Dickens","George Eliot","Thomas Hardy","Trollope"],2,"توماس هاردي."],
+["Stream of consciousness is most linked to:",["Forster","Virginia Woolf","Conrad","Galsworthy"],1,"فرجينيا وولف."],
+["The first American bestseller was:",["Wieland","The Sketchbook","Charlotte Temple","The Leatherstocking Tales"],2,"شارلوت تمبل."],
+["Who is central to the “American Romance”?",["Mark Twain","Nathaniel Hawthorne","Howells","Crane"],1,"هوثورن."],
+["American Naturalism is characterized by:",["Allegory","Idealism","Determinism by heredity and environment","Minimalism"],2,"الحتمية."],
+["A landmark postcolonial British novel is:",["White Teeth","Possession","The Remains of the Day","Midnight's Children"],3,"أطفال منتصف الليل."]
+],
+fib:[
+["Robinson Crusoe was written by ___.","Defoe|Daniel Defoe","الكاتب"],
+["The first Gothic novel is The Castle of ___.","Otranto","اسم القلعة"],
+["Charlotte Temple was the first American ___.","bestseller","الأكثر مبيعاً"],
+["Hawthorne wrote The Scarlet ___.","Letter","اسم الرواية"]
+],
+sa:[
+["Why did the novel rise in the 18th century?","Rising literacy, a growing middle class and publishing.","التعليم والطبقة الوسطى والنشر."],
+["Victorian vs. Romantic fiction?","Romantic is emotion; Victorian is social realism.","المشاعر ضد الواقع."],
+["Realism vs. Naturalism?","Naturalism adds determinism.","الطبيعية تضيف الحتمية."]
+]}
+];
+
+const MAP=[["MCQ","اختيار من متعدد، من كل الوحدات"],["Fill in the blanks","أسماء ومصطلحات وأرقام"],["Short answer","جواب بسطر واحد، يعتمد على الفهم"],["Analysis","تحليل مقطع من أول روايتين",1],["Essay","تختار سؤال من اثنين",1]];
+
+const TRAPS=["الملف يذكر طول الرواية القصيرة بثلاث أرقام مختلفة. الأشهر من ٢٠ إلى ٤٠ ألف كلمة.","معركة السمكة ثلاثة أيام، مع إن جواب الذروة في الملف يقول يومين.","وزن السمكة مذكور مرة فوق ألف رطل، ومرة ألف وخمسمية.","في الحكاية الأصلية الأداة مطرقة، والملخص يقول فأس.","سنة قصة الشباك المفتوح مذكورة مرة ١٩١١ ومرة ١٩٠٧.","جامع حكاية الذئب والخروف اسمه جون غاي، والجدول كاتب جون بس."];
+
+/* ---------- STATE ---------- */
+let S={m:{},f:{},k:{},d:{}};
+const KEY="fic340-v1";
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const tab={};
+
+/* ---------- RENDER ---------- */
+const $=s=>document.querySelector(s);
+const cls=l=>l==="e"?"en":"";
+function tbl(t,h,l,rows){
+ const head=h.some(x=>x)?`<thead><tr>${h.map((x,i)=>`<th class="${cls(l[i])}">${x}</th>`).join("")}</tr></thead>`:"";
+ return `<section>${t?`<h3>${t}</h3>`:""}<table class="${h.length>2?"stack":""}" ${/^e+$/.test(l)?'dir="ltr"':""}>${head}<tbody>${rows.map(r=>`<tr>${r.map((c,i)=>`<td class="${cls(l[i])}">${c}</td>`).join("")}</tr>`).join("")}</tbody></table></section>`;
+}
+function block(b){
+ const [k,t]=b;
+ if(k==="tbl")return tbl(t,b[2],b[3],b[4]);
+ if(k==="terms")return `<section><h3>${t}</h3><div class="cards">${b[2].map(x=>`<div class="card"><span class="en">${x[0]}</span><div class="tr">${x[1]}</div><p>${x[2]}</p>${tag(x[3])}</div>`).join("")}</div></section>`;
+ if(k==="steps")return `<section><h3>${t}</h3>${b[2].map(g=>`${g.t?`<h4>${g.t}</h4>`:""}<ol class="steps">${g.i.map(s=>s[0]==="*"?`<li class="hot"><b>${s.slice(1)}</b></li>`:`<li>${s}</li>`).join("")}</ol>`).join("")}</section>`;
+ if(k==="p")return `<section><h3>${t}</h3>${b[2].map(s=>`<p style="margin:4px 0">${s}</p>`).join("")}${b[3]?b[3].map(s=>`<span class="en" style="font-weight:600;margin-top:6px">${s}</span>`).join(""):""}</section>`;
+ if(k==="trap")return `<section class="trap"><b>${t}</b><ul>${b[2].map(s=>`<li>${s}</li>`).join("")}</ul></section>`;
+ if(k==="gen")return `<section><h3>${t}</h3><div class="cards">${b[2].map(x=>`<div class="card"><span class="en">${x[0]}</span><p>${x[1]}</p>${x[2]!=="—"?`<span class="en" style="font-size:16px;color:var(--ac)">${x[2]}</span>`:""}</div>`).join("")}</div></section>`;
+ if(k==="svg")return `<section><h3>${t}</h3>${b[2]}</section>`;
+ if(k==="bars")return `<section><h3>${t}</h3><div class="bars">${b[2].map(r=>`<div><span class="en">${r[0]}</span><i style="width:${r[1]}%"></i></div>`).join("")}</div></section>`;
+ if(k==="chain")return `<section><h3>${t}</h3><div class="chain">${b[2].map(r=>`<div><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div></section>`;
+ return "";
+}
+function analysis(u){
+ if(!u.an)return "";
+ return `<section><h3>التحليل</h3>
+ <div class="card" style="margin-bottom:14px"><b>طريقة كتابة التحليل في الاختبار</b>
+ <ol style="margin:6px 0;padding-right:20px"><li>مين قال الجملة ومتى.</li><li>وش معناها ببساطة.</li><li>وش الموضوع أو الرمز اللي ترتبط فيه.</li></ol>
+ <div class="model"><p>This line is said by ___ when ___.</p><p>It shows that ___.</p><p>It connects to the theme of ___.</p></div></div>
+ ${u.an.map((a,i)=>`<div class="q an"><p class="quote">“${a[0].replace(/^“|”$/g,"")}”</p><span class="en who">${a[1]}</span><ul>${a[2].map(s=>`<li>${s}</li>`).join("")}</ul><button class="btn ghost" data-rev="an-${u.id}-${i}">التحليل بالإنجليزي</button><div class="ans model" id="an-${u.id}-${i}" hidden>${a[3].map(s=>`<p>${s}</p>`).join("")}</div></div>`).join("")}</section>`;
+}
+function essays(u){
+ if(!u.es)return "";
+ return `<section><h3>المقالي</h3><p style="margin:0 0 10px">بيجيك سؤالين وتختار واحد. هذي أكثر الأسئلة المتوقعة، وكل جواب: مقدمة، ثلاث نقاط، وخاتمة.</p>
+ ${u.es.map((e,i)=>`<div class="q"><span class="en qq">${e[0]}</span><button class="btn ghost" data-rev="es-${u.id}-${i}">الجواب النموذجي</button><div class="ans model" id="es-${u.id}-${i}" hidden>${e[1].map(s=>`<p>${s}</p>`).join("")}</div></div>`).join("")}</section>`;
+}
+function mcq(u){
+ let right=0,done=0;
+ const html=u.mcq.map((q,i)=>{
+  const id=u.id+"-"+i,c=S.m[id];
+  if(c!=null){done++;if(c===q[2])right++}
+  return `<div class="q"><span class="en qq">${i+1}. ${q[0]}</span><div class="opts">${q[1].map((o,j)=>{
+   let k="";if(c!=null){if(j===q[2])k="ok";else if(j===c)k="no"}
+   return `<button class="${k}" data-q="${id}" data-j="${j}" ${c!=null?"aria-disabled=true":""}>${"ABCD"[j]}) ${o}</button>`}).join("")}</div>
+   ${c!=null?`<div class="why"><b class="${c===q[2]?"ok":"no"}">${c===q[2]?"صح":"غلط"}</b> — ${q[3]}</div>`:""}</div>`}).join("");
+ return `<p class="score">النتيجة: ${right} من ${u.mcq.length}</p>${html}<button class="btn ghost" data-reset="${u.id}">عيد الأسئلة</button>`;
+}
+const norm=s=>String(s).toLowerCase().replace(/[^a-z0-9 ]/g,"").replace(/\s+/g," ").trim();
+function fib(u){
+ return u.fib.map((f,i)=>{
+  const id="f-"+u.id+"-"+i,v=S.f[id]||"",chk=S.k[id];
+  const ok=chk&&f[1].split("|").some(a=>norm(a)===norm(v));
+  const parts=f[0].split("___");
+  return `<div class="q fib"><span class="en">${i+1}. ${parts[0]}<input id="${id}" value="${v.replace(/"/g,"&quot;")}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="blank">${parts[1]||""}</span>
+  <div class="row"><button class="btn" data-chk="${id}">تحقق</button><span style="color:var(--mut);font-size:15px">تلميح: ${f[2]}</span></div>
+  ${chk?`<div class="why"><b class="${ok?"ok":"no"}">${ok?"صح":"الجواب الصحيح:"}</b>${ok?"":`<span class="en" style="font-weight:600">${f[1].split("|")[0]}</span>`}</div>`:""}</div>`}).join("");
+}
+function sa(u){
+ return `<p style="margin:0 0 10px">جاوب في راسك أو في ورقة بسطر واحد، بعدين اضغط وشوف.</p>`+u.sa.map((s,i)=>`<div class="q"><span class="en qq">${i+1}. ${s[0]}</span><button class="btn ghost" data-rev="sa-${u.id}-${i}">شوف الجواب</button><div class="ans" id="sa-${u.id}-${i}" hidden><span class="en" style="font-weight:600">${s[1]}</span><div>${s[2]}</div></div></div>`).join("");
+}
+function practice(u){
+ const t=tab[u.id]||"mcq";
+ const body=t==="mcq"?mcq(u):t==="fib"?fib(u):sa(u);
+ return `<section id="prac"><h3>تدريب</h3><div class="tabs" role="tablist">
+ <button class="${t==="mcq"?"on":""}" data-tab="mcq">اختيار من متعدد</button>
+ <button class="${t==="fib"?"on":""}" data-tab="fib">الفراغات</button>
+ <button class="${t==="sa"?"on":""}" data-tab="sa">جواب قصير</button></div><div id="pbody">${body}</div></section>`;
+}
+function home(){
+ return `<section class="home"><h3>ترتيب المذاكرة</h3><ol class="steps">${U.map(u=>`<li><a href="#${u.id}"><span class="en" style="display:inline">${u.chip}</span></a> ${tag(u.pri)}<div style="font-size:15px;color:var(--mut)">${u.sum[0]}</div></li>`).join("")}</ol></section>
+ <section><h3>معنى العلامات</h3><p style="margin:4px 0">${tag("m")} لازم تحفظه حرفياً، يجي في الفراغات والاختيار.</p><p style="margin:4px 0">${tag("u")} افهم الفكرة، تجي في الجواب القصير.</p><p style="margin:4px 0">${tag("s")} قراءة سريعة، لا تضيع وقتك فيه.</p></section>
+ <section class="trap"><b>انتبه: معلومات متناقضة في الملف</b><ul>${TRAPS.map(s=>`<li>${s}</li>`).join("")}</ul></section>`;
+}
+function unit(u){
+ return `<section class="lead"><h2>${u.en}</h2>${u.sum.map(s=>`<p>${s}</p>`).join("")}</section>
+ ${u.blocks.map(block).join("")}${analysis(u)}${essays(u)}${practice(u)}
+ <div class="done"><button class="btn ${S.d[u.id]?"ghost":""}" data-done="${u.id}">${S.d[u.id]?"خلصت هالوحدة ✓":"علّم إنك خلصت هالوحدة"}</button></div>`;
+}
+function nav(cur){
+ $("#nav").innerHTML=`<a href="#home" class="${cur==="home"?"on":""}">الرئيسية</a>`+U.map(u=>`<a href="#${u.id}" class="${cur===u.id?"on":""}"><span class="en" style="display:inline">${u.chip}</span>${S.d[u.id]?'<span class="d">✓</span>':""}</a>`).join("");
+ const on=$("#nav a.on");if(on)on.scrollIntoView({block:"nearest",inline:"center"});
+}
+function cur(){const h=location.hash.slice(1);return U.find(u=>u.id===h)?h:"home"}
+function render(keep){
+ const c=cur(),u=U.find(x=>x.id===c);
+ nav(c);
+ $("#app").innerHTML=u?unit(u):home();
+ if(!keep)window.scrollTo(0,0);
+}
+function rePrac(id){
+ const u=U.find(x=>x.id===id);const y=window.scrollY;
+ $("#prac").outerHTML=practice(u);window.scrollTo(0,y);
+}
+$("#map").innerHTML=MAP.map(m=>`<div class="${m[2]?"key":""}"><b>${m[0]}</b><span>${m[1]}</span></div>`).join("");
+
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ const d=b.dataset,c=cur();
+ if(d.q!=null&&S.m[d.q]==null){S.m[d.q]=+d.j;save();snap();rePrac(c)}
+ else if(d.tab){tab[c]=d.tab;rePrac(c)}
+ else if(d.chk){const i=document.getElementById(d.chk);S.f[d.chk]=i.value;S.k[d.chk]=1;save();snap();rePrac(c)}
+ else if(d.rev){const a=document.getElementById(d.rev);a.hidden=!a.hidden}
+ else if(d.reset){Object.keys(S.m).forEach(k=>{if(k.startsWith(d.reset+"-"))delete S.m[k]});save();snap();rePrac(c)}
+ else if(d.done){S.d[d.done]=S.d[d.done]?0:1;save();snap();render(true)}
+});
+document.addEventListener("input",e=>{const t=e.target;if(t.id&&t.id.startsWith("f-")){S.f[t.id]=t.value;delete S.k[t.id];save();snap()}});
+document.addEventListener("keydown",e=>{const t=e.target;if(e.key==="Enter"&&t.id&&t.id.startsWith("f-")){const b=document.querySelector(`[data-chk="${t.id}"]`);if(b)b.click()}});
+addEventListener("hashchange",()=>render());
+
+const h=window.claude?.hot;
+function snap(){try{h?.snapshot?.(()=>S)}catch(e){}}
+function start(d){
+ try{const l=JSON.parse(localStorage.getItem(KEY)||"null");if(l)S=Object.assign(S,l)}catch(e){}
+ if(d&&d.m)S=Object.assign(S,d);
+ snap();render(true);
+}
+if(h?.ready)h.ready(start);else start(h?.data??{});
+}
+</script>
+</body>
+</html>
