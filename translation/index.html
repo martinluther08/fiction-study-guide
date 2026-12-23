@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دليل مذاكرة الترجمة</title>
+<meta name="claude:search" content="A bilingual Arabic and English study guide for a university Advanced Translation course. Units cover Catford shifts, Vinay and Darbelnet, Jakobson, Newmark methods, Mona Baker equivalence and translating letters, each with example tables, model essays and practice questions, plus model translations of practice texts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Spectral:ital,wght@0,500;0,600;1,500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf5);--mut:light-dark(#5b5866,#a6a5b8);--ac:light-dark(#1d2bd8,#8f99ff);--band:light-dark(#1d2bd8,#151a5c);--ln:light-dark(#e3e3ea,#272a3d);--pn:light-dark(#f4f5fb,#151726);--ok:light-dark(#0a7a3f,#4fd48a);--bad:light-dark(#c0262d,#ff7f84);--hi:light-dark(#fff1bf,#3b3414)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+.en{font-family:Spectral,Georgia,serif;direction:ltr;text-align:left;unicode-bidi:isolate;display:block;line-height:1.5}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+h2,h3{line-height:1.25;margin:0}
+.scroll{overflow-x:auto}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:#fff;padding:28px 0 30px}
+header h1{font-size:clamp(32px,8vw,48px);line-height:1.05;margin:0}
+header .en{color:#dfe2ff;font-size:19px;margin-top:6px;text-align:right;direction:rtl}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:22px}
+.map div{background:rgba(255,255,255,.12);border-radius:14px;padding:12px 14px}
+.map b{display:block;font-family:Spectral,serif;font-size:19px;direction:ltr;text-align:left}
+.map span{font-size:15px;color:#e6e8ff;display:block}
+.map .key{background:#fff;color:#14110f}
+.map .key span{color:#3b3a45}
+</style>
+<header>
+<div class="wrap">
+<h1>دليل مذاكرة الترجمة</h1>
+<span class="en">Advanced Translation · 126</span>
+<div class="map" id="map"></div>
+</div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--ln)}
+nav .scroll{display:flex;gap:8px;padding:10px 16px;max-width:900px;margin:0 auto}
+nav a{flex:none;text-decoration:none;color:var(--ink);border:1px solid var(--ln);border-radius:99px;padding:8px 14px;font-size:15px;min-height:44px;display:flex;align-items:center;gap:6px}
+nav a.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+nav a .d{color:var(--ok);font-weight:700}
+nav a.on .d{color:#fff}
+</style>
+<nav><div class="scroll" id="nav"></div></nav>
+
+<style>
+main{padding:24px 0 60px}
+section{margin:0 0 34px}
+section>h3{font-size:22px;margin-bottom:12px}
+.lead h2{font-size:clamp(28px,7vw,40px);font-family:Spectral,serif;direction:ltr;text-align:left}
+.lead p{color:var(--mut);margin:6px 0 0}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:99px;padding:1px 10px}
+.t-m{background:var(--bad);color:#fff}.t-u{background:var(--ac);color:#fff}.t-s{background:var(--ln);color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{background:var(--pn);border-radius:14px;padding:14px 16px}
+.card .en{font-size:20px;font-weight:600}
+.card .tr{font-weight:700;color:var(--ac)}
+.card p{margin:4px 0 8px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th{text-align:start;font-size:14px;color:var(--mut);font-weight:600;padding:6px 8px;border-bottom:2px solid var(--ln)}
+td{padding:9px 8px;border-bottom:1px solid var(--ln);vertical-align:top}
+td.en,th.en{display:table-cell}td.en{font-weight:600}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{position:relative;padding:8px 44px 8px 0;border-right:2px solid var(--ln);margin-right:15px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;right:-16px;top:8px;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;font-size:14px;font-weight:700;display:grid;place-items:center}
+.steps li.hot::before{background:var(--bad)}
+.steps h4{margin:14px 0 4px;font-size:17px}
+.trap{background:var(--hi);border-radius:14px;padding:14px 16px}
+.trap ul{margin:6px 0 0;padding-right:20px}
+.bars div{margin:8px 0}
+.bars i{display:block;height:26px;border-radius:6px;background:var(--ac)}
+.chain{display:flex;flex-wrap:wrap;gap:8px;direction:ltr}
+.chain div{flex:1 1 150px;background:var(--pn);border-radius:12px;padding:10px 12px;border-top:4px solid var(--ac)}
+.chain b{font-family:Spectral,serif;font-size:18px;display:block}
+.chain span{display:block;direction:rtl;text-align:right;font-size:15px}
+svg text{font-family:Spectral,serif;fill:currentColor}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--ln)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mut);font-size:13px;font-family:"IBM Plex Sans Arabic",sans-serif}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<main><div class="wrap" id="app"></div></main>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{border:1px solid var(--ln);background:var(--bg);border-radius:99px;padding:8px 16px;min-height:44px}
+.tabs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.q{border:1px solid var(--ln);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.q .en.qq{font-size:18px;margin-bottom:10px}
+.opts{display:grid;gap:8px}
+.opts button{direction:ltr;text-align:left;font-family:Spectral,serif;font-size:17px;border:1px solid var(--ln);background:var(--bg);border-radius:10px;padding:10px 12px;min-height:44px}
+.opts button.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}
+.opts button.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,transparent)}
+.why{margin-top:8px;font-size:16px}
+.why b.ok{color:var(--ok)}.why b.no{color:var(--bad)}
+.fib .en{font-size:18px}
+.fib input{font:16px Spectral,serif;width:9em;max-width:100%;border:0;border-bottom:2px solid var(--ac);background:transparent;color:var(--ink);padding:2px 4px;text-align:center}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.btn{border:0;background:var(--ac);color:#fff;border-radius:10px;padding:8px 16px;min-height:44px}
+.btn.ghost{background:var(--pn);color:var(--ink)}
+.ans{margin-top:10px;padding:10px 12px;background:var(--pn);border-radius:10px}
+.quote{font-family:Spectral,serif;font-style:italic;font-size:21px;direction:ltr;text-align:left;margin:0 0 4px;line-height:1.4}
+.who{font-size:15px;color:var(--mut)}
+.an ul{margin:8px 0;padding-right:20px}
+.model{direction:ltr;text-align:left;font-family:Spectral,serif;font-size:17px;line-height:1.6}
+.model p{margin:0 0 6px}
+.score{font-weight:700;color:var(--ac)}
+.done{display:flex;justify-content:center;margin-top:30px}
+.home li{margin:6px 0}
+.home a{color:var(--ac);font-weight:700}
+</style>
+
+<script>
+{
+const T={m:["t-m","احفظ"],u:["t-u","افهم"],s:["t-s","اقرأ بس"]};
+const tag=k=>`<span class="tag ${T[k][0]}">${T[k][1]}</span>`;
+
+/* ---------- DATA ---------- */
+const U=[
+{id:"catford",chip:"Catford",en:"Catford — Translation Shifts",pri:"m",
+sum:["التحويلات اللي تصير لما نترجم بين لغتين، ونبعد عن الترجمة كلمة بكلمة.","أكثر وحدة فيها أمثلة، وأغلب أسئلة تحديد النوع تجي منها."],
+blocks:[
+["tbl","معلومات لازم تحفظها",["",""],"ae",[
+["الاسم","John C. Catford"],["مين هو","Scottish linguist and phonetician"],["الكتاب","A Linguistic Theory of Translation (1965)"],["تعريف التحويل","Departures from formal correspondence in going from the SL to the TL"],["يعني","Deviations from word-for-word translation"],["النوعين","Level shifts · Category shifts"]]],
+["chain","خريطة التحويلات",[["Level shifts","بين القواعد والمفردات"],["Structure shifts","ترتيب الجملة أو المبني للمجهول"],["Class shifts","نوع الكلمة يتغير"],["Unit (rank) shifts","عبارة تصير كلمة"],["Intra-system shifts","المفرد والجمع وأداة التعريف"]]],
+["p","مستويات اللغة عند كاتفورد",["قسّم اللغة لأربعة مستويات:"],["lexis · grammar · phonology · graphology"]],
+["p","",["الترجمة بين الأصوات والكتابة مستحيلة.","عشان كذا التحويل في المستوى يصير بس بين القواعد والمفردات."],["grammar ↔ lexis"]],
+["terms","أنواع التحويل",[
+["Level shift","تحويل المستوى","شي نعبّر عنه بالقواعد في لغة، ونعبّر عنه بكلمة في اللغة الثانية، أو العكس.","m"],
+["Category shifts","تحويلات الفئة","أربعة أنواع: البنية، والنوع، والوحدة، وداخل النظام.","m"],
+["Structure shift","تحويل البنية","يتغير ترتيب الجملة، مثل الصفة قبل الاسم أو بعده، أو المبني للمعلوم والمجهول.","m"],
+["Class shift","تحويل النوع","الكلمة تتغير من اسم لفعل، أو من صفة لاسم، وهكذا.","m"],
+["Unit shift = rank shift","تحويل الوحدة أو الرتبة","عبارة أو جملة كاملة تصير كلمة وحدة، أو العكس.","m"],
+["Intra-system shift","تحويل داخل النظام","النظام موجود في اللغتين، لكن كل لغة تستخدمه بشكل مختلف: المفرد والجمع، المعدود وغير المعدود، وأداة التعريف.","m"]]],
+["tbl","الأمثلة: احفظها، منها تجي الأسئلة",["Shift","English","العربي"],"eea",[
+["Level: grammar → lexis","I have been writing.","ما زلتُ أكتب منذ مدة"],
+["Level: grammar → lexis","I was writing.","كنتُ أكتب حينها"],
+["Level: grammar → lexis","I will have been writing.","سأكون قد أتممتُ الكتابة بحلول…"],
+["Level: lexis → grammar","Wow!","هذا مذهل! / سبحان الله"],
+["Structure","The message was removed.","لقد قمتُ بإزالة رسالة"],
+["Structure","The car was stolen.","سُرقت السيارة"],
+["Class: noun → verb","I am happy to help you.","أنا سعيد بمساعدتك"],
+["Class: noun → verb","He approved the offer.","أعطى موافقةً على العرض"],
+["Class: noun → verb","He visited the city.","قام بزيارة إلى المدينة"],
+["Class: verb → noun","There is a probability of a change.","يُحتمل أن يطرأ تغيير"],
+["Class: adjective → noun","Proceed with caution.","كن حذراً"],
+["Class: prep. phrase → adjective","A first-class man.","رجل من الطراز الأول"],
+["Unit","Farewell!","أتركك في رعاية الله وحفظه"],
+["Unit","His eloquence","ما يتمتع به من قوة في الحجة"],
+["Unit","He glanced at the report.","ألقى نظرةً سريعة على التقرير"],
+["Intra-system: number","He gave me valuable advice.","قدّم لي نصيحةً ثمينة"],
+["Intra-system: number","He has a lot of information.","لديه معلومات كثيرة"],
+["Intra-system: number","advice, applause, scissors, trousers","نصائح، تصفيقات، مقص، بنطلون"],
+["Intra-system: articles","Man is prone to error.","الإنسان مطبوع على الخطأ"],
+["Intra-system: articles","Dignity, freedom, love","الكرامة، الحرية، الحب"]]],
+["trap","انتبه",["تحويل الوحدة اسمه الثاني تحويل الرتبة.","الأزمنة الإنجليزية لما تصير كلمة في العربي، مثل: منذ مدة، هذا تحويل مستوى، مو تحويل نوع.","أداة التعريف والمفرد والجمع كلها تحويل داخل النظام."]]
+],
+es:[
+["Explain Catford's translation shifts with examples.",["John Catford, a Scottish linguist, introduced translation shifts in his book A Linguistic Theory of Translation (1965).","He defines shifts as departures from formal correspondence when going from the SL to the TL.","There are two main types. The first is level shifts, which happen between grammar and lexis. For example, “I have been writing” becomes “ما زلت أكتب منذ مدة”, where the English tense becomes an Arabic adverb.","The second type is category shifts, which have four kinds.","Structure shifts change the order of the sentence, for example active and passive.","Class shifts change the word class, for example “أعطى موافقة” becomes “approved”.","Unit (rank) shifts change a phrase into one word, for example “أتركك في رعاية الله” becomes “Farewell”.","Intra-system shifts happen inside number and article systems, for example “معلومات كثيرة” becomes “a lot of information”.","In conclusion, shifts help the translation sound natural in the target language."]],
+["What is the difference between level shifts and category shifts?",["Level shifts happen between two linguistic levels: grammar and lexis.","For example, an English grammatical tense is expressed by an Arabic word such as “منذ مدة”.","Category shifts happen inside the same level and have four types: structure, class, unit and intra-system shifts.","For example, an Arabic noun such as “زيارة” becomes the English verb “visited”.","So level shifts move between levels, while category shifts change the category of an item."]]
+],
+mcq:[
+["Catford introduced translation shifts in:",["In Other Words (1992)","A Linguistic Theory of Translation (1965)","Approaches to Translation (1981)","A Textbook of Translation (1988)"],1,"كتاب كاتفورد سنة ١٩٦٥."],
+["Catford defines shifts as:",["Mistakes made by translators","Departures from formal correspondence","Cultural adaptations","Borrowed words"],1,"الابتعاد عن التطابق الشكلي."],
+["Level shifts are only possible between:",["phonology and graphology","grammar and lexis","lexis and phonology","graphology and grammar"],1,"بين القواعد والمفردات بس."],
+["“I have been writing” → “ما زلت أكتب منذ مدة” is a:",["Class shift","Unit shift","Level shift","Structure shift"],2,"الزمن صار كلمة: تحويل مستوى."],
+["“أعطى موافقة على العرض” → “He approved the offer” is a:",["Class shift","Intra-system shift","Level shift","Unit shift"],0,"الاسم صار فعل: تحويل نوع."],
+["“أتركك في رعاية الله وحفظه” → “Farewell!” is a:",["Structure shift","Unit shift","Class shift","Level shift"],1,"جملة صارت كلمة: تحويل وحدة."],
+["“معلومات كثيرة” → “a lot of information” is a:",["Intra-system shift","Class shift","Structure shift","Level shift"],0,"الجمع صار غير معدود: داخل النظام."],
+["Changing active to passive is a:",["Class shift","Unit shift","Structure shift","Level shift"],2,"تغيير بنية الجملة."],
+["Another name for unit shift is:",["Rank shift","Class shift","Level shift","System shift"],0,"تحويل الرتبة."],
+["“الكرامة” → “Dignity” (no article) is a:",["Unit shift","Intra-system shift","Class shift","Level shift"],1,"أداة التعريف: داخل النظام."],
+["“رجل من الطراز الأول” → “a first-class man” is a:",["Class shift","Level shift","Intra-system shift","Structure shift only"],0,"شبه جملة صارت صفة: تحويل نوع."],
+["Catford's four language levels are lexis, grammar, phonology and:",["semantics","graphology","pragmatics","syntax"],1,"الكتابة."]
+],
+fib:[
+["Catford's book was published in ___.","1965","السنة"],
+["Catford was a Scottish linguist and ___.","phonetician","عالم أصوات"],
+["Shifts are departures from formal ___.","correspondence","التطابق"],
+["Unit shifts are also called ___ shifts.","rank","الرتبة"],
+["Changing a noun into a verb is a ___ shift.","class","النوع"],
+["Singular and plural changes are ___ shifts.","intra-system|intrasystem","داخل النظام"]
+],
+sa:[
+["What are translation shifts?","Departures from word-for-word (formal) correspondence.","الابتعاد عن الترجمة الحرفية."],
+["Name Catford's two main types of shifts.","Level shifts and category shifts.","المستوى والفئة."],
+["Why are shifts between phonology and graphology impossible?","Because sounds and writing cannot be translated into another language's levels.","الأصوات والكتابة ما تنترجم."],
+["Name the four category shifts.","Structure, class, unit and intra-system.","البنية، النوع، الوحدة، داخل النظام."],
+["Give an example of a unit shift.","“ألقى نظرة سريعة” → “glanced”.","عبارة صارت فعل."]
+]},
+
+{id:"vinay",chip:"Vinay & Jakobson",en:"Vinay & Darbelnet and Jakobson",pri:"m",
+sum:["فيناي وداربلنيه قسموا طرق الترجمة لمباشرة وغير مباشرة.","وياكوبسون قسم الترجمة نفسها لثلاثة أنواع."],
+blocks:[
+["tbl","معلومات لازم تحفظها",["",""],"ae",[
+["الاسمين","Vinay & Darbelnet (1958)"],["التقسيم","Direct translation · Oblique (indirect) translation"],["المباشرة: ٣","Borrowing · Calque · Literal translation"],["غير المباشرة: ٤","Transposition · Modulation · Equivalence · Adaptation"]]],
+["chain","الترجمة المباشرة",[["Borrowing","نقترض الكلمة"],["Calque","نقترض التركيب"],["Literal","كلمة بكلمة"]]],
+["chain","الترجمة غير المباشرة",[["Transposition","نغيّر نوع الكلمة"],["Modulation","نغيّر زاوية النظر"],["Equivalence","مثل مقابل مثل"],["Adaptation","نغيّر المرجع الثقافي"]]],
+["tbl","الطرق السبع والأمثلة",["Procedure","وش تسوي","Example"],"eae",[
+["Borrowing","تاخذ الكلمة كما هي، عشان تسد فراغ في اللغة الهدف، وتنقل نكهة ثقافتها.","internet → إنترنت · قطن → cotton · فلافل → falafel"],
+["Calque","اقتراض بأقل تعديل: تترجم التركيب حرفياً.","Secretary General → الأمين العام · cornerstone → حجر الزاوية · Life is a journey → الحياة رحلة"],
+["Literal translation","كلمة بكلمة. تنفع بس للتعليم، وفي مستوى اللغة البسيط.","I drink tea → أنا أشرب الشاي · I love Helen → أنا أحب هيلين"],
+["Transposition","تغيّر نوع الكلمة بدون ما يتغير المعنى. إجبارية أو اختيارية.","الذين يؤتون الزكاة → zakat payers / those who pay zakat"],
+["Modulation","تغيّر زاوية النظر للمعنى.","It is not difficult → إنه أمر سهل · lend me your ears → أعرني اهتمامك · a piece of cake → أمر هيّن"],
+["Equivalence","نفس الرسالة بأسلوب أو تركيب مختلف. غالباً للأمثال والتعابير.","raining cats and dogs → تمطر كأفواه القِرب · A friend in need is a friend indeed → الصديق وقت الضيق · willy nilly → شئت أم أبيت"],
+["Adaptation","تغيّر الشي الثقافي أو تشرحه: تكافؤ في الموقف.","Hello → السلام عليكم / أهلاً"]]],
+["p","متى الترجمة الحرفية ما تنقبل؟",["لما تعطي معنى ثاني.","أو لما تطلع بدون معنى."]],
+["p","نوعين للاقتراض في التركيب",["المعجمي: ما يخرّب قواعد اللغة الهدف.","التركيبي: نترجم كلمات التركيب حرفياً، ونادر بين الإنجليزي والعربي."],["lexical calque · structural calque (science fiction)"]],
+["tbl","ياكوبسون: ثلاثة أنواع للترجمة (1959)",["Type","وش هو","Example"],"eae",[
+["Intralingual = rewording","داخل نفس اللغة: تعيد الصياغة بكلمات ثانية.","bachelor = unmarried man · ضياء ونور"],
+["Interlingual = translation proper","بين لغتين: الترجمة المعروفة.","take upon one's shoulders → يأخذ على عاتقه"],
+["Intersemiotic = transmutation","من كلام لشي مو كلام: صورة أو رقص.","a text → a picture · advertisements"]]],
+["trap","انتبه",["الترجمة الحرفية عند فيناي طريقة مباشرة، وعند نيومارك طريقة ترجمة للنص كامل. نفس الاسم، إطار مختلف.","التكافؤ عند فيناي يعني الأمثال والتعابير، مو مستويات التكافؤ عند منى بيكر.","ياكوبسون عاش من ١٨٩٦ إلى ١٩٨٢."]]
+],
+es:[
+["Discuss Vinay and Darbelnet's translation procedures with examples.",["Vinay and Darbelnet (1958) divided translation procedures into two groups: direct and oblique.","Direct translation has three procedures. Borrowing takes the word as it is, for example “internet” → “إنترنت”. Calque translates the structure literally, for example “Secretary General” → “الأمين العام”. Literal translation is word for word, for example “I drink tea” → “أنا أشرب الشاي”.","Oblique translation has four procedures. Transposition changes the part of speech, for example “those who pay zakat” → “zakat payers”. Modulation changes the point of view, for example “It is not difficult” → “إنه أمر سهل”. Equivalence gives the same message in a different style, for example “It is raining cats and dogs” → “تمطر كأفواه القرب”. Adaptation changes the cultural element, for example “Hello” → “السلام عليكم”.","In conclusion, the translator uses direct procedures when they work, and oblique procedures when literal translation gives another meaning or no meaning."]],
+["Explain Jakobson's three types of translation.",["Roman Jakobson (1959) classified translation into three types.","The first is intralingual translation, or rewording. It explains words with other words in the same language, for example “bachelor” = “unmarried man”.","The second is interlingual translation, or translation proper. It moves meaning from one language to another, for example “take upon one's shoulders” → “يأخذ على عاتقه”.","The third is intersemiotic translation, or transmutation. It changes verbal signs into non-verbal signs, such as a picture or a dance, as in advertisements.","In conclusion, Jakobson shows that translation is wider than moving between two languages."]]
+],
+mcq:[
+["Vinay and Darbelnet's model appeared in:",["1958","1965","1988","1992"],0,"سنة ١٩٥٨."],
+["Which is NOT a direct procedure?",["Borrowing","Calque","Literal translation","Modulation"],3,"التعديل غير مباشر."],
+["“internet” → “إنترنت” is:",["Calque","Borrowing","Adaptation","Transposition"],1,"اقتراض."],
+["“Secretary General” → “الأمين العام” is:",["Calque","Borrowing","Equivalence","Modulation"],0,"اقتراض تركيب."],
+["“It is not difficult” → “إنه أمر سهل” is:",["Transposition","Modulation","Adaptation","Literal"],1,"تغيير زاوية النظر."],
+["“A friend in need is a friend indeed” → “الصديق وقت الضيق” is:",["Equivalence","Calque","Borrowing","Literal"],0,"مثل مقابل مثل."],
+["“Hello” → “السلام عليكم” is:",["Modulation","Adaptation","Borrowing","Calque"],1,"تغيير ثقافي."],
+["“those who pay zakat” → “zakat payers” is:",["Transposition","Modulation","Equivalence","Adaptation"],0,"تغيير نوع الكلمة."],
+["Changing a part of speech without changing meaning is:",["Modulation","Transposition","Equivalence","Calque"],1,"الإبدال."],
+["Jakobson's “rewording” is:",["Interlingual","Intralingual","Intersemiotic","Literal"],1,"داخل نفس اللغة."],
+["Turning a text into a picture is:",["Intralingual","Interlingual","Intersemiotic translation","Borrowing"],2,"من كلام لصورة."],
+["Translation proper is:",["Interlingual","Intralingual","Intersemiotic","Adaptation"],0,"بين لغتين."],
+["Literal translation is unacceptable when it:",["is too short","gives another meaning or no meaning","uses Arabic","keeps the order"],1,"معنى ثاني أو بدون معنى."]
+],
+fib:[
+["Oblique translation has ___ procedures.","four|4","العدد"],
+["Direct translation has ___ procedures.","three|3","العدد"],
+["Jakobson calls intersemiotic translation ___.","transmutation","التحويل"],
+["Jakobson calls interlingual translation translation ___.","proper","الترجمة الحقيقية"],
+["Calque is a special kind of ___.","borrowing","الاقتراض"],
+["Changing the point of view is called ___.","modulation","التعديل"]
+],
+sa:[
+["What is borrowing?","Taking a word as it is to fill a gap in the TL.","تاخذ الكلمة كما هي."],
+["What is the difference between transposition and modulation?","Transposition changes the word class; modulation changes the point of view.","النوع ضد زاوية النظر."],
+["When is literal translation used?","For didactic purposes and at a low level of language.","للتعليم وفي اللغة البسيطة."],
+["What is adaptation?","Changing or explaining a cultural element.","تغيير ثقافي."],
+["Give an example of intralingual translation.","bachelor = unmarried man.","إعادة صياغة."]
+]},
+
+{id:"newmark",chip:"Newmark",en:"Newmark — 8 Methods of Translation",pri:"m",
+sum:["نيومارك رتّب طرق الترجمة الثمان على خط: من التركيز على النص الأصلي إلى التركيز على القارئ."],
+blocks:[
+["tbl","معلومات لازم تحفظها",["",""],"ae",[
+["الاسم","Peter Newmark"],["الطرق","Translation methods → the whole text"],["الإجراءات","Translation procedures → sentences and smaller units"],["الفكرة","A continuum from SL emphasis to TL emphasis"]]],
+["vee","شكل V: كل طريقة ومقابلتها",""],
+["tbl","مثال واحد بكل الطرق",["Method","الترجمة"],"ea",[["Source","It is raining cats and dogs."],
+["Word-for-word","إنها تكون تمطر قطط وكلاب"],["Literal","إنها تمطر قططاً وكلاباً"],["Communicative","إنها تمطر بغزارة"],["Idiomatic","إنها تمطر كأفواه القِرب"]]],
+["tbl","الطرق الثمان وأمثلتها",["Method","وش تسوي","Example"],"eae",[
+["1. Word-for-word","تحافظ على ترتيب الكلمات الإنجليزي، وتترجم كل كلمة لحالها بدون سياق.","The tall boy is reading a book → ال طويل ولد يكون يقرأ واحد كتاب"],
+["2. Literal","تصلّح القواعد، لكن تترجم الكلمات حرفياً.","يقرأ الولد الطويل كتاباً"],
+["3. Faithful","تنقل المعنى بدقة، وتحتفظ بالأشياء الثقافية بدون تكييف.","He is a real Scrooge → إنه سكروج حقيقي"],
+["4. Semantic","مثل الأمينة، بس تهتم بجمال وإيقاع النص.","The wind howled → زمجرت الرياح"],
+["5. Communicative","توصل الرسالة بوضوح للقارئ على طول.","Beware of the dog → احذر الكلب"],
+["6. Idiomatic","تحط تعابير ومصطلحات عربية، حتى لو ما كانت في الأصل.","He died → انتقل إلى رحمة الله"],
+["7. Free","تنقل المحتوى بدون الشكل: إعادة صياغة وأطول.","The early bird catches the worm → اللي يبدأ شغله بدري هو اللي ينجح"],
+["8. Adaptation","الأكثر حرية: تغيّر الثقافة والأسماء والمكان. للمسرحيات والشعر.","Romeo and Juliet → قيس وليلى · pub → المقهى"]]],
+["trap","انتبه",["الترجمة الدلالية والتواصلية متقابلتين في شكل V، وهذي أهم مقارنة عند نيومارك.","التكييف موجود عند فيناي كإجراء، وعند نيومارك كأحرّ طريقة.","مثال كأفواه القِرب يجي في فيناي تحت التكافؤ، وفي نيومارك تحت الاصطلاحية."]]
+],
+es:[
+["Explain Newmark's methods of translation.",["Peter Newmark distinguishes between translation methods, which apply to the whole text, and procedures, which apply to sentences and smaller units.","He puts the eight methods on a continuum, shaped like a V.","The source-language methods are word-for-word, literal, faithful and semantic. For example, word-for-word keeps the English order: “The tall boy is reading a book” → “ال طويل ولد يكون يقرأ واحد كتاب”.","The target-language methods are communicative, idiomatic, free and adaptation. For example, communicative translation gives the message clearly: “It is raining cats and dogs” → “إنها تمطر بغزارة”.","Adaptation is the freest method: “Romeo and Juliet” → “قيس وليلى”.","In conclusion, the translator chooses a method according to the text and the reader."]],
+["Compare semantic and communicative translation.",["Semantic and communicative translation are opposite methods in Newmark's V diagram.","Semantic translation is source-language oriented. It keeps the meaning of the original and gives weight to its aesthetic value, for example “The wind howled” → “زمجرت الرياح”.","Communicative translation is target-language oriented. It makes the message clear and acceptable to the reader, for example “Beware of the dog” → “احذر الكلب”.","So semantic translation focuses on the author, while communicative translation focuses on the reader."]]
+],
+mcq:[
+["Newmark's methods apply to:",["single words","the whole text","sentences only","sounds"],1,"النص كامل."],
+["Newmark's procedures apply to:",["the whole text","sentences and smaller units","the author","the client"],1,"الجمل والوحدات الصغيرة."],
+["Which method keeps the SL word order and translates words out of context?",["Literal","Word-for-word","Faithful","Free"],1,"كلمة بكلمة."],
+["“إنها تمطر قططاً وكلاباً” (correct grammar, literal words) is:",["Word-for-word","Literal","Communicative","Idiomatic"],1,"قواعد صح وكلمات حرفية."],
+["“He is a real Scrooge” → “إنه سكروج حقيقي” is:",["Faithful","Adaptation","Idiomatic","Free"],0,"يحتفظ بالمرجع الثقافي."],
+["Which method gives more weight to aesthetic value?",["Semantic","Literal","Free","Communicative"],0,"الدلالية."],
+["“Beware of the dog” → “احذر الكلب” is:",["Communicative","Semantic","Word-for-word","Faithful"],0,"الرسالة واضحة للقارئ."],
+["“He died” → “انتقل إلى رحمة الله” is:",["Idiomatic","Literal","Faithful","Semantic"],0,"تعبير اصطلاحي عربي."],
+["Content without form, usually longer, is:",["Free translation","Literal","Faithful","Semantic"],0,"الحرة."],
+["The freest method, used for plays and poetry, is:",["Free","Adaptation","Idiomatic","Communicative"],1,"التكييف."],
+["Which is a TL-biased method?",["Faithful","Semantic","Idiomatic","Literal"],2,"الاصطلاحية."]
+],
+fib:[
+["Newmark has ___ methods of translation.","8|eight","العدد"],
+["Semantic translation is the opposite of ___ translation.","communicative","التواصلية"],
+["Word-for-word is the opposite of ___.","adaptation","التكييف"],
+["Literal translation is the opposite of ___ translation.","free","الحرة"],
+["Faithful translation is the opposite of ___ translation.","idiomatic","الاصطلاحية"]
+],
+sa:[
+["Methods vs procedures?","Methods are for the whole text; procedures are for smaller units.","النص ضد الجمل."],
+["Name the four SL-biased methods.","Word-for-word, literal, faithful, semantic.","الأربع الأولى."],
+["Name the four TL-biased methods.","Communicative, idiomatic, free, adaptation.","الأربع الأخيرة."],
+["What is adaptation?","The freest method: the culture is rewritten for the target reader.","تغيير الثقافة كاملة."]
+]},
+
+{id:"letters",chip:"Letters",en:"Correspondence — Translating Letters",pri:"m",
+sum:["كيف تترجم الرسائل الرسمية وغير الرسمية بين الإنجليزي والعربي.","أطول وحدة، ومرتبطة بتمارين الترجمة: غالباً المقالي يجي منها."],
+blocks:[
+["p","أربعة أشياء تتكلم عنها في كل رسالة",["هذي الأربع هي هيكل أي جواب عن ترجمة رسالة."],["1. Purpose · 2. TL readership · 3. Translation problems · 4. Translation strategies"]],
+["p","ليش نحتاج المراسلات؟",["خمسة أسباب:"],["Maintaining a proper relationship · Evidence · Goodwill · Inexpensive and convenient · Formal communication"]],
+["tbl","أجزاء الرسالة الرسمية",["Part","فيه"],"ea",[
+["Heading","التاريخ، والموضوع، والعنوان، والتحية."],["Body","نص الرسالة."],["Closing","الختام، والتوقيع، والمرفقات."]]],
+["tbl","أنواع الرسائل",["Formal","Informal"],"ee",[
+["Official letters","Personal letters"],["Business letters","Love letters"],["Formal letters (job application)","Complaint letters"],["Formal occasions' letters","Letters to get action"],["Letters to the editor","Personal business (invitation) letters"],["Recommendation letters","E-mails and reader comments"]]],
+["p","أنواع الرسائل التجارية: ٦",[""],["inquiry · claim/complaint · application · approval/dismissal · recommendation · sales"]],
+["tbl","عبارات لازم تحفظها",["English","العربي"],"ea",[
+["Dear Sir,","سيدي العزيز / السيد … المحترم"],["(no English equivalent)","السلام عليكم ورحمة الله وبركاته، وبعد / من بعد التحية"],["Yours sincerely / faithfully","الداعي / وتفضلوا بقبول فائق الاحترام"],["To whom it may concern","إلى من يهمه الأمر"],["Enclosed is…","تجدون طيّه… / مرفقاً"],["Dear Sirs,","السادة الأعزاء"],["Congratulations","ألف مبروك / أصدق التهاني"],["You have done a fine job","أديت عملك على أكمل وجه"],["Best wishes","مع أصدق تمنياتي"],["Managing director","مدير عام"],["gift certificate (voucher)","قسيمة مجانية"],["Sales are final. No exchanges.","البضاعة التي تباع لا تستبدل ولا ترد"],["Hope springs eternal","الأمل ربيع دائم"],["For more details, please visit…","لمزيد من المعلومات، قم بزيارة موقعنا…"]]],
+["tbl","الاستراتيجيات المتكررة",["Strategy","وش هي ومثالها"],"ea",[
+["Transliteration","نكتب الاسم بحروف عربية: أوباما، جرينجر."],["Cultural equivalent","مقابل ثقافي: الداعي بدل الختام الإنجليزي."],["Cultural addition / compensation","نضيف ألقاب الاحترام: سيادة الرئيس، الموقّر."],["Classifier","نضيف كلمة توضح: مدينة بلاكبيرن الإنجليزية."],["Naturalization","نكيّف الكلمة: بكالوريوس، ماجستير."],["Trans-naturalization","نقل حرفي مع تكييف: دونات، فيديوهات."],["Arabization","نعرّبها: قسيمة بدل فاوتشر."],["Deletion","نحذف اللي ما له داعي، مثل العناوين."],["Transposition","نغيّر نوع الكلمة: الفعل يصير اسم. email us → راسلونا على البريد الإلكتروني"],["Generalization","نعمّم: مهرجان بدل كلمة طويلة."],["Overtranslation / expansion","نزيد للتوضيح."],["Translation label","ترجمة مؤقتة بين علامات تنصيص: تشبيك حاسوبي."]]],
+["tbl","النبرة: أي مستوى عربي نستخدم؟",["Letter","Tone in Arabic"],"ea",[
+["Official / business / formal","فصحى حديثة رسمية وبسيطة."],["Recommendation","فصحى أكاديمية، ومسموح ببعض المبالغة."],["Complaint","فصحى مؤدبة ولطيفة، بدون كلام قاسي."],["Personal / informal email","شبه رسمية، قريبة من الفصحى، بدون عامية محلية."],["Love letters","مزيج رسمي وشبه رسمي، ونحتفظ بالتكرار."]]],
+["p","رسالة الشكوى لازم تكون",[""],["concise · authoritative · factual · constructive · friendly"]],
+["trap","انتبه",["ما نترجم الرسالة الرسمية بلغة مزخرفة ومعقدة لمجرد إن كاتبها رئيس: رسالة أوباما بسيطة، فترجمتها بسيطة.","العامية المحلية والأسلوب البلاغي الزايد كلهم مرفوضين في الرسائل الشخصية. الحل الوسط هو شبه الرسمي.","إلى من يهمه الأمر لها صيغة وحدة بس، ما نغيّرها."]]
+],
+es:[
+["What four points should a translator consider when translating a letter? Explain with an example.",["When translating any letter, the translator considers four points.","First, the purpose of the translation, for example to show the cordial feelings in a personal letter.","Second, the type of TL readership, for example educated readers or the general public.","Third, the translation problems, such as cultural differences in openings and closings. For example, Arabic letters add a greeting like “السلام عليكم ورحمة الله وبركاته، وبعد”.","Fourth, the translation strategies, such as transliteration of names, cultural equivalent (“Yours sincerely” → “الداعي”) and cultural addition (“المحترم”).","In conclusion, the translator always keeps the TL reader in mind and uses simple, formal Modern Standard Arabic."]],
+["Discuss the problem of tone when translating informal letters into Arabic.",["English allows informal and colloquial language in personal letters, but written Arabic does not accept colloquial language freely.","If the translator uses a very formal or rhetorical style, the letter sounds strange or sarcastic.","If the translator uses local colloquial Arabic, the tone becomes too low and not acceptable in writing.","The best solution is a semi-formal tone, close to Modern Standard Arabic, which is warm but still acceptable to all Arab readers.","For example, “I'm really glad things are working out” can be translated in a semi-formal way, not in slang and not in rhetorical style."]]
+],
+mcq:[
+["The four points discussed for every letter are purpose, readership, problems and:",["layout","strategies","grammar","length"],1,"الاستراتيجيات."],
+["The least formal method of business communication is:",["Business letter","Memorandum","Email","Official letter"],2,"الإيميل."],
+["The heading of an official letter includes the date, subject line, address and:",["signature","salutation","enclosure","closing"],1,"التحية."],
+["“Yours sincerely” is often translated culturally as:",["مع حبي","الداعي","إلى اللقاء","شكراً"],1,"مقابل ثقافي."],
+["“To whom it may concern” → “إلى من يهمه الأمر” is a:",["Calque","Cultural equivalent","Borrowing","Transliteration"],1,"المقابل الثقافي الثابت."],
+["Adding “المحترم” or “سيادة الرئيس” is:",["Deletion","Cultural addition","Transliteration","Generalization"],1,"إضافة ثقافية."],
+["“Blackburn” → “مدينة بلاكبيرن الإنجليزية” uses a:",["Classifier","Calque","Deletion","Modulation"],0,"كلمة توضيحية."],
+["“BA” → “بكالوريوس” is:",["Naturalization","Adaptation","Deletion","Calque"],0,"تكييف الكلمة."],
+["“donuts” → “دونات” is:",["Arabization","Trans-naturalization","Deletion","Modulation"],1,"نقل حرفي مع تكييف."],
+["“voucher” → “قسيمة مجانية” is:",["Arabization","Transliteration","Borrowing","Literal"],0,"تعريب."],
+["Complaint letters should be concise, authoritative, factual, constructive and:",["angry","friendly","long","colloquial"],1,"لطيفة."],
+["The best tone for translating a personal letter into Arabic is:",["Rhetorical","Colloquial","Semi-formal","Classical"],2,"شبه رسمي."],
+["Which is a formal letter type?",["Love letter","Personal letter","Recommendation letter","Reader comment"],2,"التوصية رسمية."]
+],
+fib:[
+["“To whom it may concern” → إلى من يهمه الأمر is a cultural ___.","equivalent","مقابل"],
+["The closing of an official letter has the complimentary close, signature block and ___.","enclosure","المرفقات"],
+["Email is the ___ formal method of business communication.","least","الأقل"],
+["The standard written Arabic used in translation is called ___.","MSA|Modern Standard Arabic","الفصحى الحديثة"],
+["Writing names with Arabic letters is called ___.","transliteration","النقل الحرفي"]
+],
+sa:[
+["What is correspondence?","Written or digital communication exchanged by two or more parties.","تبادل رسائل مكتوبة أو إلكترونية."],
+["Name three types of business letters.","Inquiry, complaint, application.","استفسار، شكوى، طلب."],
+["Why do translators add greetings in Arabic letters?","Because Arabic culture uses respectful greetings that English does not.","ثقافة الاحترام العربية."],
+["Why avoid colloquial Arabic in translated letters?","Written Arabic does not accept colloquial language.","الكتابة العربية ما تقبل العامية."],
+["What should complaint letters be?","Concise, authoritative, factual, constructive and friendly.","مختصرة، واثقة، بالحقائق، بنّاءة، ولطيفة."]
+]},
+
+{id:"baker",chip:"Mona Baker",en:"Mona Baker — Levels of Equivalence",pri:"u",
+sum:["منى بيكر قسمت التكافؤ لخمسة مستويات، من الكلمة لين السياق."],
+blocks:[
+["tbl","معلومات لازم تحفظها",["",""],"ae",[
+["الكاتبة","Mona Baker"],["الكتاب","In Other Words: A Coursebook on Translation"],["عدد المستويات","5 levels of equivalence"]]],
+["chain","المستويات الخمسة: من الأصغر للأكبر",[["Word level","الكلمة"],["Above word level","التراكيب والتعابير"],["Grammatical","القواعد"],["Textual","النص والترابط"],["Pragmatic","السياق والمعنى الضمني"]]],
+["terms","شرح كل مستوى",[
+["Equivalence at word level","التكافؤ على مستوى الكلمة","معنى الكلمة الوحدة. ما فيه علاقة واحد لواحد بين الكلمة والمعنى.","m"],
+["Equivalence above word level","فوق مستوى الكلمة","مجموعات الكلمات: التلازم اللفظي والتعابير الاصطلاحية.","m"],
+["Grammatical equivalence","التكافؤ النحوي","الفئات النحوية، مثل المبني للمجهول.","m"],
+["Textual equivalence","التكافؤ النصي","مستوى النص: ترتيب الكلام والترابط.","m"],
+["Pragmatic equivalence","التكافؤ التداولي","كيف يُستخدم النص في موقف تواصلي: الكاتب والقارئ والثقافة.","m"]]],
+["tbl","الأمثلة اللي في المحاضرة",["Level","Example","الفكرة"],"eea",[
+["Word level","tennis player = 3 words in Romanian, 1 in Turkish","ما فيه تطابق بين عدد الكلمات والمعنى."],
+["Word level: strategy (g)","Translation by illustration: tagged teabags on a Lipton packet","لما الكلمة ما لها مقابل، نحط صورة."],
+["Idioms: strategy (d)","Translation by omission: “for good measure”","نحذف التعبير إذا ما له مقابل."],
+["Grammatical","Passive voice","الإنجليزي يكثر منه، والعربي يقلله ويستخدم: يتم + مصدر."],
+["Textual","Lexical cohesion: socialism → communist → East","سلسلة كلمات تربط النص."],
+["Pragmatic","Implicature: “What's your name, boy?”","نفهم أكثر من الكلام المقال."]]],
+["tbl","نوعين للترابط المعجمي",["Type","وش هو"],"ea",[
+["Reiteration","تكرار الكلمة أو مرادفها أو كلمة أعم منها."],["Collocation","كلمتين ترتبطان مع بعض عادةً في اللغة."]]],
+["p","الخلاصة",["الترجمة لازم تراعي ثلاثة سياقات، وتراعي الثقافة بعد."],["linguistic context · semantic context · pragmatic context"]]
+],
+es:[
+["Discuss Mona Baker's levels of equivalence.",["Mona Baker, in her book In Other Words, discusses five levels of equivalence.","The first is equivalence at word level, which deals with the meaning of single words. There is no one-to-one relationship between words and meanings.","The second is equivalence above word level, which deals with combinations of words such as collocations and idioms.","The third is grammatical equivalence, which deals with grammatical categories such as the passive voice.","The fourth is textual equivalence, which deals with word order and cohesion.","The fifth is pragmatic equivalence, which deals with how texts are used in communication, for example implicature.","In conclusion, the translator must consider the linguistic, semantic and pragmatic contexts, as well as culture."]]
+],
+mcq:[
+["Mona Baker's book is called:",["In Other Words","Approaches to Translation","A Linguistic Theory of Translation","The Translator's Invisibility"],0,"في كلمات أخرى."],
+["How many levels of equivalence does Baker discuss?",["3","4","5","8"],2,"خمسة."],
+["Idioms and collocations belong to:",["Word level","Above word level","Textual","Pragmatic"],1,"فوق مستوى الكلمة."],
+["The passive voice belongs to:",["Grammatical equivalence","Textual","Pragmatic","Word level"],0,"نحوي."],
+["Cohesion belongs to:",["Pragmatic","Textual equivalence","Grammatical","Word level"],1,"نصي."],
+["Implicature belongs to:",["Pragmatic equivalence","Textual","Grammatical","Above word"],0,"تداولي."],
+["Using a picture of a tagged teabag is translation by:",["omission","illustration","paraphrase","borrowing"],1,"صورة."],
+["Implicature means:",["understanding more than what is actually said","repeating words","using pictures","word order"],0,"المعنى الضمني."],
+["Repetition of a word or its synonym is:",["Collocation","Reiteration","Implicature","Illustration"],1,"التكرار."]
+],
+fib:[
+["Baker's book is In Other ___.","Words","الكلمة الأخيرة"],
+["There is no one-to-___ relationship between word and meaning.","one","واحد"],
+["Lexical cohesion has two types: reiteration and ___.","collocation","التلازم"],
+["Understanding more than what is said is called ___.","implicature","المعنى الضمني"]
+],
+sa:[
+["What is equivalence at word level?","The meaning of single words and expressions.","معنى الكلمة."],
+["What is textual equivalence?","Equivalence at text level: word order and cohesion.","النص والترابط."],
+["What is pragmatic equivalence?","How texts are used in communicative situations.","الاستخدام في الموقف."],
+["When do we use translation by illustration?","When a physical thing has no equivalent and space is limited.","لما الشي له صورة والمساحة قليلة."]
+]},
+
+{id:"overview",chip:"Overview",en:"L1A — Course Overview",pri:"u",
+sum:["أساسيات: وش الترجمة، ومين أطرافها، وأنواع النصوص، ومستويات التحليل."],
+blocks:[
+["terms","التعريفات",[
+["Translation","الترجمة","إنتاج نص في اللغة الهدف يمثل جوانب مهمة من النص الأصلي. فيها تفسير واتخاذ قرارات وإعادة صياغة وتقييم.","m"],
+["Translation as communication","الترجمة كتواصل","المترجم وسيط بين الكاتب الأصلي وقارئ اللغة الهدف.","u"],
+["Source text (ST)","النص المصدر","النص اللي تبدأ منه الترجمة.","m"],
+["Target text (TT)","النص الهدف","النص اللي ينتج لقارئ اللغة الهدف.","m"]]],
+["p","الترجمة الناجحة",["نتيجة قرارات مدروسة، مو استبدال كلمة بكلمة."],["informed choices, not mechanical substitution"]],
+["tbl","أطراف الترجمة",["Participant","دوره"],"ea",[
+["Source-text author","يكتب الرسالة الأصلية."],["Source audience","يفهم النص في لغته وثقافته."],["Translator","يحلل ويفسر ويبحث ويعيد الصياغة ويتوسط."],["Target audience","يستقبل النص المترجم."],["Client / commissioner","يحدد الهدف والمواصفات والمصطلحات."],["Publisher / institution","يفرض الأسلوب والتنسيق والجودة."]]],
+["tbl","أنواع النصوص",["Text type","هدفه"],"ea",[
+["Informative","ينقل معلومات."],["Expressive","يبرز صوت الكاتب وأسلوبه."],["Operative","يأثر على سلوك القارئ أو رأيه."],["Hybrid","يجمع أكثر من وظيفة."]]],
+["tbl","مستويات تحليل الترجمة",["Level","فيه"],"ea",[
+["Lexical","الكلمات والتلازم والتعابير والمصطلحات."],["Grammatical","الزمن، والمبني للمجهول، والتطابق، وترتيب الكلمات، وأدوات التعريف."],["Textual","الترابط والتماسك وترتيب المعلومات."],["Pragmatic","النية، والمعنى الضمني، والأدب، والسجل اللغوي."],["Cultural","المؤسسات والعادات والإشارات الثقافية والقيم."],["Stylistic","النبرة والرسمية والإيقاع والتأكيد."]]],
+["p","تقييم الترجمة: ٥ معايير",[""],["accuracy · naturalness · functionality · coherence · style"]],
+["p","الترجمة تختلف عن",[""],["interpreting · adaptation · paraphrase · transcreation"]]
+],
+mcq:[
+["A successful translation is the result of:",["mechanical substitution","informed choices","word-for-word","guessing"],1,"قرارات مدروسة."],
+["Who may determine purpose, terminology and constraints?",["The target audience","The client/commissioner","The source audience","The author"],1,"العميل."],
+["Texts that aim to influence readers' behavior are:",["Informative","Expressive","Operative","Hybrid"],2,"التأثيرية."],
+["Collocations and idioms are at the:",["Lexical level","Pragmatic level","Cultural level","Stylistic level"],0,"المعجمي."],
+["Implicature and politeness are at the:",["Lexical level","Grammatical level","Pragmatic level","Textual level"],2,"التداولي."],
+["Cohesion and coherence are at the:",["Textual level","Cultural level","Lexical level","Stylistic level"],0,"النصي."],
+["Customs and allusions are at the:",["Cultural level","Grammatical level","Lexical level","Textual level"],0,"الثقافي."]
+],
+fib:[
+["The text from which translation begins is the ___ text.","source","المصدر"],
+["Texts that combine several functions are ___ texts.","hybrid","المختلطة"],
+["Texts that foreground the author's voice are ___ texts.","expressive","التعبيرية"]
+],
+sa:[
+["Define translation.","Producing a TL text that represents relevant aspects of an SL text.","إنتاج نص هدف يمثل النص الأصلي."],
+["Name the four text types.","Informative, expressive, operative, hybrid.","معلوماتي، تعبيري، تأثيري، مختلط."],
+["Name the six levels of analysis.","Lexical, grammatical, textual, pragmatic, cultural, stylistic.","الست المستويات."]
+]},
+
+{id:"general",chip:"General texts",en:"L1B — Introduction to General Translation",pri:"u",
+sum:["النص العام: موضوعه عام، ولغته بسيطة، وموجّه لقارئ غير متخصص."],
+blocks:[
+["terms","التعريف",[
+["General text","النص العام","نص عن موضوع عام، ما فيه تعقيد تقني، وموجّه لقارئ غير متخصص.","m"]]],
+["p","أهم ٣ خصائص",[""],["1. Non-technicality / non-specialization · 2. Simple language and style · 3. General subject matter"]],
+["p","كل الخصائص",[""],["non-technicality · non-specialism · simple language · simple grammar · simple lexis · simple style · non-frozen formal tone · general subject · interesting topic · reader-orientation · non-specialized readership"]],
+["p","أمثلة النصوص العامة",[""],["correspondence · website contents · leaflets and notices · advertisements · recipes · newspapers · songs and TV series · popular fiction · jokes · conversation · general translation of non-general texts"]],
+["tbl","جدول نيومارك لأنواع النصوص (١٩٨٨)",["Expressive","Informative","Vocative"],"eee",[
+["Serious imaginative literature","Scientific textbook","Notices"],["Personal correspondence","Technological report","Instructions"],["","Commercial paper","Publicity"],["","Industrial article","Popular fiction"]]],
+["p","",["الجدول مبني على نظرية بوهلر لوظائف اللغة الثلاث."],["Bühler's functional theory of language"]],
+["trap","انتبه",["القصص الشعبية في جدول نيومارك تحت الوظيفة الندائية، مو التعبيرية.","الرسائل الشخصية تحت التعبيرية."]]
+],
+mcq:[
+["A general text is intended for:",["specialists","a non-specialist readership","lawyers only","scientists"],1,"قارئ غير متخصص."],
+["Which is one of the three basic characteristics?",["Technical terms","General subject matter","Frozen formal tone","Specialized readers"],1,"الموضوع العام."],
+["Newmark's text-type diagram is based on:",["Catford","Bühler's functional theory","Jakobson","Baker"],1,"بوهلر."],
+["Notices and instructions are:",["Expressive","Informative","Vocative","Hybrid"],2,"ندائية."],
+["Scientific textbooks are:",["Informative","Vocative","Expressive","Operative"],0,"معلوماتية."],
+["Personal correspondence is:",["Informative","Expressive","Vocative","Technical"],1,"تعبيرية."],
+["Popular fiction in Newmark's table is:",["Expressive","Informative","Vocative","Technical"],2,"ندائية."]
+],
+fib:[
+["Newmark's three functions are expressive, informative and ___.","vocative","الندائية"],
+["Newmark's diagram is based on ___'s theory.","Bühler|Buhler","العالم"]
+],
+sa:[
+["Define a general text.","A text on a general topic for non-specialist readers.","موضوع عام لقارئ عادي."],
+["Name the three basic characteristics of general texts.","Non-technicality, simple language and style, general subject matter.","الثلاث الأساسية."],
+["Give four types of general texts.","Correspondence, advertisements, recipes, popular fiction.","أمثلة."]
+]},
+
+{id:"practice",chip:"Practice",en:"Translation Practice — Model Answers",pri:"m",
+sum:["تمارين الترجمة اللي في الملفات، مع ترجمة نموذجية لكل وحدة.","حاول تترجم بنفسك أول، بعدين اضغط وشوف."],
+blocks:[
+["tbl","معايير التصحيح: من ١٠ درجات",["Criterion","وش يبون","Marks"],"eae",[
+["Accuracy and meaning","المعنى صح، بدون حذف أو تغيير معلومة مهمة.","3"],["Grammar and structure","قواعد وتركيب وعلامات ترقيم صحيحة.","2"],["Vocabulary","اختيار الكلمات المناسبة.","2"],["Style and tone","نبرة النص: شخصي، مؤدب، مقنع.","2"],["Fluency","ترجمة واضحة وطبيعية ومرتبة.","1"]]],
+["p","أهم شي",["يصححون على نقل المعنى والهدف، مو الترجمة كلمة بكلمة."],["meaning and purpose, not word-for-word"]],
+["p","نصائح سريعة من العربي للإنجليزي",["الجملة العربية تبدأ بالفعل، والإنجليزية تبدأ بالفاعل.","الحقائق العامة نكتبها بالمضارع البسيط.","استخدم روابط بسيطة:"],["Tourism is… · Many people travel… · Present Simple · Also · Therefore · In addition"]]
+],
+tp:[
+["Practice 1: Tourism (Arabic → English)","ar","تُعد السياحة من أهم مصادر الدخل القومي للعديد من الدول حول العالم. فهي تساهم في توفير ملايين فرص العمل للشباب وتدعم الاقتصاد المحلي. كما تساعد السياحة في تطوير البنية التحتية مثل الفنادق والمطارات وشبكات النقل.","Tourism is one of the most important sources of national income for many countries around the world. It helps provide millions of job opportunities for young people and supports the local economy. Tourism also helps develop infrastructure such as hotels, airports and transport networks.",[["Tourism is…","الجملة تبدأ بالفاعل، مو بالفعل."],["helps provide","مقابل: تساهم في توفير."]]],
+["Practice 1: Cultural tourism (Arabic → English)","ar","يسافر الكثير من الناس لاستكشاف الثقافات المختلفة والتعرف على عادات الشعوب وتقاليدها. تساعد زيارة المتاحف والمواقع الأثرية في فهم تاريخ الحضارات القديمة. إن السفر يوسع مدارك الإنسان ويعزز قيم التسامح والتعايش السلمي بين الأمم.","Many people travel to explore different cultures and learn about the customs and traditions of other peoples. Visiting museums and archaeological sites helps us understand the history of ancient civilizations. Travel broadens our horizons and promotes the values of tolerance and peaceful coexistence among nations.",[["Broadens horizons","يوسع المدارك: مقابل جاهز."]]],
+["Practice 1: Ecotourism (Arabic → English)","ar","تهدف السياحة البيئية إلى الاستمتاع بالطبيعة دون الإضرار بالبيئة أو الحياة البرية. يفضل المسافرون في هذا النوع زيارة المحميات الطبيعية والغابات والجبال. يجب على كل سائح الحفاظ على نظافة الأماكن التي يزورها لحمايتها للأجيال القادمة.","Ecotourism aims to let people enjoy nature without harming the environment or wildlife. Travellers who choose this type of tourism prefer to visit nature reserves, forests and mountains. Every tourist must keep the places they visit clean to protect them for future generations.",[["Wildlife · Nature reserves","المصطلحات من المفردات المساعدة."]]],
+["Practice 1: Planning a trip (Arabic → English)","ar","يبدأ التخطيط الجيد لأي رحلة باختيار الوجهة المناسبة وتحديد الميزانية. من الضروري حجز تذاكر الطيران والفنادق مبكراً للحصول على أفضل الأسعار. ولا تنسَ تجهيز حقيبة السفر والتأكد من صلاحية جواز السفر قبل موعد المغادرة.","Good planning for any trip starts with choosing a suitable destination and setting a budget. It is necessary to book flights and hotels early to get the best prices. And do not forget to pack your suitcase and make sure your passport is valid before the departure date.",[["make sure your passport is valid","تحويل نوع: صلاحية جواز السفر صارت جملة فيها صفة."]]],
+["Practice 1: Domestic tourism (Arabic → English)","ar","تُشجع الكثير من الحكومات مواطنيها على ممارسة السياحة الداخلية واستكشاف مدنهم الجميلة. تتميز السياحة الداخلية بانخفاض تكلفتها وسهولة التنقل مقارنة بالسفر إلى الخارج. كما أنها تنشط التجارة المحلية وتزيد من وعي المواطنين بتاريخ بلادهم.","Many governments encourage their citizens to travel within their own country and explore its beautiful cities. Domestic tourism is low in cost and makes getting around easy compared with travelling abroad. It also stimulates local trade and increases citizens' awareness of their country's history.",[["Stimulates trade","تنشط التجارة."]]],
+["Practice 2: Email (English → Arabic)","en","Subject: Request for Missing Graduation Documents\n\nDear Mr. Saleh,\n\nWe have reviewed your graduation file and found that a copy of your national ID and your internship completion letter are missing. Please upload both documents through the student portal by Thursday, 8 October. If you have already submitted them, reply to this email with the submission reference number so that we can check your record.\n\nKind regards,\nGraduation Unit\nNorth Valley University","الموضوع: طلب استكمال وثائق التخرج\n\nالسيد صالح المحترم،\nالسلام عليكم ورحمة الله وبركاته، وبعد،\n\nفقد راجعنا ملف تخرجكم، وتبيّن لنا نقص صورة من الهوية الوطنية وخطاب إتمام التدريب. نرجو التكرم برفع الوثيقتين عبر بوابة الطالب في موعد أقصاه يوم الخميس الموافق ٨ أكتوبر. وإن كنتم قد أرسلتموهما مسبقاً، فنرجو الرد على هذه الرسالة مع ذكر الرقم المرجعي للإرسال، لنتمكن من مراجعة سجلكم.\n\nوتقبلوا خالص التحية،\nوحدة التخرج\nجامعة نورث فالي",[["Dear Mr. Saleh","السيد صالح المحترم: مقابل ثقافي."],["Cultural addition","أضفنا السلام عليكم ورحمة الله وبركاته."],["North Valley University","نقل حرفي: جامعة نورث فالي."],["Kind regards","وتقبلوا خالص التحية."]]],
+["Practice 4: Transfer request (Arabic → English)","ar","سعادة/ ____ [المسمى الوظيفي] [اسم الجهة الحكومية]\nالسلام عليكم ورحمة الله وبركاته، وبعد،\nالموضوع: طلب نقل موظف\nأتقدم إلى سعادتكم بطلب نقلي من [القسم الحالي] إلى [القسم المطلوب] للأسباب التالية:\nالبيانات الشخصية: الاسم الرباعي، الرقم الوظيفي، رقم الهوية الوطنية، المسمى الوظيفي، المرتبة، الدرجة، تاريخ التعيين، مقر العمل الحالي.\nعلماً بأنني على استعداد تام لتسليم جميع المهام والأعمال الموكلة إليّ قبل الانتقال، وسأحرص على عدم تعطيل سير العمل.\nأرجو من سعادتكم النظر في طلبي بعين الاعتبار واتخاذ ما ترونه مناسباً، ولكم جزيل الشكر والامتنان.\nوتفضلوا بقبول فائق الاحترام والتقدير،","His Excellency ____ [Job Title], [Government Entity]\nDear Sir,\nSubject: Employee Transfer Request\nI am writing to request my transfer from [current department] to [requested department] for the following reasons:\nPersonal details: Full name, Employee number, National ID number, Job title, Rank, Grade, Date of appointment, Current workplace.\nI would like to confirm that I am fully prepared to hand over all the tasks assigned to me before the transfer, and I will make sure that the workflow is not disrupted.\nI kindly ask you to consider my request and take whatever action you deem appropriate. Thank you very much for your kind attention.\nYours faithfully,",[["His Excellency","سعادة."],["Dear Sir","مقابل ثقافي للسلام عليكم ورحمة الله وبركاته، وبعد."],["Full name","الاسم الرباعي: تعميم."],["Yours faithfully","وتفضلوا بقبول فائق الاحترام والتقدير."]]],
+["Practice 6: Official letter (English → Arabic)","en","MTI/2026/0842\nDecember 5, 2026\nTo: Director of International Trade Relations, Ministry of Commerce\nSubject: Request for Bilateral Compliance Review and Expedited Clearance\n\nDear Sir/Madam,\nFollowing our recent consultation regarding cross-border agricultural supply chains, our office kindly requests a joint compliance review of shipment batch AG-409 prior to its arrival at the port of entry.\nIn light of updated phytosanitary standards, timely verification is essential to avoid unnecessary demurrage fees and delays in regional distribution. Please find attached the certified documentation and audit summary for your review.\nWe look forward to your prompt feedback and continued cooperation.\n\nSincerely,\nNadia Al-Mansoor\nHead of Regulatory Affairs, Horizon Logistics Group","الرقم: MTI/2026/0842\nالتاريخ: ٥ ديسمبر ٢٠٢٦م\nسعادة مدير إدارة العلاقات التجارية الدولية بوزارة التجارة المحترم\nالموضوع: طلب مراجعة امتثال ثنائية وتسريع الإفراج\n\nالسلام عليكم ورحمة الله وبركاته، وبعد،\nفإلحاقاً بمشاورتنا الأخيرة بشأن سلاسل الإمداد الزراعية العابرة للحدود، يتشرف مكتبنا بطلب إجراء مراجعة امتثال مشتركة للشحنة رقم AG-409 قبل وصولها إلى ميناء الدخول.\nونظراً لتحديث معايير الصحة النباتية، فإن التحقق في الوقت المناسب ضروري لتجنب غرامات التأخير غير الضرورية والتأخر في التوزيع الإقليمي. وتجدون مرفقاً الوثائق المصدّقة وملخص التدقيق لاطلاعكم.\nونتطلع إلى ملاحظاتكم العاجلة واستمرار تعاونكم.\n\nوتفضلوا بقبول فائق الاحترام والتقدير،\nنادية المنصور\nرئيسة الشؤون التنظيمية، مجموعة هورايزن اللوجستية",[["Following our recent consultation","فإلحاقاً بمشاورتنا: عبارة رسمية عربية."],["phytosanitary standards","معايير الصحة النباتية."],["demurrage fees","غرامات التأخير."],["Please find attached","تجدون مرفقاً."],["Sincerely","وتفضلوا بقبول فائق الاحترام والتقدير."]]]
+],
+mcq:[
+["In the rubric, the criterion with the most marks is:",["Fluency","Accuracy and meaning","Vocabulary","Style"],1,"الدقة ٣ درجات."],
+["Students are assessed mainly on:",["word-for-word accuracy","preserving meaning and purpose","handwriting","length"],1,"المعنى والهدف."],
+["Fluency and presentation is worth:",["1 mark","2 marks","3 marks","4 marks"],0,"درجة وحدة."]
+],
+fib:[
+["The rubric total is ___ marks.","10|ten","المجموع"],
+["Accuracy and meaning is worth ___ marks.","3|three","الدرجات"]
+],
+sa:[
+["What is the main criterion in the translation rubric?","Accuracy: conveying the original meaning.","الدقة."],
+["How do you start an English sentence translated from Arabic?","With the subject, not the verb.","بالفاعل."]
+]}
+];
+
+const MAP=[["MCQ","اختيار من متعدد"],["Identify","حدد نوع التحويل أو الطريقة"],["Fill in the blanks","أسماء وسنوات ومصطلحات"],["Essay","اشرح مع أمثلة",1],["Translation","ترجمة نص أو رسالة",1]];
+
+const TRAPS=["تحويل الوحدة اسمه الثاني تحويل الرتبة.","الترجمة الحرفية عند فيناي إجراء مباشر، وعند نيومارك طريقة للنص كامل.","التكييف موجود عند فيناي وعند نيومارك.","التكافؤ عند فيناي يعني الأمثال، وعند منى بيكر يعني خمسة مستويات.","مثال تمطر كأفواه القِرب: عند فيناي تكافؤ، وعند نيومارك ترجمة اصطلاحية.","في جدول نيومارك، القصص الشعبية تحت الوظيفة الندائية.","محاضرة منى بيكر فيها بس استراتيجيتين: الصورة، والحذف."];
+
+/* ---------- STATE ---------- */
+let S={m:{},f:{},k:{},d:{}};
+const KEY="tr126-v1";
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const tab={};
+
+/* ---------- RENDER ---------- */
+const $=s=>document.querySelector(s);
+const cls=l=>l==="e"?"en":"";
+const AR=/[\u0600-\u06FF]/,LA=/[A-Za-z]/;
+const side=x=>`<span class="${AR.test(x)?"":"en"}" style="display:block">${x.trim()}</span>`;
+function cell(c,l){
+ if(c.includes("→")&&AR.test(c)&&LA.test(c))return `<td>${c.split(" · ").map(it=>{const [a,b]=it.split("→");return `<div style="margin:2px 0 8px">${side(a)}${b!==undefined?`<span style="color:var(--mut)">↓</span>`+side(b):""}</div>`}).join("")}</td>`;
+ let k=cls(l);if(l==="a"&&!AR.test(c)&&LA.test(c))k="en";if(l==="e"&&AR.test(c)&&!LA.test(c))k="";
+ return `<td class="${k}">${c}</td>`;
+}
+function tbl(t,h,l,rows){
+ const head=h.some(x=>x)?`<thead><tr>${h.map((x,i)=>`<th class="${cls(l[i])}">${x}</th>`).join("")}</tr></thead>`:"";
+ return `<section>${t?`<h3>${t}</h3>`:""}<table class="${h.length>2?"stack":""}" ${/^e+$/.test(l)?'dir="ltr"':""}>${head}<tbody>${rows.map(r=>`<tr>${r.map((c,i)=>cell(c,l[i])).join("")}</tr>`).join("")}</tbody></table></section>`;
+}
+function block(b){
+ const [k,t]=b;
+ if(k==="tbl")return tbl(t,b[2],b[3],b[4]);
+ if(k==="terms")return `<section><h3>${t}</h3><div class="cards">${b[2].map(x=>`<div class="card"><span class="en">${x[0]}</span><div class="tr">${x[1]}</div><p>${x[2]}</p>${tag(x[3])}</div>`).join("")}</div></section>`;
+ if(k==="steps")return `<section><h3>${t}</h3>${b[2].map(g=>`${g.t?`<h4>${g.t}</h4>`:""}<ol class="steps">${g.i.map(s=>s[0]==="*"?`<li class="hot"><b>${s.slice(1)}</b></li>`:`<li>${s}</li>`).join("")}</ol>`).join("")}</section>`;
+ if(k==="p")return `<section><h3>${t}</h3>${b[2].map(s=>`<p style="margin:4px 0">${s}</p>`).join("")}${b[3]?b[3].map(s=>`<span class="en" style="font-weight:600;margin-top:6px">${s}</span>`).join(""):""}</section>`;
+ if(k==="trap")return `<section class="trap"><b>${t}</b><ul>${b[2].map(s=>`<li>${s}</li>`).join("")}</ul></section>`;
+ if(k==="gen")return `<section><h3>${t}</h3><div class="cards">${b[2].map(x=>`<div class="card"><span class="en">${x[0]}</span><p>${x[1]}</p>${x[2]!=="—"?`<span class="en" style="font-size:16px;color:var(--ac)">${x[2]}</span>`:""}</div>`).join("")}</div></section>`;
+ if(k==="vee")return `<section><h3>${t}</h3><svg viewBox="0 0 600 270" role="img" aria-label="Newmark V diagram" style="width:100%;max-width:640px;direction:ltr;color:var(--ink)"><polyline points="170,40 300,250 430,40" fill="none" stroke="var(--ac)" stroke-width="4"/><text x="160" y="24" text-anchor="end" font-size="17" font-weight="600">SL emphasis</text><text x="440" y="24" font-size="17" font-weight="600">TL emphasis</text>${[["Word-for-word","Adaptation",60],["Literal","Free",105],["Faithful","Idiomatic",150],["Semantic","Communicative",195]].map(([l,r,y])=>{const x=170+(y-40)*130/210;return `<line x1="${x}" y1="${y}" x2="${600-x}" y2="${y}" stroke="var(--mut)" stroke-dasharray="4 5"/><text x="${x-10}" y="${y+6}" text-anchor="end" font-size="21">${l}</text><text x="${610-x}" y="${y+6}" font-size="21">${r}</text>`}).join("")}</svg><p style="margin:6px 0 0">الخط المنقط يربط كل طريقة بالطريقة المقابلة لها.</p></section>`;
+ if(k==="svg")return `<section><h3>${t}</h3>${b[2]}</section>`;
+ if(k==="bars")return `<section><h3>${t}</h3><div class="bars">${b[2].map(r=>`<div><span class="en">${r[0]}</span><i style="width:${r[1]}%"></i></div>`).join("")}</div></section>`;
+ if(k==="chain")return `<section><h3>${t}</h3><div class="chain">${b[2].map(r=>`<div><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div></section>`;
+ return "";
+}
+function analysis(u){
+ if(!u.an)return "";
+ return `<section><h3>التحليل</h3>
+ <div class="card" style="margin-bottom:14px"><b>طريقة كتابة التحليل في الاختبار</b>
+ <ol style="margin:6px 0;padding-right:20px"><li>مين قال الجملة ومتى.</li><li>وش معناها ببساطة.</li><li>وش الموضوع أو الرمز اللي ترتبط فيه.</li></ol>
+ <div class="model"><p>This line is said by ___ when ___.</p><p>It shows that ___.</p><p>It connects to the theme of ___.</p></div></div>
+ ${u.an.map((a,i)=>`<div class="q an"><p class="quote">“${a[0].replace(/^“|”$/g,"")}”</p><span class="en who">${a[1]}</span><ul>${a[2].map(s=>`<li>${s}</li>`).join("")}</ul><button class="btn ghost" data-rev="an-${u.id}-${i}">التحليل بالإنجليزي</button><div class="ans model" id="an-${u.id}-${i}" hidden>${a[3].map(s=>`<p>${s}</p>`).join("")}</div></div>`).join("")}</section>`;
+}
+function tpr(u){
+ if(!u.tp)return "";
+ return `<section><h3>تمارين الترجمة</h3>${u.tp.map((p,i)=>`<div class="q"><b>${p[0]}</b><div class="${p[1]==="en"?"en":""}" style="white-space:pre-line;margin:8px 0;font-size:17px">${p[2]}</div><button class="btn ghost" data-rev="tp-${u.id}-${i}">الترجمة النموذجية</button><div class="ans" id="tp-${u.id}-${i}" hidden><div class="${p[1]==="ar"?"en":""}" style="white-space:pre-line;font-size:17px">${p[3]}</div><h4 style="margin:12px 0 4px">ليش ترجمناها كذا</h4>${p[4].map(n=>`<div style="margin:6px 0"><span class="en" style="font-weight:600">${n[0]}</span><div>${n[1]}</div></div>`).join("")}</div></div>`).join("")}</section>`;
+}
+function essays(u){
+ if(!u.es)return "";
+ return `<section><h3>المقالي</h3><p style="margin:0 0 10px">أسئلة مقالية متوقعة. كل جواب: تعريف، شرح مع أمثلة، وخاتمة.</p>
+ ${u.es.map((e,i)=>`<div class="q"><span class="en qq">${e[0]}</span><button class="btn ghost" data-rev="es-${u.id}-${i}">الجواب النموذجي</button><div class="ans model" id="es-${u.id}-${i}" hidden>${e[1].map(s=>`<p>${s}</p>`).join("")}</div></div>`).join("")}</section>`;
+}
+function mcq(u){
+ let right=0,done=0;
+ const html=u.mcq.map((q,i)=>{
+  const id=u.id+"-"+i,c=S.m[id];
+  if(c!=null){done++;if(c===q[2])right++}
+  return `<div class="q"><span class="en qq">${i+1}. ${q[0]}</span><div class="opts">${q[1].map((o,j)=>{
+   let k="";if(c!=null){if(j===q[2])k="ok";else if(j===c)k="no"}
+   return `<button class="${k}" data-q="${id}" data-j="${j}" ${c!=null?"aria-disabled=true":""}>${"ABCD"[j]}) ${o}</button>`}).join("")}</div>
+   ${c!=null?`<div class="why"><b class="${c===q[2]?"ok":"no"}">${c===q[2]?"صح":"غلط"}</b> — ${q[3]}</div>`:""}</div>`}).join("");
+ return `<p class="score">النتيجة: ${right} من ${u.mcq.length}</p>${html}<button class="btn ghost" data-reset="${u.id}">عيد الأسئلة</button>`;
+}
+const norm=s=>String(s).toLowerCase().replace(/[^a-z0-9\u0600-\u06FF ]/g,"").replace(/\s+/g," ").trim();
+function fib(u){
+ return u.fib.map((f,i)=>{
+  const id="f-"+u.id+"-"+i,v=S.f[id]||"",chk=S.k[id];
+  const ok=chk&&f[1].split("|").some(a=>norm(a)===norm(v));
+  const parts=f[0].split("___");
+  return `<div class="q fib"><span class="en">${i+1}. ${parts[0]}<input id="${id}" value="${v.replace(/"/g,"&quot;")}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="blank">${parts[1]||""}</span>
+  <div class="row"><button class="btn" data-chk="${id}">تحقق</button><span style="color:var(--mut);font-size:15px">تلميح: ${f[2]}</span></div>
+  ${chk?`<div class="why"><b class="${ok?"ok":"no"}">${ok?"صح":"الجواب الصحيح:"}</b>${ok?"":`<span class="en" style="font-weight:600">${f[1].split("|")[0]}</span>`}</div>`:""}</div>`}).join("");
+}
+function sa(u){
+ return `<p style="margin:0 0 10px">جاوب في راسك أو في ورقة بسطر واحد، بعدين اضغط وشوف.</p>`+u.sa.map((s,i)=>`<div class="q"><span class="en qq">${i+1}. ${s[0]}</span><button class="btn ghost" data-rev="sa-${u.id}-${i}">شوف الجواب</button><div class="ans" id="sa-${u.id}-${i}" hidden><span class="en" style="font-weight:600">${s[1]}</span><div>${s[2]}</div></div></div>`).join("");
+}
+function practice(u){
+ const t=tab[u.id]||"mcq";
+ const body=t==="mcq"?mcq(u):t==="fib"?fib(u):sa(u);
+ return `<section id="prac"><h3>تدريب</h3><div class="tabs" role="tablist">
+ <button class="${t==="mcq"?"on":""}" data-tab="mcq">اختيار من متعدد</button>
+ <button class="${t==="fib"?"on":""}" data-tab="fib">الفراغات</button>
+ <button class="${t==="sa"?"on":""}" data-tab="sa">جواب قصير</button></div><div id="pbody">${body}</div></section>`;
+}
+function home(){
+ return `<section class="home"><h3>ترتيب المذاكرة</h3><ol class="steps">${U.map(u=>`<li><a href="#${u.id}"><span class="en" style="display:inline">${u.chip}</span></a> ${tag(u.pri)}<div style="font-size:15px;color:var(--mut)">${u.sum[0]}</div></li>`).join("")}</ol></section>
+ <section><h3>معنى العلامات</h3><p style="margin:4px 0">${tag("m")} لازم تحفظه حرفياً، يجي في الفراغات والاختيار.</p><p style="margin:4px 0">${tag("u")} افهم الفكرة، تجي في الجواب القصير.</p><p style="margin:4px 0">${tag("s")} قراءة سريعة، لا تضيع وقتك فيه.</p></section>
+ <section class="trap"><b>انتبه: معلومات متناقضة في الملف</b><ul>${TRAPS.map(s=>`<li>${s}</li>`).join("")}</ul></section>`;
+}
+function unit(u){
+ return `<section class="lead"><h2>${u.en}</h2>${u.sum.map(s=>`<p>${s}</p>`).join("")}</section>
+ ${u.blocks.map(block).join("")}${tpr(u)}${essays(u)}${practice(u)}
+ <div class="done"><button class="btn ${S.d[u.id]?"ghost":""}" data-done="${u.id}">${S.d[u.id]?"خلصت هالوحدة ✓":"علّم إنك خلصت هالوحدة"}</button></div>`;
+}
+function nav(cur){
+ $("#nav").innerHTML=`<a href="#home" class="${cur==="home"?"on":""}">الرئيسية</a>`+U.map(u=>`<a href="#${u.id}" class="${cur===u.id?"on":""}"><span class="en" style="display:inline">${u.chip}</span>${S.d[u.id]?'<span class="d">✓</span>':""}</a>`).join("");
+ const on=$("#nav a.on");if(on)on.scrollIntoView({block:"nearest",inline:"center"});
+}
+function cur(){const h=location.hash.slice(1);return U.find(u=>u.id===h)?h:"home"}
+function render(keep){
+ const c=cur(),u=U.find(x=>x.id===c);
+ nav(c);
+ $("#app").innerHTML=u?unit(u):home();
+ if(!keep)window.scrollTo(0,0);
+}
+function rePrac(id){
+ const u=U.find(x=>x.id===id);const y=window.scrollY;
+ $("#prac").outerHTML=practice(u);window.scrollTo(0,y);
+}
+$("#map").innerHTML=MAP.map(m=>`<div class="${m[2]?"key":""}"><b>${m[0]}</b><span>${m[1]}</span></div>`).join("");
+
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ const d=b.dataset,c=cur();
+ if(d.q!=null&&S.m[d.q]==null){S.m[d.q]=+d.j;save();snap();rePrac(c)}
+ else if(d.tab){tab[c]=d.tab;rePrac(c)}
+ else if(d.chk){const i=document.getElementById(d.chk);S.f[d.chk]=i.value;S.k[d.chk]=1;save();snap();rePrac(c)}
+ else if(d.rev){const a=document.getElementById(d.rev);a.hidden=!a.hidden}
+ else if(d.reset){Object.keys(S.m).forEach(k=>{if(k.startsWith(d.reset+"-"))delete S.m[k]});save();snap();rePrac(c)}
+ else if(d.done){S.d[d.done]=S.d[d.done]?0:1;save();snap();render(true)}
+});
+document.addEventListener("input",e=>{const t=e.target;if(t.id&&t.id.startsWith("f-")){S.f[t.id]=t.value;delete S.k[t.id];save();snap()}});
+document.addEventListener("keydown",e=>{const t=e.target;if(e.key==="Enter"&&t.id&&t.id.startsWith("f-")){const b=document.querySelector(`[data-chk="${t.id}"]`);if(b)b.click()}});
+addEventListener("hashchange",()=>render());
+
+const h=window.claude?.hot;
+function snap(){try{h?.snapshot?.(()=>S)}catch(e){}}
+function start(d){
+ try{const l=JSON.parse(localStorage.getItem(KEY)||"null");if(l)S=Object.assign(S,l)}catch(e){}
+ if(d&&d.m)S=Object.assign(S,d);
+ snap();render(true);
+}
+if(h?.ready)h.ready(start);else start(h?.data??{});
+}
+</script>
+</body>
+</html>
