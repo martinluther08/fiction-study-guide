@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>دفتر الكروماتوغرافي</title>
+<meta name="claude:search" content="Arabic study notebook for a chromatography chapter: GC detectors, HPLC, TLC, paper chromatography and electrophoresis. The reader learns by writing: copies each key English sentence, fills in blanks, then writes from memory by keyboard, pen or on paper. Each finished card grows a flower along a chromatogram. Also a flashcard deck, quiz, mock exam and Pomodoro timer. Calm blue and white look with ruled notebook paper.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Readex+Pro:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#EDF1F5,#0F1822);--sf:light-dark(#fff,#182431);--ink:light-dark(#132030,#E8EEF5);--mut:light-dark(#566576,#A3B2C2);--line:light-dark(#D3DCE6,#2C3B4B);--edge:light-dark(#7C8B9B,#71849A);--ac:light-dark(#1D5DBF,#84B2FA);--acs:light-dark(#E2EBF8,#1E3450);--on:light-dark(#fff,#0C1620);--hi:light-dark(#FFE27A,#6A5714);--good:light-dark(#17804F,#66CF9C);--bad:light-dark(#BC3B33,#FF9A92);--rose:light-dark(#C93A75,#F58BB4);--vio:light-dark(#7449C4,#B79BF2);--amb:light-dark(#E09A1A,#F0B94E);--lf:light-dark(#2F8F5B,#5DBE8A);--rule:light-dark(#C9DAF0,#2B4260);--h:"Readex Pro","IBM Plex Sans Arabic",Tahoma,sans-serif;--m:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--h);line-height:1.35;margin:0;text-wrap:balance}h1{font-size:clamp(26px,6vw,36px)}h2{font-size:22px}h3{font-size:18px}p{margin:0}
+button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.en{direction:ltr;unicode-bidi:isolate}.blk{display:block;text-align:left}.mut{color:var(--mut)}.sm{font-size:15px}
+.wrap{max-width:720px;margin-inline:auto;padding-inline:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 20px;border-radius:12px;border:1.5px solid var(--edge);background:var(--sf);font-weight:500;text-decoration:none;color:var(--ink)}
+.btn:hover{border-color:var(--ac)}.btn:active{transform:translateY(1px)}.btn.go{background:var(--ac);border-color:var(--ac);color:var(--on);font-weight:700}.btn[disabled]{opacity:.55;cursor:not-allowed}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.stack{display:grid;gap:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* top bar and navigation */
+header{position:sticky;top:0;z-index:5;background:var(--sf);border-bottom:1px solid var(--line)}
+header .in{max-width:1000px;margin-inline:auto;padding:6px 12px;display:flex;align-items:center;gap:6px}
+header a.home{display:flex;align-items:center;gap:8px;font:700 17px var(--h);color:var(--ink);text-decoration:none;min-height:44px;margin-inline-end:auto;padding-inline:4px}
+.ic{width:44px;height:44px;border-radius:12px;border:0;background:none;display:grid;place-items:center;position:relative}.ic:hover,.ic[aria-pressed=true]{background:var(--acs)}
+.ic svg,nav svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tm{min-height:44px;border:1.5px solid var(--line);border-radius:12px;background:none;padding:0 12px;font:600 16px var(--m);direction:ltr}.tm.on{border-color:var(--ac);background:var(--acs)}
+.dot{position:absolute;top:3px;inset-inline-end:3px;min-width:18px;height:18px;border-radius:9px;background:var(--rose);color:var(--on);font:600 12px/18px var(--m)}
+nav{position:fixed;inset:auto 0 0;z-index:5;background:var(--sf);border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom,0)}
+nav a{flex:1;min-height:58px;display:grid;place-items:center;align-content:center;font-size:14px;line-height:1.4;color:var(--mut);text-decoration:none}nav a[aria-current]{color:var(--ac);font-weight:700}
+body.focus nav,body.focus .hf,body.focus header .home span{display:none}
+@media(max-width:520px){header .home span{display:none}}
+main{padding-block:20px 110px;min-height:80vh}main:focus{outline:0}
+#live{position:fixed;inset:auto 16px 76px;margin:auto;width:fit-content;max-width:min(92vw,420px);z-index:9;display:flex;align-items:center;gap:10px;background:var(--sf);border:1.5px solid var(--rose);border-radius:16px;padding:8px 16px;box-shadow:0 8px 24px #0003}#live:empty{display:none}#live svg{width:40px;height:40px;flex:none}#live b{font:700 20px var(--h);color:var(--rose)}
+
+/* home */
+.hero{background:var(--sf);border-bottom:1px solid var(--line);margin-top:-20px;padding-block:24px 20px}
+.hero .wrap{max-width:1000px}#garden{display:block;width:100%;direction:ltr;margin-block:8px 4px}#garden text{font:500 14px "IBM Plex Sans Arabic",sans-serif;fill:var(--ink)}#garden .n{fill:var(--mut);font:500 13px var(--m)}#garden a{cursor:pointer}
+.les{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:14px 16px;background:var(--sf);border:1px solid var(--line);border-radius:16px;color:inherit;text-decoration:none}.les:hover{border-color:var(--ac)}.les svg{width:52px;height:52px}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--ac);border-radius:4px}
+.num{font:600 15px var(--m);direction:ltr;unicode-bidi:isolate}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
+.tile{display:grid;gap:2px;align-content:start;padding:14px 16px;border-radius:16px;background:var(--sf);border:1px solid var(--line);text-decoration:none;color:inherit}.tile:hover{border-color:var(--ac)}.tile b{font-family:var(--h)}.tile span{color:var(--mut);font-size:15px;line-height:1.6}
+.date{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--acs);border-radius:16px;padding:12px 16px}.date input{min-height:44px;border-radius:10px;border:1.5px solid var(--edge);background:var(--sf);padding:0 10px}
+details{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:4px 16px}summary{min-height:44px;display:flex;align-items:center;font-weight:700;cursor:pointer}details ul{margin:0 0 12px;padding-inline-start:20px}details li{margin-block:6px}
+
+/* card */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.steps button{min-height:46px;border:0;border-bottom:4px solid var(--line);background:none;color:var(--mut);font-weight:500;display:flex;align-items:center;justify-content:center;gap:4px}.steps button[aria-current]{border-color:var(--ac);color:var(--ink);font-weight:700}.steps .ok{color:var(--good)}.steps svg{width:20px;height:20px;flex:none}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:520px){.steps button{font-size:15px;padding-inline:0;white-space:nowrap}}
+.panel{background:var(--sf);border:1px solid var(--line);border-radius:18px;padding:18px;display:grid;gap:14px}
+.term{font:700 clamp(23px,5.6vw,30px)/1.3 var(--h);text-align:left}
+.tag{display:inline-block;font-size:14px;font-weight:700;border-radius:8px;padding:1px 10px;background:var(--hi)}.tag.u{background:var(--acs)}
+.fig{display:block;width:100%;max-width:520px;margin-inline:auto;direction:ltr}.fig text{font:500 14px "IBM Plex Sans Arabic",sans-serif;fill:var(--ink)}.fig .sm{font-size:13px}.fig .big{font-size:18px;font-weight:700}.fig .m{fill:var(--mut)}.fig .wt{fill:var(--on);font-weight:700}.fig .iv{fill:var(--bg);font-weight:700}.fig .ss{font-size:75%}
+.fig .l{fill:none;stroke:var(--edge);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.fig .th{stroke-width:3}.fig .th4{stroke-width:6}.fig .dt{stroke-dasharray:4 4}.fig .ac{stroke:var(--ac)}.fig .rose{stroke:var(--rose)}.fig .vio{stroke:var(--vio)}.fig .lf{stroke:var(--lf)}
+.fig .f{stroke:none}.fig .f.ac{fill:var(--ac)}.fig .f.rose{fill:var(--rose)}.fig .f.vio{fill:var(--vio)}.fig .f.amb,.fig .amb{fill:var(--amb)}.fig .f.lf{fill:var(--lf)}.fig .f.ink{fill:var(--ink)}
+.fig .b{fill:var(--sf);stroke:var(--edge);stroke-width:1.6}.fig .mt{fill:var(--line)}.fig .ac2,.fig .acs{fill:var(--acs)}.fig .ro2{fill:color-mix(in srgb,var(--rose) 28%,var(--sf))}.fig .bg{fill:var(--sf)}
+.fig .tac{fill:var(--ac);font-weight:700}.fig .trose{fill:var(--rose);font-weight:700}.fig .tvio{fill:var(--vio);font-weight:700}.fig .qn{fill:var(--ink)}.fig .qt{fill:var(--bg);font:600 14px var(--m)}
+.fm{direction:ltr;text-align:center;font:600 19px/1.6 var(--m);background:var(--acs);border-radius:12px;padding:10px;overflow-x:auto}
+.trap{border:1.5px solid var(--bad);border-radius:14px;padding:10px 14px}.trap b{color:var(--bad);display:block}
+.words{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px;margin:0}.words>*{padding-block:6px;border-top:1px solid var(--line);margin:0}.words dt{text-align:left;font-weight:700;order:0}
+.model{direction:ltr;text-align:left;font-size:20px;line-height:1.8;background:var(--acs);border-radius:14px;padding:12px 16px}.model .w{border-radius:5px;padding-inline:1px}.model .w.ok{color:var(--good);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}.model .k{background:var(--hi)}
+.modes{display:flex;gap:4px;background:var(--bg);border-radius:12px;padding:4px;width:fit-content}.modes button{min-height:44px;padding:0 16px;border:0;border-radius:9px;background:none}.modes button[aria-pressed=true]{background:var(--sf);font-weight:700;box-shadow:0 0 0 1.5px var(--edge)}
+.paper{border:1.5px solid var(--edge);border-radius:14px;overflow:hidden;background:linear-gradient(90deg,#0000 34px,var(--rose) 34px 35px,#0000 35px),repeating-linear-gradient(var(--sf) 0 35px,var(--rule) 35px 36px)}
+.paper textarea{display:block;width:100%;min-height:180px;resize:vertical;border:0;background:none;padding:3px 12px 0 46px;font-size:18px;line-height:36px;text-align:start}.paper textarea:focus{outline:0}.paper:focus-within{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac)}
+.paper canvas{display:block;width:100%;height:324px;touch-action:none;cursor:crosshair}.paper .note{min-height:108px;display:grid;place-items:center;padding:12px 12px 12px 46px;text-align:center}
+.fill{direction:ltr;text-align:left;font-size:19px;line-height:3}.fill .bl{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.3;margin-inline:2px}
+input.wr{direction:ltr;text-align:center;font:600 17px var(--m);min-height:44px;border:0;border-bottom:2.5px solid var(--edge);border-radius:8px 8px 0 0;background:var(--bg);max-width:100%;padding:0 6px}input.wr:focus{outline:0;border-color:var(--ac);background:var(--acs)}input.wr.ok{border-color:var(--good);color:var(--good)}input.wr.no{border-color:var(--bad)}
+.fix{color:var(--bad);font-size:14px;text-align:center;font-weight:700}
+.pts{list-style:none;margin:0;padding:0;display:grid;gap:8px}.pts label{display:grid;grid-template-columns:30px minmax(0,1fr);gap:0 10px;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer}.pts label:has(:checked){border-color:var(--good)}.pts input{width:26px;height:26px;accent-color:var(--good);margin:2px 0 0;grid-row:span 2}.pts .en{text-align:left;font-weight:500;line-height:1.55}.pts .ar{color:var(--mut);font-size:15px}
+.brv{display:grid;justify-items:center;text-align:center;gap:6px;padding:20px 16px;border-radius:18px;background:var(--sf);border:2px solid var(--rose)}.brv strong{font:700 40px/1.3 var(--h);color:var(--rose)}.brv svg{width:132px;height:132px}
+.blm{transform-origin:0 0;animation:blm .9s cubic-bezier(.2,1.3,.4,1) both}@keyframes blm{from{transform:scale(.1) rotate(-60deg)}}
+.demo{border:1.5px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:10px}.demo input[type=range]{width:100%;height:44px;accent-color:var(--ac)}.phv{text-align:center;font:600 20px var(--m)}.aa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center;line-height:1.4}.aa div{border-radius:12px;padding:10px 4px;border:1.5px solid var(--line);display:grid;gap:2px;font-size:14px}.aa strong{font-size:32px;line-height:1.1}.aa em{font-style:normal}.pos strong{color:var(--rose)}.neg strong{color:var(--ac)}
+.opts{display:grid;gap:8px}.demo button{min-height:46px;border-radius:12px;border:1.5px solid var(--edge);background:var(--sf);padding:6px 14px}.demo button:hover{border-color:var(--ac)}.demo .ghost{justify-self:start}.tq{font-weight:700}.crumb{color:var(--mut);font-size:15px;text-align:left}.res{font:700 20px/1.4 var(--h);background:var(--acs);border-radius:12px;padding:12px;text-align:center}
+
+/* practice */
+.chips{display:flex;gap:8px;overflow-x:auto;padding-block:4px}.chips button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--line);background:var(--sf)}.chips button[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:var(--on);font-weight:700}
+.list{display:grid;gap:8px;margin:0;padding:0;list-style:none}.list a{display:grid;grid-template-columns:28px minmax(0,1fr);gap:0 12px;align-items:center;padding:10px 14px;border-radius:14px;background:var(--sf);border:1px solid var(--line);text-decoration:none;color:inherit}.list a:hover{border-color:var(--ac)}.list svg{width:28px;height:28px;grid-row:span 2}.list .en{text-align:left;font-weight:700;line-height:1.5}.list .ar{color:var(--mut);font-size:15px;line-height:1.5}
+.ask{font-size:20px;font-weight:700;line-height:1.55}.lab{display:grid;gap:10px}.lab label{display:grid;grid-template-columns:34px minmax(0,1fr);gap:4px 10px;align-items:center}.lab .n{width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:600 15px var(--m)}.lab input{width:100%;text-align:left}.lab small{grid-column:2;font-size:14px;color:var(--mut)}
+.cmp{display:grid;gap:14px}.cmp fieldset{border:1px solid var(--line);border-radius:14px;padding:8px 14px 14px;margin:0}.cmp legend{font-weight:700;padding-inline:6px}.cmp .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;direction:ltr}.cmp .g label{font-size:14px;color:var(--mut);display:grid;gap:2px}.cmp input{width:100%}
+table{width:100%;border-collapse:collapse;background:var(--sf)}td,th{border-bottom:1px solid var(--line);padding:9px 12px;text-align:start;width:50%}td.en{text-align:left;font-weight:700}.hid{background:var(--line);color:#0000;border-radius:6px;border:0;min-height:36px;width:100%;user-select:none}
+dialog{border:0;border-radius:20px;background:var(--sf);color:var(--ink);padding:22px;width:min(92vw,440px);box-shadow:0 20px 60px #0006}dialog::backdrop{background:#0B1420AA}dialog textarea{width:100%;min-height:110px;border-radius:12px;border:1.5px solid var(--edge);background:var(--bg);padding:10px}dialog select{min-height:46px;border-radius:12px;border:1.5px solid var(--edge);background:var(--bg);padding:0 12px}
+</style>
+</head>
+<body>
+<header><div class="in">
+<a class="home" href="#home" aria-label="دفتر الكروماتوغرافي، الرئيسية"><svg viewBox="-12 -12 24 24" width="28" height="28" id="logo" aria-hidden="true"></svg><span>دفتر الكروماتوغرافي</span></a>
+<button class="tm" id="tm" type="button" aria-label="مؤقت المذاكرة">25:00</button>
+<button class="ic" id="nb" type="button" aria-label="فكرة تشتت؟ نكتبها هنا"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/></svg></button>
+<button class="ic" id="fb" type="button" aria-pressed="false" aria-label="وضع التركيز"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><circle cx="12" cy="12" r="2"/></svg></button>
+</div></header>
+<main id="main" tabindex="-1"></main>
+<nav aria-label="التنقل"><a href="#home" data-n="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM9 8h6M9 12h6"/></svg>الدفتر</a><a href="#train" data-n="train"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3"/></svg>التدريب</a><a href="#miss" data-n="miss"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6M4 4v5h5"/></svg><span>أخطائي <b class="num" id="mc"></b></span></a></nav>
+<div id="live" role="status" aria-live="polite"></div>
+<dialog id="dlg"></dialog>
+<script>
+/* k: m = memorise, u = understand, s = for reading only
+   s: the sentence to write, [[blank|other accepted spelling]]
+   sa: its meaning, w: words, x: explanation, p: recall points [en, ar, regex], trap, f: figure, fm: formula, pg: slides */
+const LESSONS=[
+{id:"gc",name:"GC",en:"Gas chromatography, part 2",ar:"كروماتوغرافيا الغاز: الكواشف والحرارة والحسابات",file:"Topic 3, part 2",c:[
+{t:"Ideal GC detector",ar:"مواصفات الكاشف المثالي",k:"m",pg:"2",
+ s:"An ideal detector has high [[sensitivity]], minimum [[drift]], wide dynamic [[range]], fast [[response]] time and is [[nondestructive|non-destructive]].",
+ sa:"الكاشف المثالي حساسيته عالية، وانحرافه أقل شي، ومداه واسع، واستجابته سريعة، وما يخرّب العينة.",
+ w:[["sensitivity","الحساسية"],["drift","انحراف خط القراءة مع الوقت"],["dynamic range","المدى اللي يقيس فيه صح"],["nondestructive","ما يخرّب العينة"]],
+ x:"الكاشف هو العين اللي في آخر العمود. نبغاه يشوف الكميات الصغيرة، ويرد بسرعة، ويشوف كل المواد، ويخلي العينة سليمة.",
+ p:[["High sensitivity","حساسية عالية","sensitiv|حساسي"],["Minimum drift","أقل انحراف","drift|انحراف"],["Wide dynamic range","مدى واسع","range|مدى"],["Operational temperatures up to 400 °C","يشتغل لين 400 درجة","400"],["Fast response time","استجابة سريعة","fast|سريع"],["Same response factor for all solutes","نفس معامل الاستجابة لكل المواد","factor|معامل"],["Good reliability","موثوق","reliab|موثوق"],["Nondestructive","ما يخرّب العينة","destruct|يخرب|يخرّب"],["Responds to all solutes (universal)","يستجيب لكل المواد","universal|all solutes|كل المواد"]]},
+{t:"TCD: how it works",ar:"كاشف التوصيل الحراري: كيف يشتغل",k:"u",pg:"3",f:"tcd",
+ s:"The heart of the TCD is a heated [[filament]] cooled by [[helium]] carrier gas, because helium has the highest thermal [[conductivity]].",
+ sa:"قلب الكاشف سلك مسخّن يبرّده غاز الهيليوم، لأن الهيليوم أعلى واحد في توصيل الحرارة.",
+ w:[["filament","سلك رفيع مسخّن"],["helium","الهيليوم"],["carrier gas","الغاز الحامل"],["thermal conductivity","التوصيل الحراري"]],
+ x:"الهيليوم يبرّد السلك طول الوقت. لما تمر مادة عضوية مكان جزء من الهيليوم يقل التبريد، فتطلع حرارة السلك. مقدار الطلوع يدل على التركيز.",
+ p:[["Electrically heated filament","سلك مسخّن بالكهرباء","filament|سلك"],["Cooled by helium carrier gas","يبرّده الهيليوم","helium|هيليوم"],["Helium has the highest thermal conductivity","الهيليوم أعلى توصيل حراري","conductiv|توصيل"],["Organic molecules displace helium, so the filament temperature increases","المادة العضوية تاخذ مكان الهيليوم فتطلع حرارة السلك","increas|displac|تطلع|ترتفع|تزيد"],["The change is related to concentration","التغير مرتبط بالتركيز","concentrat|تركيز"],["Wire of platinum, gold or tungsten","السلك بلاتين أو ذهب أو تنجستن","platin|gold|tungsten|بلاتين|ذهب"]],
+ trap:"المادة ما تسخّن السلك بنفسها. هي بس تبرّده أقل من الهيليوم."},
+{t:"TCD: advantages and disadvantages",ar:"مميزات وعيوب TCD",k:"m",pg:"4",
+ s:"The TCD is simple and [[nondestructive|non-destructive]], with a linear range of about [[10⁵]], but it has low [[sensitivity]] and is [[flow]] rate sensitive.",
+ sa:"بسيط وما يخرّب العينة ومداه تقريباً عشرة أس خمسة، بس حساسيته ضعيفة ويتأثر بسرعة التدفق.",
+ w:[["linear range","المدى الخطي"],["flow rate","سرعة التدفق"],["inorganic","غير عضوي"],["solutes","المواد المذابة"]],
+ x:"يشوف كل شي، عضوي وغير عضوي، وتقدر تجمع العينة بعده. ضعفه إنه ما يلقط الكميات الصغيرة جداً.",
+ p:[["Simple","بسيط","simple|بسيط"],["Large linear dynamic range, about 10⁵","مدى واسع 10⁵","105|10-5|10 5"],["General response: organic and inorganic","يستجيب للعضوي وغير العضوي","organic|عضوي"],["Nondestructive, solutes can be collected","ما يخرّب، ونقدر نجمع العينة","destruct|collect|يخرب|يخرّب|نجمع"],["Low sensitivity, about 10⁻⁸ g/mL","حساسية ضعيفة 10⁻⁸","low sens|10-8|ضعيف"],["Flow rate sensitive","يتأثر بسرعة التدفق","flow|تدفق"]],
+ trap:"سلايد مميزات GC يقول عن TCD إن حساسيته عالية، لين 100 ppm. وسلايد TCD يقول حساسيته ضعيفة. لو السؤال عن TCD نفسه أو مقارنته بغيره، الجواب: ضعيفة."},
+{t:"FID: how it works",ar:"كاشف التأين باللهب: كيف يشتغل",k:"u",pg:"5",f:"fid",
+ s:"In the FID, solutes are [[ionized|ionised]] in a [[hydrogen|H2]] flame, and the emitted [[electrons]] are attracted by a positive electrode to give a [[current]].",
+ sa:"المواد تتأين في لهب الهيدروجين، والإلكترونات اللي تطلع تنجذب للقطب الموجب فيطلع تيار.",
+ w:[["flame","لهب"],["ionized","تأيّن"],["electrode","قطب"],["current","تيار كهربائي"]],
+ x:"نحرق العينة في لهب. الحرق يطلّع إلكترونات، والإلكترونات تسوي تيار. تيار أكثر يعني مادة أكثر.",
+ p:[["One of the most sensitive and reliable detectors","من أكثر الكواشف حساسية وموثوقية","sensitive and|reliab|most sens|موثوق"],["Destructive","يخرّب العينة","destruct|يخرب|يخرّب|يحرق"],["Two gases: hydrogen fuel, and O₂ or air","غازين: هيدروجين وقود، وأكسجين أو هواء","hydrogen|h2|هيدروجين"],["Flow rates must be adjusted to ignite the flame","ضبط التدفق عشان يشتعل اللهب","ignit|adjust|يشتعل|ضبط"],["Solutes are ionized in the flame","المواد تتأين في اللهب","ioni[sz]|تتأين|تأين"],["Electrons go to a positive electrode and give a current","الإلكترونات تروح للموجب وتعطي تيار","electron|current|الكترون|إلكترون|تيار"],["Mass-sensitive detector","حساس للكتلة","mass|كتلة"]],
+ trap:"نص السلايد يقول القطب اللي يجذب الإلكترونات موجب، والرسمة كاتبة على الـcollector كلمة cathode. في الكتابة نمشي على النص."},
+{t:"FID: advantages and disadvantages",ar:"مميزات وعيوب FID",k:"m",pg:"6",
+ s:"The FID has high sensitivity (10⁻¹³ g/s) and a linear range of [[10⁷]], but it is [[destructive]] and responds to the number of [[carbon]] atoms, so it is [[mass]]-sensitive.",
+ sa:"حساسيته عالية ومداه عشرة أس سبعة، بس يخرّب العينة، ويستجيب لعدد ذرات الكربون، يعني حساس للكتلة.",
+ w:[["destructive","يخرّب العينة"],["rugged","متين يتحمّل"],["noise","تشويش"],["pretreatment","تجهيز قبل التحليل"]],
+ x:"ما يشوف الهواء ولا الموية، فلو العينة ذايبة في موية نحلّلها على طول بدون تجهيز.",
+ p:[["High sensitivity, about 10⁻¹³ g/s","حساسية 10⁻¹³","10-13|sensitiv|حساسي"],["Large linear range, about 10⁷","مدى 10⁷","107|10-7|10 7"],["Low noise, rugged and easy to use","تشويش قليل ومتين وسهل","noise|rugged|easy|تشويش|سهل"],["Not responsive to air, water, carbon disulfide","ما يستجيب للهواء والموية و CS₂","water|air|disulfide|موية|ماء|هواء"],["Destructive","يخرّب العينة","destruct|يخرب|يخرّب"],["Responds to number of carbon atoms: mass-sensitive, not concentration-sensitive","حسب عدد ذرات الكربون: حساس للكتلة مو للتركيز","carbon atom|mass|كربون|كتلة"]],
+ trap:"FID حساس للكتلة، و TCD حرارة سلكه مرتبطة بالتركيز. هذي تنلخبط كثير."},
+{t:"ECD: how it works",ar:"كاشف التقاط الإلكترون: كيف يشتغل",k:"u",pg:"7",f:"ecd",
+ s:"The ECD uses a radioactive [[beta]] emitter to ionize the carrier gas [[nitrogen|N2]]; electronegative groups [[capture]] electrons and [[reduce|decrease|lower]] the current.",
+ sa:"مصدر مشع يطلّع بيتا فيأيّن النيتروجين، والمجموعات اللي تحب الإلكترونات تلقطها فينزل التيار.",
+ w:[["radioactive","مشع"],["electronegative","يجذب الإلكترونات"],["capture","يلتقط"],["halogens","الهالوجينات"]],
+ x:"التيار عالي طول الوقت. لما تمر مادة فيها هالوجين أو فوسفور أو نيترو تسرق إلكترونات فينزل التيار. النزول هو الإشارة.",
+ p:[["Radioactive beta emitter (⁶³Ni)","مصدر بيتا مشع، نيكل 63","beta|radioact|63|بيتا|مشع"],["Ionizes the carrier gas N₂ and gives a current","يأيّن النيتروجين ويعطي تيار","n2|nitrogen|نيتروجين"],["Halogens, phosphorus and nitro groups","هالوجينات وفوسفور ونيترو","halog|nitro|phosph|هالوج|نيترو|فوسفور"],["They capture electrons","تلقط الإلكترونات","captur|تلقط|تلتقط|تسرق"],["The current decreases","التيار ينزل","decreas|reduc|lower|ينزل|يقل"]],
+ trap:"في FID التيار يطلع لما توصل المادة، وفي ECD ينزل."},
+{t:"ECD: advantages and disadvantages",ar:"مميزات وعيوب ECD",k:"m",pg:"8",
+ s:"The ECD is a [[selective]], high-sensitivity detector for [[electrophilic]] compounds, but it has a limited dynamic [[range]] of [[10²]].",
+ sa:"كاشف انتقائي وحساسيته عالية للمواد اللي تحب الإلكترونات، بس مداه محدود.",
+ w:[["selective","انتقائي"],["electrophilic","محب للإلكترونات"],["affinity","ميل وانجذاب"],["limited","محدود"]],
+ x:"أعلى حساسية في الثلاثة، بس يشوف نوع معيّن من المواد، ومداه أضيق واحد.",
+ p:[["Responds only to molecules with affinity for electrons","يستجيب بس للمواد اللي تجذب الإلكترونات","affinity|only|بس|فقط"],["Selective, high sensitivity 10⁻¹⁵ g/s","انتقائي وحساسيته 10⁻¹⁵","10-15|selectiv|انتقائي"],["Largely non-destructive","غالباً ما يخرّب العينة","destruct|يخرب|يخرّب"],["Simple and reliable","بسيط وموثوق","simple|reliab|بسيط|موثوق"],["Limited dynamic range, 10²","مدى محدود 10²","102|10-2|10 2|limited|محدود"]]},
+{t:"Other GC detectors",ar:"كواشف ثانية: الاختصارات",k:"m",pg:"9",
+ s:"[[MS]] is the mass spectrometer, [[PID]] is the photoionization detector, [[FPD]] is the flame-photometric detector and [[AED]] is the atomic-emission detector.",
+ sa:"أربع اختصارات: مطياف الكتلة، التأين الضوئي، اللهب الضوئي، الانبعاث الذري.",
+ w:[["mass spectrometer","مطياف الكتلة"],["photoionization","التأين بالضوء"],["emission","انبعاث"],["discharge","تفريغ كهربائي"]],
+ x:"هنا المطلوب الاسم واختصاره. الحرف الأول من كل كلمة يذكّر بالباقي.",
+ p:[["Atomic-emission detector (AED)","الانبعاث الذري","aed|atomic"],["Chemiluminescence detector","التألق الكيميائي","chemilum"],["Flame-photometric detector (FPD)","اللهب الضوئي","fpd|photometric"],["Mass spectrometer (MS)","مطياف الكتلة","\\bms\\b|mass spec"],["Photoionization detector (PID)","التأين الضوئي","pid|photoion"],["Helium ionization detector (HID)","تأين الهيليوم","hid|helium ion"],["Discharge ionization detector (DID)","تأين التفريغ","\\bdid\\b|discharge"]]},
+{t:"Injector temperature",ar:"حرارة فتحة الحقن",k:"u",pg:"10",
+ s:"The injector temperature should be relatively [[high]] to give the fastest [[vaporization|vaporisation]], which decreases band [[broadening]] and increases [[resolution]].",
+ sa:"حرارة الحقن تكون عالية عشان العينة تتبخر بسرعة، فيقل عرض القمم ويتحسن الفصل.",
+ w:[["vaporization","التبخير"],["band broadening","عرض القمة"],["resolution","جودة الفصل بين القمم"],["thermal stability","الثبات الحراري"]],
+ x:"لو تبخرت العينة كلها مرة وحدة، تدخل العمود كتلة صغيرة مرتبة. لو تبخرت شوي شوي، تدخل ممطوطة والقمم تصير عريضة.",
+ p:[["Relatively high temperature","حرارة عالية نسبياً","high|عالي"],["Within the thermal stability of the sample","بدون ما تتكسر العينة","stabil|ثبات|تتكسر|تتفكك"],["Fastest vaporization","أسرع تبخير","vapor|تبخ|تتبخر"],["Sample enters in a small volume","تدخل العينة بحجم صغير","small vol|حجم صغير"],["Less band broadening, more resolution","عرض أقل وفصل أحسن","broaden|resolution|عرض|فصل"]]},
+{t:"Isothermal operation",ar:"حرارة ثابتة للعمود",k:"m",pg:"11",
+ s:"In isothermal programming, the column temperature is held [[constant]], and it works best only if the boiling point range of the sample is [[narrow]].",
+ sa:"حرارة العمود ثابتة طول الفصل، وتنفع بس لو درجات غليان المواد قريبة من بعض.",
+ w:[["isothermal","حرارة ثابتة"],["constant","ثابت"],["boiling point","درجة الغليان"],["narrow","ضيق"]],
+ x:"iso يعني نفس، و thermal يعني حرارة. حرارة وحدة من أول الفصل لآخره.",
+ p:[["Temperature held constant during the separation","الحرارة ثابتة طول الفصل","constant|ثابت"],["Optimum is about the middle of the boiling range","أفضل حرارة هي نص مدى الغليان","middle|optim|نص|منتصف|وسط"],["Works best if the boiling range is narrow","ينفع لو المدى ضيق","narrow|ضيق|قريب"]]},
+{t:"High or low column temperature",ar:"لو حرارة العمود عالية أو منخفضة",k:"u",pg:"12",f:"iso",
+ s:"At high temperature the components elute [[quickly|fast]] but resolution is [[poor]]; at low temperature resolution is [[increased|higher|better]] but sensitivity is [[decreased|lower]].",
+ sa:"حرارة عالية: طلوع سريع وفصل ضعيف. حرارة منخفضة: فصل أحسن وحساسية أقل.",
+ w:[["elute","يطلع من العمود"],["poor","ضعيف"],["stationary phase","الطور الثابت"],["gas phase","الطور الغازي"]],
+ x:"الحرارة العالية تخلي المواد أغلب وقتها غاز فتطلع مع بعض. المنخفضة تخليها تلصق في الطور الثابت فتنفصل، بس القمم تنفرش.",
+ p:[["High: most time in the gas phase","عالية: أغلب الوقت في الغاز","gas|غاز"],["High: elute quickly, poor resolution","عالية: طلوع سريع وفصل ضعيف","quick|fast|poor|سريع|ضعيف"],["Low: more time in the stationary phase, elute slowly","منخفضة: وقت أطول في الثابت وطلوع بطيء","slow|stationary|بطي|الثابت"],["Low: resolution increased","منخفضة: فصل أحسن","resolution inc|better res|احسن|أحسن|resolution is inc"],["Low: sensitivity decreased because peaks broaden","منخفضة: حساسية أقل لأن القمم تعرض","sensitiv|broad|حساسي|تعرض|عريض"]]},
+{t:"Temperature programming",ar:"برمجة الحرارة",k:"m",pg:"13–15",f:"tprog",
+ s:"In temperature programming, the temperature is automatically [[increased|raised]] at a preselected [[rate]] during the [[run|running]].",
+ sa:"الحرارة تزيد لحالها بمعدل محدد من قبل، والجهاز شغال.",
+ w:[["preselected","محدد من قبل"],["rate","معدل"],["reasonable","معقول"],["hydrocarbon","هيدروكربون"]],
+ x:"نبدأ بحرارة منخفضة عشان الخفيفة تنفصل، وبعدين نرفعها عشان الثقيلة تطلع بدون انتظار طويل. كذا ناخذ الحسنتين.",
+ p:[["Temperature increases automatically at a preselected rate","الحرارة تزيد تلقائي بمعدل محدد","automatic|increas|rate|تزيد|معدل"],["Difficult compounds elute in a reasonable time","المواد الصعبة تطلع في وقت معقول","reasonable|difficult|معقول|صعب"],["The others are not forced out too quickly","والباقي ما يطلع بسرعة زيادة","forc|too quick|بسرعة"],["Example: 100 °C for 5.5 min, then 5 °C/min for 20 min to 200 °C, then held","المثال: 100 لمدة 5.5 دقيقة، ثم 5 لكل دقيقة لمدة 20 لين 200، ثم تثبيت","5\\.5|200"]]},
+{t:"Three temperature zones",ar:"ثلاث مناطق حرارة ومعادلة 50",k:"m",pg:"16–17",f:"zones",fm:"T<sub>I</sub> = T<sub>D</sub> = T<sub>C</sub> + 50 °C",
+ s:"The injector and detector temperatures equal the [[column]] temperature plus [[50]] °C, and the detector must prevent [[condensation]].",
+ sa:"حرارة الحاقن والكاشف تساوي حرارة العمود زايد خمسين، والكاشف لازم ما تتكثف فيه العينة.",
+ w:[["injector","الحاقن"],["detector","الكاشف"],["condensation","التكثّف"],["flash vaporization","تبخير فوري"]],
+ x:"العمود على متوسط درجة الغليان. الحاقن أسخن عشان يبخّر، والكاشف أسخن عشان الغاز ما يرجع سائل.",
+ p:[["Injector: flash vaporization of all components","الحاقن: يبخّر كل المواد فوراً","flash|vapor|تبخ|يبخ"],["Column: about the average boiling point","العمود: متوسط درجة الغليان","average|متوسط"],["Detector: no condensation","الكاشف: بدون تكثف","condens|تكثف"],["T_I = T_D = T_C + 50 °C","المعادلة: زايد 50","50"],["TCD sensitivity decreases as temperature increases, so use the minimum required","حساسية TCD تنزل مع الحرارة، فنخليها على أقل حد يكفي","tcd|minimum|أقل حد|اقل"]]},
+{t:"Derivatization",ar:"تحويل العينة لمشتق يتطاير",k:"m",pg:"18",
+ s:"If the constituent is not [[volatile]], it may be converted to a volatile [[derivative]]; for example, fatty acids become methyl [[esters]].",
+ sa:"لو المادة ما تتطاير نحوّلها لمشتق يتطاير، مثل الأحماض الدهنية تصير ميثيل إستر.",
+ w:[["volatile","يتطاير بسهولة"],["derivative","مشتق"],["fatty acids","أحماض دهنية"],["complexation","تكوين معقّد"]],
+ x:"GC يحتاج مادة تصير غاز. اللي ما تصير غاز نغيّر شكلها الكيميائي أول.",
+ p:[["Nonvolatile compound is converted to a volatile derivative","مادة ما تتطاير تتحول لمشتق يتطاير","volatil|تتطاير|يتطاير"],["Fatty acids → methyl esters","أحماض دهنية تصير ميثيل إستر","ester|استر|إستر"],["Metals → complexation, e.g. trifluoroacetylacetone","المعادن بتكوين معقّد","metal|complex|معادن|معقد"]]},
+{t:"Retention time and volume",ar:"زمن وحجم الاحتجاز",k:"m",pg:"19",f:"chrom",fm:"V<sub>R</sub> = t<sub>R</sub> × flow rate",
+ s:"Retention time is the time required for [[50]]% of a component to be [[eluted]] from the column, measured from [[injection]] to the peak [[maximum|maxima]].",
+ sa:"زمن الاحتجاز هو الوقت اللي تطلع فيه نص المادة من العمود، من لحظة الحقن لين رأس القمة.",
+ w:[["retention","احتجاز"],["eluted","طلع من العمود"],["peak maximum","رأس القمة"],["injection","الحقن"]],
+ x:"نشغّل الساعة لحظة الحقن ونوقفها عند رأس القمة. الحجم هو الوقت في سرعة التدفق.",
+ p:[["t_R: time from injection to the peak maximum","الوقت من الحقن لرأس القمة","injection|الحقن"],["Time for 50% of the component to elute","وقت طلوع 50% من المادة","50"],["V_R: volume of carrier gas to elute 50%","حجم الغاز لطلوع 50%","volume|حجم"],["V_R = t_R × flow rate","الحجم = الزمن × التدفق","flow|تدفق|×|\\*"]]},
+{t:"Resolution, α and plate count",ar:"الفصل، ومعامل الفصل، وعدد الصفائح",k:"m",pg:"19",f:"plates",fm:"N = L / H",
+ s:"The plate count N equals the column [[length]] L divided by the plate [[height]] H, and [[resolution]] measures the separation of two consecutive peaks.",
+ sa:"عدد الصفائح يساوي طول العمود على ارتفاع الصفيحة، والـresolution يقيس بعد قمتين ورا بعض.",
+ w:[["plate height","ارتفاع الصفيحة"],["theoretical plates","الصفائح النظرية"],["consecutive","ورا بعض"],["ratio","نسبة"]],
+ x:"نتخيل العمود مقسوم طبقات. كل ما كانت الطبقة أرفع، صار عددها أكثر، والفصل أحسن.",
+ p:[["Resolution: true separation of 2 consecutive peaks","جودة فصل قمتين ورا بعض","resolution|consecutive|قمتين"],["α: ratio of the partition coefficients of the two components","نسبة معاملي التوزيع","ratio|partition|نسبة"],["N = L / H","عدد الصفائح = الطول ÷ الارتفاع","l ?/ ?h|length|الطول"]],
+ trap:"H صغير أحسن، و N كبير أحسن. عكس بعض."},
+{t:"Quantitative analysis",ar:"التحليل الكمي",k:"m",pg:"20",
+ s:"Peak [[height]] or [[area]] is proportional to analyte [[concentration]], so a [[calibration]] curve gives the unknown.",
+ sa:"ارتفاع القمة أو مساحتها يتناسب مع التركيز، فمنحنى المعايرة يطلّع المجهول.",
+ w:[["proportional","يتناسب"],["analyte","المادة المطلوب تحليلها"],["calibration curve","منحنى المعايرة"],["standards","محاليل معروفة التركيز"]],
+ x:"نحقن تراكيز معروفة ونرسم خط. بعدها نحقن المجهول ونقرأ تركيزه من الخط.",
+ p:[["Peak height or area is proportional to concentration","الارتفاع أو المساحة تتناسب مع التركيز","proportion|area|height|مساحة|ارتفاع"],["Calibrate with several standards","معايرة بعدة محاليل معروفة","standard|معروف"],["Calibration curve gives the unknown","منحنى المعايرة يعطي المجهول","curve|calibr|منحنى|معاير"],["Consider the detector response factor for each analyte","نحسب معامل استجابة الكاشف","factor|معامل"]]},
+{t:"Reading a chromatogram",ar:"قراءة الكروماتوجرام",k:"m",pg:"22",f:"chrom",
+ s:"The number of [[peaks]] gives the number of components, the peak [[area]] gives the amount, and the [[retention]] time gives the identity.",
+ sa:"عدد القمم يعطي عدد المواد، والمساحة تعطي الكمية، وزمن الاحتجاز يعطي الهوية.",
+ w:[["peak","قمة"],["area","مساحة"],["amount","كمية"],["identity","هوية المادة"]],
+ x:"ثلاث أسئلة وثلاث أجوبة: كم مادة؟ عدد القمم. قد إيش؟ المساحة. مين هي؟ الوقت.",
+ p:[["Number of peaks = number of components","عدد القمم = عدد المواد","number|عدد"],["Area under the peak = amount","المساحة = الكمية","area|مساحة"],["Retention time = identity","زمن الاحتجاز = الهوية","time|identity|زمن|هوية"]]},
+{t:"GC coupled with MS",ar:"ربط GC مع MS",k:"u",pg:"21",
+ s:"GC can confirm the [[absence]] of a solute rather than its [[existence|presence]], because many analytes have similar retention [[times]]; so GC is coupled with [[MS]].",
+ sa:"GC يأكد إن المادة مو موجودة، وما يأكد وجودها، لأن مواد كثير لها نفس الزمن. عشان كذا نربطه مع مطياف الكتلة.",
+ w:[["absence","عدم الوجود"],["existence","الوجود"],["similar","متشابه"],["coupled","مربوط مع"]],
+ x:"ما فيه قمة عند زمن المادة؟ أكيد مو موجودة. فيه قمة؟ ممكن هي وممكن وحدة ثانية لها نفس الزمن. مطياف الكتلة يحسمها.",
+ p:[["Retention times are used as markers for qualitative analysis","الزمن علامة للتحليل النوعي","marker|qualit|نوعي|علامة"],["Many analytes have very similar retention times","مواد كثير زمنها متشابه","similar|متشابه|نفس"],["Confirms absence, not existence","يأكد الغياب مو الوجود","absence|غياب|مو موجود"],["GC/MS identifies components of complex mixtures","GC/MS يحدد مكونات الخلطات","ms\\b|mass|كتلة"]]},
+{t:"What GC can determine",ar:"إيش المواد اللي تنفع لـ GC",k:"m",pg:"23",
+ s:"Compounds for GC must be [[volatile]] and [[stable]] at operating temperatures, typically 50 to [[300]] °C.",
+ sa:"المادة لازم تتطاير وتكون ثابتة على حرارة التشغيل، عادة من 50 لين 300 درجة.",
+ w:[["stable","ثابت ما يتفكك"],["macromolecules","جزيئات ضخمة"],["salts","أملاح"],["organometallic","عضوي معدني"]],
+ x:"شرطين: تتطاير، وما تخرب بالحرارة. الجزيئات الضخمة والأملاح ما تنفع، نروح لها بـ HPLC.",
+ p:[["Volatile and stable at 50–300 °C","تتطاير وثابتة من 50 لين 300","volatil|stable|300|تتطاير|ثابت"],["All gases","كل الغازات","gases|غازات"],["Most nonionized organic molecules up to about 25 carbons","أغلب العضوية غير المتأينة لين 25 كربون","25|nonioni"],["Many organometallic compounds","مركبات عضوية معدنية","organomet|معدني"],["Not for macromolecules or salts: use HPLC and ion chromatography","ما ينفع للضخمة والأملاح","macromol|salt|املاح|أملاح|ضخم"]]},
+{t:"Advantages of GC",ar:"مميزات GC",k:"m",pg:"24",
+ s:"GC has very high [[resolution]] power, needs a small [[sample]] size, gives [[fast|rapid]] analysis, and allows qualitative and [[quantitative]] analysis.",
+ sa:"قوة فصل عالية جداً، وعينة صغيرة، وتحليل سريع، ونوعي وكمي.",
+ w:[["qualitative","نوعي: إيش المادة"],["quantitative","كمي: كم الكمية"],["precision","دقة التكرار"],["accuracy","القرب من القيمة الصح"]],
+ x:"الغاز يتحرك بسرعة ويوصل للاتزان بسرعة، عشان كذا التحليل سريع.",
+ p:[["Very high resolution power","قوة فصل عالية","resolution|فصل"],["High sensitivity, down to 100 ppm with TCD","حساسية لين 100 ppm","ppm|sensitiv|حساسي"],["Micro method, small sample","عينة صغيرة","small|micro|صغير"],["Fast analysis","تحليل سريع","fast|rapid|سريع"],["Good precision and accuracy","دقة جيدة","precis|accura|دقة"],["Qualitative and quantitative","نوعي وكمي","qualit|quantit|نوعي|كمي"]]}
+]},
+{id:"hp",name:"HPLC 1",en:"HPLC, part 1: the instrument",ar:"الكروماتوغرافيا السائلة عالية الأداء: الجهاز",file:"Topic 4, part 1",c:[
+{t:"What HPLC is",ar:"إيش هو HPLC",k:"m",pg:"2–3",
+ s:"HPLC uses high [[pressure]] to force [[solvent]] through closed [[columns]] containing very fine [[particles]].",
+ sa:"نستخدم ضغط عالي يدفع المذيب داخل أعمدة مقفلة فيها حبيبات ناعمة جداً.",
+ w:[["pressure","ضغط"],["solvent","مذيب"],["fine particles","حبيبات ناعمة"],["non-volatile","ما يتطاير"]],
+ x:"الحبيبات الناعمة تفصل أحسن، بس تسد الطريق، فنحتاج ضغط عالي يدفع السائل بينها.",
+ p:[["Mobile phase is a liquid","الطور المتحرك سائل","liquid|سائل"],["For non-volatile compounds dissolved in solution","لمواد ما تتطاير وذايبة","volatil|تتطاير"],["High pressure through closed columns","ضغط عالي في أعمدة مقفلة","pressure|ضغط"],["Very fine particles give high resolution","حبيبات ناعمة تعطي فصل عالي","fine|particle|حبيب"],["Each component interacts differently, so flow rates differ","كل مادة تتفاعل بشكل مختلف فتختلف سرعتها","interact|different|تتفاعل|مختلف"]]},
+{t:"Principle of HPLC",ar:"المبدأ: الانتشار بطيء",k:"u",pg:"4",
+ s:"The distribution of solutes is largely [[diffusion]]-controlled, so the packing particles should be [[small]] and the stationary phase a thin uniform [[film]].",
+ sa:"توزيع المواد يتحكم فيه الانتشار، فلازم الحبيبات صغيرة والطور الثابت طبقة رقيقة متساوية.",
+ w:[["diffusion","الانتشار"],["packing","حشوة العمود"],["uniform","متساوي"],["stagnant pools","برك سائل واقف"]],
+ x:"المواد في السائل تنتشر أبطأ من الغاز بألف لعشرة آلاف مرة. الحل نقصّر المسافة: حبيبات صغيرة وطبقة رقيقة.",
+ p:[["Kinetics are diffusion-controlled","الانتشار هو المتحكم","diffus|انتشار"],["Diffusion in liquids is 1000 to 10,000 times slower than in gases","أبطأ من الغاز بـ 1000 لين 10,000 مرة","1000|10000|slower|أبطأ|ابطأ"],["Particles small, uniformly and densely packed","حبيبات صغيرة ومرصوصة بالتساوي","small|uniform|صغير"],["Stationary phase: thin uniform film, no stagnant pools","طبقة رقيقة بدون برك واقفة","thin|film|stagnant|رقيق"]]},
+{t:"Stationary phase particles",ar:"حبيبات الطور الثابت",k:"m",pg:"5",
+ s:"HPLC packing consists of [[porous]] microparticles with diameters from [[3]] to [[10]] µm, made of [[silica]], alumina, polystyrene-divinylbenzene or an ion-exchange resin.",
+ sa:"الحشوة حبيبات دقيقة فيها مسام، قطرها من 3 لين 10 ميكرو، من السيليكا أو الألومينا أو البوليمر.",
+ w:[["porous","فيه مسام"],["diameter","القطر"],["silica","سيليكا"],["resin","راتنج"]],
+ x:"المسام تزيد المساحة اللي تمسك المواد. أشهر مادة هي السيليكا.",
+ p:[["Porous microparticles","حبيبات فيها مسام","porous|مسام"],["Diameter 3 to 10 µm","القطر من 3 لين 10","3.{0,6}10"],["Silica, alumina","سيليكا وألومينا","silica|alumina|سيليكا|الومينا"],["Polystyrene-divinylbenzene or ion-exchange resin","بوليمر أو راتنج تبادل أيوني","polystyr|resin|بوليمر|راتنج"]]},
+{t:"Effect of particle size",ar:"تأثير حجم الحبيبات",k:"u",pg:"5",f:"deemter",
+ s:"Small particles [[reduce|decrease|lower]] plate [[height]], and then plate height is not very sensitive to increased [[flow]] rate.",
+ sa:"الحبيبات الصغيرة تقلل ارتفاع الصفيحة، وساعتها زيادة التدفق ما تأثر عليها كثير.",
+ w:[["reduce","يقلل"],["plate height","ارتفاع الصفيحة"],["flow rate","سرعة التدفق"],["plot","رسم بياني"]],
+ x:"في رسمة van Deemter خط 3 µm تحت ومستوي، وخط 10 µm يطلع مع السرعة. يعني مع الصغيرة نقدر نسرّع والفصل يبقى زين.",
+ p:[["Small particles reduce plate height","الصغيرة تقلل الارتفاع","reduc|lower|decreas|تقلل|تنزل"],["Plate height is not very sensitive to flow rate when particles are small","التدفق ما يأثر كثير مع الصغيرة","flow|sensitiv|تدفق"],["Shown by van Deemter plots","من رسمة van Deemter","deemter"]]},
+{t:"Extra-column band broadening",ar:"عرض القمم بسبب أشياء برا العمود",k:"m",pg:"6–7",f:"tube",
+ s:"Extra-column effects are all the processes [[outside]] the column that increase the [[width]] of chromatographic [[peaks]].",
+ sa:"كل شي يصير برا العمود ويزيد عرض القمم.",
+ w:[["extra-column","خارج العمود"],["width","العرض"],["adjacent","ملاصق"],["fittings","الوصلات"]],
+ x:"داخل الأنبوب، السائل في النص يمشي أسرع من اللي جنب الجدار، فتنمط العينة. كل ما كان الأنبوب أضيق وأقصر، قل المط.",
+ p:[["Processes outside the column that widen peaks","أشياء برا العمود تعرّض القمم","outside|width|wid|برا|خارج|عرض"],["Injection system, detector region, connecting piping","الحقن، ومنطقة الكاشف، والأنابيب","injection|detector|piping|tub|حقن|كاشف|انابيب|أنابيب"],["The center moves faster than the layer near the wall","النص أسرع من جنب الجدار","center|wall|النص|جدار"],["Radius 0.010 inch or less, tubing as short as possible","نصف قطر 0.010 بوصة أو أقل وأنبوب قصير","0\\.01|short|قصير"],["Properly fitted connections","وصلات مضبوطة","connect|fitted|وصلات"]]},
+{t:"HPLC instrument parts",ar:"أجزاء الجهاز بالترتيب",k:"m",pg:"8",f:"hplc",
+ s:"The solvent goes from the [[reservoir]] to the [[pump]], then the [[injector]], the [[column]] and the [[detector]].",
+ sa:"المذيب يمشي: خزان، مضخة، حاقن، عمود، كاشف.",
+ w:[["reservoir","خزان"],["pump","مضخة"],["injector","حاقن"],["data system","نظام البيانات"]],
+ x:"نتخيلها خط واحد: سائل ينسحب، ينضغط، تنضاف له العينة، تنفصل، تنشاف.",
+ p:[["Mobile-phase reservoirs","خزانات الطور المتحرك","reserv|خزان"],["Pumping systems","المضخات","pump|مضخ"],["Sample-injection systems","نظام الحقن","inject|حقن|حاقن"],["Columns","الأعمدة","column|عمود|اعمد|أعمد"],["Detectors","الكواشف","detect|كاشف|كواشف"]]},
+{t:"Mobile-phase reservoirs",ar:"خزانات المذيب",k:"u",pg:"9",
+ s:"Dissolved [[gases]] must be removed, because they lead to irreproducible [[flow]] rates and band [[spreading]].",
+ sa:"لازم نشيل الغازات الذايبة، لأنها تخلي التدفق مو ثابت والقمم تنفرش.",
+ w:[["dissolved gases","غازات ذايبة"],["irreproducible","ما يتكرر بنفس القيمة"],["spreading","انفراش"],["proportioning valves","صمامات تخلط بنسب"]],
+ x:"خزان زجاج فيه نص لتر أو أكثر. الصمامات تخلط من خزانين أو أكثر بنسب نقدر نغيّرها مع الوقت.",
+ p:[["Glass reservoirs, 500 mL or more","زجاج 500 مل أو أكثر","500|glass|زجاج"],["Proportioning valves mix liquids from two or more reservoirs","صمامات تخلط من أكثر من خزان","valve|ratio|صمام|تخلط"],["Remove dissolved gases and dust","نشيل الغازات والغبار","gas|dust|غاز|غبار"],["Gases cause irreproducible flow and band spreading","الغازات تخرب التدفق وتفرش القمم","irreprod|spread|تفرش|ثابت"]]},
+{t:"Reciprocating pumps",ar:"المضخة الترددية",k:"m",pg:"10",f:"pumps",
+ s:"Reciprocating pumps have a small internal [[volume]] and high output pressure, but they produce a [[pulsed]] flow that appears as baseline [[noise]].",
+ sa:"حجمها الداخلي صغير وضغطها عالي، بس تدفقها نبضات تطلع كتشويش في خط الأساس.",
+ w:[["reciprocating","رايح جاي"],["piston","مكبس"],["pulsed","على نبضات"],["baseline","خط الأساس"]],
+ x:"مكبس رايح جاي زي النفخ اليدوي: دفعة، وقفة، دفعة. عشان كذا فيه نبضات ولازم نخففها بـ damper.",
+ p:[["Small chamber with a motor-driven piston moving back and forth","غرفة صغيرة ومكبس رايح جاي","piston|مكبس"],["Small internal volume, 35–400 µL","حجم 35 لين 400 ميكرولتر","35|400|small|صغير"],["High output pressure, up to 10,000 psi","ضغط عالي لين 10,000","10000|high|عالي"],["Pulsed flow that must be damped","تدفق نبضي يحتاج تخفيف","puls|damp|نبض"],["Pulses appear as baseline noise","النبضات تطلع تشويش","noise|baseline|تشويش"]]},
+{t:"Displacement pumps",ar:"مضخة الإزاحة",k:"m",pg:"10",f:"pumps",
+ s:"Displacement pumps are large, [[syringe]]-like chambers with a [[plunger]]; their output is [[pulse]] free, but solvent [[capacity]] is limited to 250 mL.",
+ sa:"زي إبرة كبيرة فيها كبّاس. تدفقها بدون نبضات، بس كمية المذيب محدودة.",
+ w:[["syringe","إبرة"],["plunger","كبّاس"],["capacity","السعة"],["stepping motor","موتور يتحرك خطوة خطوة"]],
+ x:"زي ما نضغط إبرة على مهل: ضغط واحد مستمر. لما تخلص لازم نوقف ونعبيها.",
+ p:[["Large syringe-like chamber with a plunger","غرفة كبيرة زي الإبرة فيها كبّاس","syringe|plunger|ابرة|إبرة|كباس"],["Screw-driven, powered by a stepping motor","برغي يحركه موتور خطوات","screw|stepping|برغي|موتور"],["Pulse-free output","بدون نبضات","pulse|نبض"],["Limited solvent capacity, 250 mL","سعة محدودة 250 مل","250|capacity|سعة"],["Relatively low pressure limits","حد ضغط أقل نسبياً","low press|pressure|ضغط"],["Inconvenient when solvents must be changed","متعبة لما نغير المذيب","inconven|chang|تغيير|نغير"]]},
+{t:"Six-port valve: load",ar:"صمام الستة منافذ: التعبئة",k:"u",pg:"11–12",f:"valve",
+ s:"In the load position, the sample enters through port [[2]], fills the [[loop]] between ports 1 and 4, and the excess drains through port [[3]] to [[waste]].",
+ sa:"في وضع التعبئة، العينة تدخل من 2 وتعبي اللفة بين 1 و 4، والزايد يطلع من 3 للنفايات.",
+ w:[["loop","لفة الحقن"],["port","منفذ"],["excess","الزايد"],["waste","النفايات"]],
+ x:"العينة: 2 ثم 1 ثم اللفة ثم 4 ثم 3. والمضخة في نفس الوقت: 6 ثم 5 ثم العمود على طول.",
+ p:[["Loop is between ports 1 and 4","اللفة بين 1 و 4","1.{0,8}4|loop|لفة"],["Port 2: sample in","منفذ 2: دخول العينة","port 2|2|منفذ 2"],["Port 3: excess to waste","منفذ 3: النفايات","waste|port 3|نفايات"],["Port 5: column, port 6: pump","منفذ 5 للعمود و 6 للمضخة","port 5|port 6|pump|مضخ|5"]]},
+{t:"Six-port valve: inject",ar:"صمام الستة منافذ: الحقن",k:"u",pg:"12",f:"valve",
+ s:"When the rotor is rotated by [[60]]°, the valve enters the [[inject]] position, and the sample input port connects directly to the [[waste]] port.",
+ sa:"لما يلف الدوّار 60 درجة يصير وضع الحقن، ومدخل العينة يتوصل على طول بالنفايات.",
+ w:[["rotor","الجزء اللي يلف"],["rotated","انلف"],["manually","يدوي"],["injection volume","حجم الحقن"]],
+ x:"بعد اللف، سائل المضخة يمر على اللفة وياخذ العينة معه للعمود. الحجم ثابت لأنه حجم اللفة.",
+ p:[["Rotor turns 60°, manually or by an electric motor","يلف 60 درجة يدوي أو بموتور","60"],["The pump flow pushes the loop contents to the column","المضخة تدفع اللي في اللفة للعمود","column|push|عمود|تدفع"],["Sample input connects directly to waste","مدخل العينة يتوصل بالنفايات","waste|نفايات"],["Change the volume by changing the loop","نغير الحجم بتغيير اللفة","chang|different|نغير|تغيير"]]},
+{t:"HPLC columns",ar:"أعمدة HPLC وأرقامها",k:"m",pg:"13",
+ s:"HPLC columns are made of stainless [[steel]]; the most common are [[10]] or [[15]] cm long, [[4.6]] mm in inside diameter, packed with [[5]] µm particles.",
+ sa:"من ستانلس ستيل، والأشهر طوله 10 أو 15 سم، وقطره الداخلي 4.6 ملم، وحبيباته 5 ميكرو.",
+ w:[["stainless steel","فولاذ ما يصدي"],["inside diameter","القطر الداخلي"],["straight","مستقيم"],["plates per meter","صفائح لكل متر"]],
+ x:"العمود قصير ومستقيم وقوي عشان يتحمل الضغط. عمود GC طويل وملفوف.",
+ p:[["Stainless steel, straight","ستانلس ستيل ومستقيم","steel|straight|ستيل|مستقيم"],["Length 5–25 cm, most common 10 or 15 cm","الطول 5 لين 25، والأشهر 10 أو 15","25|10|15"],["Inside diameter 3–5 mm, most common 4.6 mm","القطر 3 لين 5، والأشهر 4.6","4\\.6"],["Particles 3 or 5 µm","حبيبات 3 أو 5","5 ?(µm|um|micro|ميكرو)|particle|حبيب"],["40,000–70,000 plates/m, about 10,000 per column","40 لين 70 ألف صفيحة للمتر، وحوالي 10 آلاف للعمود","40000|70000|10000"]]},
+{t:"Ideal HPLC detector",ar:"الكاشف المثالي في HPLC",k:"m",pg:"14",
+ s:"An ideal HPLC detector is [[sensitive]] to low concentrations, provides a [[linear]] response, and does not [[broaden]] the eluted peaks.",
+ sa:"حساس للتراكيز القليلة، واستجابته خطية، وما يعرّض القمم.",
+ w:[["linear response","استجابة خطية"],["broaden","يعرّض"],["limit of detection","أقل كمية تنكشف"],["absorbance","الامتصاص"]],
+ x:"في الجدول أقل كمية يكشفها fluorescence هي 10 fg، وأقل كمية يكشفها absorbance هي 10 pg. يعني fluorescence أحسّ بألف مرة.",
+ p:[["Sensitive to low concentrations of every analyte","حساس لتراكيز قليلة","sensitiv|حساس"],["Linear response","استجابة خطية","linear|خطي"],["Does not broaden the peaks","ما يعرّض القمم","broad|يعرض|يعرّض"]]},
+{t:"UV-Visible detector",ar:"كاشف الأشعة فوق البنفسجية والمرئية",k:"m",pg:"15",f:"zcell",
+ s:"The UV-Visible detector is the most [[common|commonly used]] in LC: UV [[light]] is directed onto a flow [[cell]], and the sample [[absorbs]] a portion of it.",
+ sa:"الأشهر في LC: ضوء يمر على خلية تدفق، والعينة تمتص جزء منه.",
+ w:[["flow cell","خلية يمر فيها السائل"],["absorbs","يمتص"],["wavelength","الطول الموجي"],["path length","طول مسار الضوء"]],
+ x:"نقارن الضوء مع المذيب لحاله، والضوء مع العينة. الفرق يعطينا الكمية.",
+ p:[["Most common detector in LC","الأشهر في LC","common|اشهر|أشهر"],["Sample passes through a transparent flow cell","العينة تمر في خلية شفافة","cell|خلية"],["Sample absorbs part of the UV light","العينة تمتص جزء من الضوء","absorb|تمتص|يمتص"],["Amount from the change in light intensity versus mobile phase only","الكمية من فرق شدة الضوء","intens|variation|differ|شدة|فرق"],["Wavelength depends on the analyte","الطول الموجي حسب المادة","wavelength|موجي"],["Cell volume 1–10 µL, path 2–10 mm","حجم الخلية 1 لين 10، والمسار 2 لين 10","1.{0,4}10|volume|حجم"]]},
+{t:"Fluorescence detector",ar:"كاشف الفلورة",k:"m",pg:"16",
+ s:"The fluorescence detector measures [[emission|emitted]] of light and is [[10]] to [[1000]] times more sensitive than UV, but it is limited to [[fluorescent]] molecules.",
+ sa:"يقيس الضوء اللي تطلعه المادة، وأحسّ من UV بعشر لين ألف مرة، بس للمواد اللي تفلور فقط.",
+ w:[["emission","إصدار ضوء"],["excited","مثار، طاقته زادت"],["specificity","التخصص"],["fluorescent","يفلور"]],
+ x:"UV يقيس الضوء اللي نقص. الفلورة تقيس الضوء اللي طلع. الشي اللي يطلع في الظلام أسهل نشوفه، فالحساسية أعلى.",
+ p:[["Measures emission of light from excited atoms","يقيس الضوء من ذرات مثارة","emi|excit|مثار|يطلع"],["Exceptional sensitivity and specificity","حساسية وتخصص عالي","sensitiv|specific|حساسي|تخصص"],["10 to 1000 times more sensitive than UV/Visible","أحسّ من UV بـ 10 لين 1000 مرة","1000"],["Limited to fluorescent molecules, so less commonly used","للمواد اللي تفلور بس، فاستخدامه أقل","fluoresc|limited|تفلور|محدود"]]},
+{t:"HPLC pros and cons",ar:"مميزات وعيوب HPLC",k:"m",pg:"18",
+ s:"HPLC gives narrow [[peaks]], short separation [[times]] and ease of [[automation]], but it is [[solvent]] consuming and has greater [[expense|cost]].",
+ sa:"قمم ضيقة ووقت قصير وتشغيل آلي سهل، بس يستهلك مذيب وتكلفته أعلى.",
+ w:[["narrow","ضيق"],["automation","تشغيل آلي"],["purification","تنقية"],["expense","تكلفة"]],
+ x:"كل المميزات جاية من الحبيبات الصغيرة المتساوية. والعيوب اثنين بس: مذيب وفلوس.",
+ p:[["Narrow peaks, good limits of detection","قمم ضيقة وحد كشف زين","narrow|limit|ضيق"],["Short separation times, fast analysis","وقت قصير وتحليل سريع","short|fast|قصير|سريع"],["High operating pressure and fast flow rates","ضغط عالي وتدفق سريع","pressure|flow|ضغط|تدفق"],["Ease of automation","سهل يصير آلي","automat|آلي|الي"],["Popular for purification","مشهور في التنقية","purif|تنقية"],["Disadvantage: solvent consuming","عيب: يستهلك مذيب","solvent|مذيب"],["Disadvantage: greater expense","عيب: تكلفة أعلى","expens|cost|تكلف|غالي"]]}
+]},
+{id:"sub",name:"HPLC 2",en:"HPLC, part 2: the four types",ar:"أنواع HPLC الأربعة وكيف نختار",file:"Topic 4, part 2",c:[
+{t:"HPLC subclasses",ar:"الأنواع الأربعة",k:"m",pg:"2",f:"four",
+ s:"The four types are [[partition]], [[adsorption]], ion [[exchange]] and size [[exclusion]] chromatography.",
+ sa:"أربعة أنواع: توزيع، وامتزاز، وتبادل أيوني، واستبعاد حجمي.",
+ w:[["partition","توزيع بين سائلين"],["adsorption","التصاق على سطح"],["ion exchange","تبادل أيوني"],["size exclusion","استبعاد حسب الحجم"]],
+ x:"كل نوع يفصل على صفة وحدة: الذوبان، أو الالتصاق بالسطح، أو الشحنة، أو الحجم.",
+ p:[["Partition (liquid-liquid): normal or reversed phase","التوزيع: عادي أو معكوس","partition|توزيع"],["Adsorption (liquid-solid): replaced by normal phase","الامتزاز: سائل وصلب","\\badsor|امتزاز"],["Ion exchange: ionic groups, aqueous buffer","التبادل الأيوني: مجموعات مشحونة ومحلول منظم","ion|أيون|ايون"],["Size exclusion: no interaction, large elute first","الحجم: ما فيه تفاعل والكبير يطلع أول","size|exclusion|حجم"]]},
+{t:"Partition chromatography",ar:"كروماتوغرافيا التوزيع",k:"m",pg:"3",
+ s:"In partition chromatography, the stationary phase is a second [[liquid]] that is [[immiscible]] with the mobile phase, and separation depends on differences in [[solubility|solubilities]].",
+ sa:"الطور الثابت سائل ثاني ما يختلط مع المتحرك، والفصل حسب فرق الذوبان.",
+ w:[["immiscible","ما يختلط"],["solubility","الذوبان"],["retention","الاحتجاز"],["solid support","دعامة صلبة"]],
+ x:"زي زيت وموية. كل مادة تختار السائل اللي تذوب فيه أكثر. اللي تحب الثابت تتأخر.",
+ p:[["Stationary phase: second liquid, immiscible with the mobile phase","الثابت سائل ثاني ما يختلط","immisc|second liquid|يختلط"],["The liquid is coated on or linked to a solid support","السائل مغطي أو مربوط على صلب","coat|link|support|صلب"],["Retention: partitioning between two liquids (relative solubility)","الاحتجاز من التوزع بين السائلين","partition|توزع|توزيع"],["Separation: differences in solubility","الفصل من فرق الذوبان","solub|ذوبان|تذوب"]]},
+{t:"Liquid-liquid or bonded phase",ar:"كيف السائل ماسك في الصلب",k:"m",pg:"3",
+ s:"The liquid is held by physical [[adsorption]] in liquid-liquid chromatography, while it is attached by chemical [[bonding|bonds]] in [[bonded]]-phase chromatography.",
+ sa:"في liquid-liquid ماسك بامتزاز فيزيائي، وفي bonded-phase مربوط برابطة كيميائية.",
+ w:[["physical adsorption","التصاق فيزيائي"],["chemical bonding","ربط كيميائي"],["held","ممسوك"],["attached","مربوط"]],
+ x:"الأول زي ملصق على الجدار، والثاني زي مسمار. المربوط كيميائياً أثبت وما ينغسل مع المذيب.",
+ p:[["Both are types of partition chromatography","الاثنين من أنواع التوزيع","partition|توزيع"],["Liquid-liquid: physical adsorption","الأول امتزاز فيزيائي","physic|فيزيائي"],["Bonded-phase: chemical bonding","الثاني رابطة كيميائية","chemic|كيميائ"],["The difference is how the stationary phase is held on the support","الفرق طريقة مسك الطور الثابت","held|support|مسك|ماسك"]]},
+{t:"Bonded phases: C18",ar:"الأطوار المربوطة و C18",k:"m",pg:"4",f:"bonded",
+ s:"The [[octadecyl]] (C18) stationary phase is by far the most [[common]] in HPLC, and it is frequently called [[ODS]].",
+ sa:"طور C18 هو الأشهر بفرق في HPLC، واسمه المختصر ODS.",
+ w:[["octadecyl","سلسلة 18 كربون"],["octyl","سلسلة 8 كربون"],["silanol","مجموعة Si–OH"],["tailing","ذيل للقمة"]],
+ x:"السيليكا على سطحها Si–OH. نربط عليها مجموعة R. لو R قطبية صار الطور قطبي، ولو سلسلة كربون صار غير قطبي.",
+ p:[["Polar phases: amino, cyano, diol","القطبية: amino و cyano و diol","amino|cyano|diol"],["Nonpolar phases: octadecyl, octyl, phenyl","غير القطبية: octadecyl و octyl و phenyl","octyl|phenyl"],["C18 is the most common, called ODS","C18 الأشهر واسمه ODS","ods|c18"],["Residual silanol groups are capped to stop tailing","نغطي Si–OH الباقية عشان ما يصير ذيل","cap|tail|silanol|نغطي|ذيل"]]},
+{t:"Normal-phase",ar:"الطور العادي",k:"m",pg:"5–6",f:"npr",
+ s:"In normal-phase chromatography, the stationary phase is [[polar]] and the mobile phase is [[nonpolar|non-polar]], so the [[least]] polar component is eluted [[first]].",
+ sa:"الثابت قطبي والمتحرك غير قطبي، فأقل مادة قطبية تطلع أول.",
+ w:[["polar","قطبي"],["nonpolar","غير قطبي"],["least","الأقل"],["elution time","وقت الطلوع"]],
+ x:"القاعدة: الشبيه يمسك شبيهه. الثابت قطبي فيمسك القطبي، وغير القطبي يمشي مع المذيب ويطلع بدري.",
+ p:[["Stationary phase: highly polar, e.g. water or triethylene glycol","الثابت قطبي مثل الموية","station.*polar|water|glycol|الثابت قطبي"],["Mobile phase: nonpolar, e.g. hexane or i-propyl ether","المتحرك غير قطبي مثل hexane","hexane|nonpolar|non-polar|غير قطبي"],["Least polar component elutes first","الأقل قطبية يطلع أول","least|الاقل|الأقل"],["More polar mobile phase → shorter elution time","قطبية أعلى للمتحرك تعني وقت أقل","decreas|short|less time|اقل وقت|يقل"]]},
+{t:"Reversed-phase",ar:"الطور المعكوس",k:"m",pg:"5–6",f:"npr",
+ s:"In reversed-phase chromatography, the stationary phase is [[nonpolar|non-polar]] and the mobile phase is relatively [[polar]], so the [[most]] polar component elutes [[first]].",
+ sa:"الثابت غير قطبي والمتحرك قطبي، فأكثر مادة قطبية تطلع أول.",
+ w:[["reversed","معكوس"],["hydrocarbon","سلسلة كربون وهيدروجين"],["methanol","ميثانول"],["acetonitrile","أسيتونيتريل"]],
+ x:"كل شي ينقلب عن العادي. القطبي يحب المذيب القطبي فيمشي معه ويطلع أول.",
+ p:[["Stationary phase: nonpolar, often a hydrocarbon","الثابت غير قطبي مثل هيدروكربون","hydrocarbon|nonpolar|non-polar|غير قطبي"],["Mobile phase: polar, e.g. water, methanol, acetonitrile","المتحرك قطبي مثل الموية والميثانول","water|methanol|acetonit|موية|ميثانول"],["Most polar component elutes first","الأكثر قطبية يطلع أول","most polar|الاكثر|الأكثر"],["More polar mobile phase → longer elution time","قطبية أعلى للمتحرك تعني وقت أطول","increas|longer|اطول|أطول|يزيد"]],
+ trap:"زيادة قطبية المتحرك: في العادي الوقت يقل، وفي المعكوس الوقت يزيد."},
+{t:"Solvent polarity",ar:"ترتيب قطبية المذيبات",k:"m",pg:"8",f:"polar",
+ s:"Relative polarity increases from [[hexane]] to [[MTBE]] to [[acetonitrile]] to [[water]].",
+ sa:"القطبية تزيد: هكسان، ثم MTBE، ثم أسيتونيتريل، ثم الموية.",
+ w:[["relative polarity","القطبية النسبية"],["hexane","هكسان"],["ether","إيثر"],["water","ماء"]],
+ x:"الموية هي المقياس وقيمتها 1. والهكسان تقريباً صفر.",
+ p:[["Hexane 0.009","هكسان 0.009","hexane|هكسان"],["MTBE 0.124","MTBE 0.124","mtbe|butyl"],["Acetonitrile 0.46","أسيتونيتريل 0.46","acetonit|اسيتون|أسيتون"],["Water 1","الموية 1","water|موية|ماء"]]},
+{t:"Partition applications",ar:"استخدامات كروماتوغرافيا التوزيع",k:"s",pg:"7",
+ s:"Partition chromatography is used for [[pharmaceuticals]], [[biochemical]] samples, [[food]] products, pollutants, forensic science and clinical chemistry.",
+ sa:"تستخدم في الأدوية، والعينات الحيوية، والأغذية، والملوثات، والأدلة الجنائية، والتحاليل الطبية.",
+ w:[["antibiotics","مضادات حيوية"],["artificial sweeteners","محليات صناعية"],["pesticides","مبيدات"],["forensic","جنائي"]],
+ x:"مثالين مرسومين في السلايد: إضافات المشروبات الغازية، والمبيدات الفوسفورية. وكلها بكاشف UV على 254 نانو.",
+ p:[["Pharmaceuticals: antibiotics, sedatives, steroids","الأدوية: مضادات ومهدئات","pharm|antibio|drug|ادوية|أدوية"],["Biochemical: amino acids, proteins, lipids","الحيوية: أحماض أمينية وبروتين","bioch|amino|protein|بروتين"],["Food: sweeteners, antioxidants, additives","الأغذية: محليات وإضافات","food|sweet|اغذية|أغذية"],["Industrial chemicals: surfactants, dyes","الصناعية: صبغات ومنظفات","indust|dye|صناع"],["Pollutants: pesticides, phenols","الملوثات: مبيدات","pollut|pestic|مبيد|ملوث"],["Forensic: drugs, poisons, blood alcohol","الجنائية: سموم وكحول الدم","forens|poison|جنائ|سموم"],["Clinical: bile acids, drug metabolites, estrogens","الطبية: تحاليل","clinic|bile|طبي"]]},
+{t:"Adsorption chromatography",ar:"كروماتوغرافيا الامتزاز",k:"m",pg:"9–10",
+ s:"In adsorption chromatography, the stationary phase is a [[solid]] adsorbent, mostly [[silica]] or [[alumina]], and retention is due to adsorption and [[desorption]] steps.",
+ sa:"الثابت مادة صلبة، غالباً سيليكا أو ألومينا، والاحتجاز من التصاق وانفكاك متكرر.",
+ w:[["adsorbent","مادة تلصق عليها المواد"],["desorption","الانفكاك من السطح"],["active sites","مواقع نشطة"],["affinity","ميل للالتصاق"]],
+ x:"المادة تلصق على السطح وتنفك وتلصق مرة ثانية. اللي مجموعاتها القطبية تلصق أقوى مع Si–OH تتأخر.",
+ p:[["Solid adsorbent: liquid-solid chromatography","مادة صلبة، واسمها سائل صلب","solid|صلب"],["Silica and alumina are the most used","الأشهر سيليكا وألومينا","silica|alumina|سيليكا|الومينا|ألومينا"],["Retention: series of adsorption / desorption steps","التصاق وانفكاك متكرر","desor|انفكاك|تنفك"],["Separation: differences in adsorption affinity","الفصل من فرق قوة الالتصاق","affinit|فرق|ميل"],["Polar groups interact with silanol groups (Si–OH)","المجموعات القطبية تتفاعل مع Si–OH","silanol|si-oh|sioh"]],
+ trap:"adsorption بحرف d: على السطح. absorption بحرف b: للداخل. الحرف يغيّر المعنى."},
+{t:"Ion-exchange chromatography",ar:"كروماتوغرافيا التبادل الأيوني",k:"m",pg:"11–12",f:"iex",
+ s:"In ion-exchange chromatography, the stationary phase has ionically [[charged]] groups that attract solutes of the [[opposite]] charge; the mobile phase is an aqueous [[buffer]].",
+ sa:"الثابت عليه مجموعات مشحونة تجذب عكس شحنتها، والمتحرك محلول منظم مائي.",
+ w:[["opposite charge","شحنة معاكسة"],["aqueous buffer","محلول منظم مائي"],["resin","راتنج"],["cross-linked","مترابط شبكي"]],
+ x:"زي المغناطيس: موجب يمسك سالب. الأيون الأقوى يطرد الأضعف وياخذ مكانه.",
+ p:[["Stationary phase has charged groups at the surface","الثابت سطحه مشحون","charg|مشحون|شحن"],["Retention: attraction between ionic solutes and opposite charge","جذب بين الأيون والشحنة المعاكسة","opposite|attract|معاكس|جذب"],["Separation: differences in ion exchange affinity","فرق ميل التبادل","affinit|ميل"],["Resin: polystyrene cross-linked with divinylbenzene","راتنج بوليستايرين مترابط","polystyr|divinyl|resin|راتنج"],["Use: inorganic ions, small water-soluble organic acids and bases","للأيونات والأحماض والقواعد العضوية الصغيرة","inorganic|acid|احماض|أحماض"]]},
+{t:"Four resin categories",ar:"أنواع الراتنج الأربعة",k:"m",pg:"13–14",f:"resins",
+ s:"Sulfonic acid is a [[strong]] acid [[cation]] exchanger, while –N(CH₃)₃⁺OH⁻ is a strong [[base]] [[anion]] exchanger.",
+ sa:"حمض السلفونيك مبادل كاتيون حمضي قوي، ومجموعة الأمين هذي مبادل أنيون قاعدي قوي.",
+ w:[["cation","أيون موجب"],["anion","أيون سالب"],["sulfonic acid","حمض السلفونيك"],["carboxylic acid","حمض كربوكسيلي"]],
+ x:"الحمض يعطي H⁺ وياخذ مكانه كاتيون. القاعدة تعطي OH⁻ وتاخذ مكانه أنيون. الحمض للموجب والقاعدة للسالب.",
+ p:[["Strong acid cation exchanger: sulfonic acid –SO₃⁻H⁺","كاتيون قوي: السلفونيك","sulfon|so3"],["Weak acid cation exchanger: carboxylic acid –COO⁻H⁺","كاتيون ضعيف: الكربوكسيلي","carbox|coo"],["Strong base anion exchanger: –N(CH₃)₃⁺OH⁻","أنيون قوي: الأمين المشبع","n\\(ch3|tertiary|strong base"],["Weak base anion exchanger: primary amine –NH₃⁺OH⁻","أنيون ضعيف: أمين أولي","primary|nh3|weak base"]],
+ trap:"السلايد مسمّي –N(CH₃)₃⁺ باسم tertiary amine. اسمها الدقيق quaternary ammonium. نعرف الاثنين، ونكتب المجموعة نفسها عشان نضمن."},
+{t:"The constant K_ex",ar:"ثابت التبادل",k:"u",pg:"15–17",fm:"K<sub>ex</sub> = [RSO₃⁻B⁺]<sub>s</sub> [H⁺]<sub>aq</sub> / [RSO₃⁻H⁺]<sub>s</sub> [B⁺]<sub>aq</sub>",
+ s:"Where K_ex is [[large]], the solid phase strongly [[retains|holds]] the ion; [[polyvalent]] ions are held more strongly than [[singly]] charged ions.",
+ sa:"لو الثابت كبير، الطور الصلب يمسك الأيون بقوة. والأيونات متعددة الشحنة تنمسك أقوى من أحادية الشحنة.",
+ w:[["retain","يحتجز"],["polyvalent","متعدد الشحنة"],["hydrated ion","أيون محاط بالموية"],["equilibrium","اتزان"]],
+ x:"شحنة أكثر يعني مسكة أقوى يعني يطلع متأخر. بعد الشحنة يجي حجم الأيون مع الموية اللي حوله.",
+ p:[["K_ex = affinity of the resin for B⁺ relative to H⁺","ميل الراتنج للأيون مقارنة بـ H⁺","affinit|relative|ميل"],["Large K_ex: strongly retained, elutes later","كبير: ينمسك بقوة ويتأخر","large|strong|كبير|يتأخر"],["Polyvalent ions held more strongly","متعدد الشحنة ينمسك أقوى","polyval|multi|متعدد"],["Same charge: depends on the size of the hydrated ion","نفس الشحنة: حسب حجم الأيون المائي","hydrat|size|حجم"],["Dilute HCl shifts the equilibrium left and elutes B⁺","حمض HCl المخفف يرجع التفاعل ويطلّع الأيون","hcl|hydrochl|left|يسار"]],
+ trap:"قوائم ترتيب الأيونات الطويلة (Tl⁺ > Ag⁺ …) مشطوبة بالأحمر في الملف، فما حطيتها للحفظ. لو التشطيب غلط، هي في سلايد 17."},
+{t:"Isoelectric point",ar:"نقطة التعادل الكهربائي",k:"m",pg:"18–20",f:"pi",
+ s:"The [[isoelectric]] point (pI) is the [[pH]] at which the [[net]] charge on the molecule is [[zero|0]].",
+ sa:"هي قيمة الـ pH اللي تكون عندها محصلة الشحنة على الجزيء صفر.",
+ w:[["isoelectric point","نقطة التعادل الكهربائي"],["net charge","محصلة الشحنة"],["amphoteric","يشتغل حمض وقاعدة"],["zwitterion","فيه موجب وسالب مع بعض"]],
+ x:"الحمض الأميني يغيّر شحنته حسب الوسط. وسط حمضي يعطيه بروتون فيصير موجب، ووسط قاعدي ياخذ منه بروتون فيصير سالب.",
+ p:[["Amino acids are amphoteric: act as acid and base","تشتغل حمض وقاعدة","amphot|حمض و"],["pI: pH where net charge is zero (form B, zwitterion)","عندها الشحنة صفر","zero|صفر|zwitter"],["pH < pI: –COOH form, positive (form A)","أقل من pI: موجب","positiv|موجب"],["pH > pI: –NH₂ form, negative (form C)","أعلى من pI: سالب","negativ|anion|سالب"],["Alanine 6.01, aspartic acid 2.77, lysine 9.74","القيم الثلاث","6\\.01|2\\.77|9\\.74"]],
+ trap:"pH أقل من pI يعطي موجب. كثير يعكسونها لأن كلمة أقل توحي بالسالب."},
+{t:"Separating amino acids",ar:"فصل الأحماض الأمينية",k:"u",pg:"21",f:"pi",
+ s:"At a given [[pH]], amino acids can be separated into [[three]] groups by passing through an [[anion]] and a [[cation]] exchange column.",
+ sa:"عند pH محدد نقسم الأحماض الأمينية ثلاث مجموعات بعمودين: أنيوني وكاتيوني.",
+ w:[["given pH","قيمة محددة"],["successively","ورا بعض"],["group separation","فصل لمجموعات"],["exchange column","عمود تبادل"]],
+ x:"السالب يمسكه عمود الأنيون، والموجب يمسكه عمود الكاتيون، والمتعادل يمر من الاثنين.",
+ p:[["pI varies from one amino acid to another","قيمة pI تختلف من حمض لحمض","var|differ|تختلف"],["Separation is possible by pH control","نتحكم في الفصل بالـ pH","ph"],["Three groups: negative, neutral, positive","ثلاث مجموعات","three|3|ثلاث"],["Anion column then cation column","عمود أنيون ثم كاتيون","anion|cation|انيون|أنيون"]]},
+{t:"Size exclusion (SEC)",ar:"الاستبعاد الحجمي",k:"m",pg:"23–25",f:"sec",
+ s:"Size exclusion chromatography separates molecules based on their [[size]]: [[large|larger]] molecules elute first, and [[small|smaller]] molecules enter the [[pores]] and elute later.",
+ sa:"الفصل حسب الحجم: الكبيرة تطلع أول، والصغيرة تدخل المسام وتتأخر.",
+ w:[["pores","مسام"],["beads","كريات"],["excluded","ممنوع يدخل"],["gel filtration","ترشيح هلامي"]],
+ x:"زي سوق فيه محلات صغيرة. الشخص الكبير ما يدخل ولا محل فيخلص بسرعة، والطفل يدخل كل محل فيتأخر.",
+ p:[["Separates by particle size","يفصل حسب الحجم","size|حجم"],["No interaction between the sample and the column","ما فيه تفاعل مع العمود","no interact|interact|تفاعل"],["Large molecules excluded from pores, elute first","الكبيرة ما تدخل فتطلع أول","large|first|كبير"],["Small molecules enter pores, longer path, elute later","الصغيرة تدخل وتتأخر","small|later|صغير"],["Porous silica or polymer, 5–10 µm, pores 40–2500 Å","حبيبات 5 لين 10 ومسام 40 لين 2500","2500|silica|polymer"],["Used for proteins and polymers","للبروتينات والبوليمرات","protein|polymer|بروتين"]],
+ trap:"في SEC الكبير أول. عكس اللي نتوقعه من المنخل العادي."},
+{t:"Choosing the method",ar:"كيف نختار الطريقة",k:"u",pg:"26–27",f:"tree",
+ s:"If the molecular mass is above [[2000]] and the size is 30–400 nm, use molecular [[exclusion]]; if the sample is water-soluble and [[ionic]], use ion [[exchange]].",
+ sa:"كتلة فوق 2000 وحجم 30 لين 400 نانو: استبعاد حجمي. أيوني ويذوب في الموية: تبادل أيوني.",
+ w:[["molecular mass","الكتلة الجزيئية"],["soluble","يذوب"],["nonionic","غير أيوني"],["hydrophobic","يكره الموية"]],
+ x:"ثلاث أسئلة بالترتيب: الكتلة فوق أو تحت 2000؟ يذوب في إيش؟ أيوني أو لا؟",
+ p:[["First question: molecular mass above or below 2000","أول سؤال: الكتلة 2000","2000"],["Second: soluble in organic solvents or in water","الثاني: يذوب في عضوي أو موية","solub|يذوب"],["Water + ionic → ion exchange","موية وأيوني: تبادل أيوني","ionic|exchange|أيون|ايون"],["Above 2000 and 30–400 nm → molecular exclusion","فوق 2000 وحجم كبير: استبعاد","30|exclusion|استبعاد"],["Below 2000, soluble in CHCl₃ → adsorption","تحت 2000 ويذوب في CHCl₃: امتزاز","chcl3|adsor|امتزاز"],["Below 2000, weakly polar solvents → bonded reversed-phase","تحت 2000 ومذيبات ضعيفة القطبية: طور معكوس","reversed|معكوس"]]}
+]},
+{id:"tlc",name:"TLC",en:"Planar chromatography: TLC and paper",ar:"الكروماتوغرافيا المستوية: الطبقة الرقيقة والورق",file:"Topic 5, part 1",c:[
+{t:"Planar chromatography",ar:"الكروماتوغرافيا المستوية",k:"m",pg:"1",
+ s:"Planar methods include [[thin]]-layer chromatography and [[paper]] chromatography, and the mobile phase moves by [[capillary]] action.",
+ sa:"المستوية نوعين: طبقة رقيقة وورق، والمتحرك يمشي بالخاصية الشعرية.",
+ w:[["planar","مستوي، مسطح"],["capillary action","الخاصية الشعرية"],["self-supporting","واقف بنفسه"],["coated","مطلي"]],
+ x:"بدل العمود عندنا لوح مسطح. السائل يطلع فيه لحاله زي ما المنديل يشرب الموية.",
+ p:[["TLC and paper chromatography (PC)","طبقة رقيقة وورق","tlc|thin|paper|ورق"],["Flat, thin layer: self-supporting or coated on glass, plastic or metal","طبقة مسطحة لحالها أو على زجاج أو بلاستيك أو معدن","flat|glass|plastic|metal|زجاج"],["Mobile phase moves by capillary action","المتحرك يمشي بالخاصية الشعرية","capill|شعري"],["Sometimes assisted by gravity or an electrical potential","أحياناً بالجاذبية أو جهد كهربائي","gravity|electric|جاذبية"]]},
+{t:"What TLC is for",ar:"فايدة TLC",k:"m",pg:"2",
+ s:"TLC is a method for [[identifying|identification]] substances and testing the [[purity]] of compounds; it is [[quick|fast]] and requires [[small]] quantities.",
+ sa:"نستخدمه عشان نتعرف على المواد ونختبر النقاوة. سريع وياخذ كمية قليلة.",
+ w:[["identifying","التعرف على"],["purity","النقاوة"],["quick","سريع"],["quantities","كميات"]],
+ x:"فايدتين وميزتين: يعرّفنا المادة، ويقول لنا نقية أو لا. سريع، وقليل.",
+ p:[["Identifying substances","التعرف على المواد","identif|تعرف"],["Testing purity","اختبار النقاوة","purit|نقاو|نقي"],["Relatively quick","سريع","quick|fast|سريع"],["Small quantities of material","كميات صغيرة","small|صغير|قليل"]]},
+{t:"TLC: the two phases",ar:"الطورين في TLC",k:"m",pg:"3",f:"tank",
+ s:"The stationary phase is a thin layer of [[adsorbent]], usually [[silica]] gel or [[alumina]], and the mobile phase is a liquid which travels [[up]] it.",
+ sa:"الثابت طبقة رقيقة من سيليكا جل أو ألومينا، والمتحرك سائل يطلع لفوق.",
+ w:[["adsorbent","مادة ماصة على السطح"],["silica gel","سيليكا جل"],["developing liquid","سائل التظهير"],["travels up","يطلع لفوق"]],
+ x:"شد حبل بين اثنين: اللوح يمسك المادة، والسائل يسحبها. اللي تذوب أكثر تطلع أعلى.",
+ p:[["Stationary: thin layer of silica gel or alumina on a plate","الثابت سيليكا جل أو ألومينا على لوح","silica|alumina|سيليكا|الومينا|ألومينا"],["Mobile: developing liquid travels up the plate","المتحرك سائل يطلع لفوق","liquid|up|سائل|فوق"],["Separation: adsorb on stationary versus dissolve in mobile","الفصل بين الالتصاق والذوبان","dissol|adsor|ذوبان|تذوب"]]},
+{t:"Preparing the chamber",ar:"تجهيز الوعاء",k:"m",pg:"5",f:"tank",
+ s:"Add solvent so that it is [[0.5]] to [[1]] cm deep, close the jar, and let it stand for about [[30]] minutes until the atmosphere is [[saturated]] with solvent.",
+ sa:"نحط مذيب بعمق نص لين واحد سم، ونقفل، وننتظر نص ساعة لين يتشبع الجو.",
+ w:[["jar","برطمان"],["tight-fitting lid","غطا محكم"],["saturated","مشبع"],["depth","العمق"]],
+ x:"لو الجو مو مشبع، المذيب يتبخر من اللوح وهو طالع فيخرب الفصل.",
+ p:[["Jar with a tight-fitting lid","وعاء بغطا محكم","lid|غطا"],["Solvent 0.5 to 1 cm deep","عمق 0.5 لين 1 سم","0\\.5"],["Stand for about 30 minutes","ننتظر 30 دقيقة","30"],["Atmosphere saturated with solvent","الجو مشبع بالمذيب","saturat|مشبع|يتشبع"]]},
+{t:"Preparing the plate",ar:"تجهيز اللوح",k:"m",pg:"6",f:"tank",
+ s:"With a [[pencil]], mark the plate about [[2]] cm from the bottom, then spot the samples using a [[capillary]] tube; the marks must be [[farther|higher|further|above]] from the bottom than the solvent depth.",
+ sa:"بقلم رصاص نعلّم على 2 سم من تحت، وننقّط العينة بأنبوب شعري، والعلامة لازم أعلى من المذيب.",
+ w:[["pencil","قلم رصاص"],["notches","علامات محفورة"],["spot","ننقّط"],["capillary tube","أنبوب شعري"]],
+ x:"لو العلامة تحت مستوى المذيب، العينة تذوب في الوعاء بدل ما تطلع على اللوح.",
+ p:[["Notches with a pencil about 2 cm from the bottom","علامات بالرصاص على 2 سم","pencil|2 ?cm|رصاص"],["On the edges, same distance from the bottom","على الأطراف وبنفس الارتفاع","edge|same|اطراف|أطراف|نفس"],["Farther from the bottom than the solvent depth","أعلى من عمق المذيب","farther|higher|above|further|اعلى|أعلى"],["Spot with a drawn-out capillary tube, in line with the notches","تنقيط بأنبوب شعري على الخط","capill|شعري"]]},
+{t:"Developing the plate",ar:"تظهير اللوح",k:"m",pg:"7",
+ s:"Handle the plates only by their [[edges]], and when they are removed, quickly trace the solvent [[front]] with a [[pencil]].",
+ sa:"نمسك اللوح من أطرافه بس، ولما نطلعه نرسم خط وصول المذيب بسرعة.",
+ w:[["handle","نمسك"],["edges","الأطراف"],["solvent front","أعلى نقطة وصلها المذيب"],["uncovered","مكشوف"]],
+ x:"نستعجل لأن المذيب يتبخر وخطه يختفي. وبدون الخط ما نقدر نحسب Rf.",
+ p:[["Handle plates only by the edges","المسك من الأطراف","edge|طرف|أطراف|اطراف"],["Leave the chamber uncovered as little as possible","الوعاء مكشوف أقل وقت","uncover|little|مكشوف"],["Trace the solvent front quickly with a pencil","رسم خط المذيب بسرعة","front|trace|خط"]]},
+{t:"Visualizing the spots",ar:"إظهار البقع",k:"m",pg:"8",f:"agents",
+ s:"The most common visualization technique is a [[UV|ultraviolet]] lamp; [[ninhydrin]] is the agent for amino acids and [[Dragendorff's|dragendorff|dragendorffs]] reagent is for alkaloids.",
+ sa:"الأشهر لمبة UV. النينهيدرين للأحماض الأمينية، ودراجندورف للقلويدات.",
+ w:[["visualization","الإظهار"],["alkaloids","قلويدات"],["glycosides","جليكوسيدات"],["reagent","كاشف كيميائي"]],
+ x:"لو البقعة باينة نحددها بالرصاص. لو مو باينة: لمبة UV، أو نرش مادة تلوّنها.",
+ p:[["Visible spots: outline with a pencil","الباينة نحددها بالرصاص","pencil|outline|رصاص"],["Most common: UV lamp","الأشهر لمبة UV","uv|ultrav"],["Alkaloids: Dragendorff's reagent","القلويدات: دراجندورف","dragend|دراجن"],["Glycosides: antimony trichloride","الجليكوسيدات: ثلاثي كلوريد الأنتيمون","antimony|انتيمون|أنتيمون"],["Sugar: aniline phthalate","السكر: أنيلين فثالات","anilin|انيلين|أنيلين"],["Amino acids: ninhydrin","الأحماض الأمينية: نينهيدرين","ninhyd|نينهيد"]]},
+{t:"The R_f value",ar:"معامل الاحتجاز Rf",k:"m",pg:"9–12",f:"rf",fm:"R<sub>f</sub> = spot distance ÷ solvent front distance",
+ s:"R_f is the distance the [[center|centre]] of the spot moved divided by the distance the solvent [[front]] moved, both measured from the [[origin]].",
+ sa:"مسافة نص البقعة على مسافة خط المذيب، والاثنين من نقطة البداية.",
+ w:[["retention factor","معامل الاحتجاز"],["center","النص"],["divided by","مقسوم على"],["origin","نقطة البداية"]],
+ x:"القيمة دايماً بين صفر وواحد، لأن البقعة ما تسبق المذيب.",
+ p:[["Distance to the center of the spot","المسافة لنص البقعة","cent|spot|نص|بقعة"],["Divided by distance to the solvent front","على مسافة خط المذيب","front|مذيب"],["Both from the origin","الاثنين من البداية","origin|start|بداية"],["Example: 2.0 / 5.0 = 0.40","مثال: 2 على 5 يساوي 0.40","0?\\.4|2 ?/ ?5"]],
+ trap:"في رسمة السلايد مكتوب Distance A = 3.0 و B = 2.0، والحساب جنبها معكوس. حسب مكان البقع، الحساب هو الصح: A = 0.40 و B = 0.60."},
+{t:"What R_f tells us",ar:"إيش نستفيد من Rf",k:"m",pg:"13–14",
+ s:"R_f is not a physical [[constant]]; two substances with the same R_f [[may]] be identical, but those with different values are [[not]] identical.",
+ sa:"القيمة مو ثابت فيزيائي. نفس القيمة: ممكن نفس المادة. قيمة مختلفة: أكيد مو نفسها.",
+ w:[["physical constant","ثابت فيزيائي"],["identical","متطابق"],["authentic","مادة معروفة أصلية"],["impure","غير نقي"]],
+ x:"القيمة تتغير مع الحرارة والمذيب. عشان كذا نحط المعروف جنب المجهول على نفس اللوح وفي نفس الوقت.",
+ p:[["Not a physical constant: depends on temperature and solvent","مو ثابت، يعتمد على الحرارة والمذيب","constant|temperat|ثابت|حرارة"],["Compare only on the same sheet, run at the same time","نقارن على نفس اللوح ونفس الوقت","same sheet|same plate|same time|نفس"],["Same R_f: may be identical","نفس القيمة: ممكن نفسها","may|ممكن"],["Different R_f: not identical","قيمة مختلفة: مو نفسها","not ident|differ|مختلف"],["Best way: spot authentic next to unknown","الأفضل معروف جنب مجهول","authent|known|معروف"],["Pure: one spot. Impure: two or more spots","النقي بقعة، وغير النقي بقعتين أو أكثر","one spot|two|pure|بقعة"]]},
+{t:"Paper chromatography",ar:"كروماتوغرافيا الورق",k:"m",pg:"15",
+ s:"Paper chromatography is a method of [[partition]]: the stationary phase is [[water]] adsorbed on the [[cellulose]] fibres, and the mobile phase is an organic [[solvent]].",
+ sa:"نوعها توزيع: الثابت موية لاصقة على ألياف السليلوز، والمتحرك مذيب عضوي.",
+ w:[["cellulose fibres","ألياف السليلوز"],["inert support","دعامة خاملة"],["organic solvent","مذيب عضوي"],["immiscible phases","طورين ما يختلطون"]],
+ x:"الورق نفسه بس شايل. الشغل بين الموية اللي ماسكة في الورق والمذيب اللي يمر عليها.",
+ p:[["Partition between two immiscible phases","توزيع بين طورين ما يختلطون","partition|immisc|توزيع"],["Paper is a carrier or inert support","الورق دعامة خاملة","inert|support|carrier|خامل|دعامة"],["Stationary: water adsorbed on cellulose","الثابت موية على السليلوز","water|cellul|موية|سليلوز"],["Mobile: organic solvent","المتحرك مذيب عضوي","organic|عضوي"]],
+ trap:"السلايد كاتب بين قوسين إن المذيب العضوي stationary phase. هذا خطأ كتابة، لأن السطر اللي بعده يوضح إنه mobile phase."},
+{t:"Multiple development",ar:"التظهير المتكرر",k:"m",pg:"17",f:"two",
+ s:"In multiple development, the chromatogram is repeatedly developed in the [[same]] direction, to resolve substances whose R_f values are [[close]] together.",
+ sa:"نكرر التظهير في نفس الاتجاه عشان نفصل مواد قيمها قريبة من بعض.",
+ w:[["repeatedly","بشكل متكرر"],["direction","اتجاه"],["resolve","يفصل"],["solvent system","نظام المذيب"]],
+ x:"مادتين لاصقين في بعض. نجفف اللوح ونعيد نفس المشوار، وكل مرة يبعدون شوي.",
+ p:[["Development repeated in the same direction","التكرار في نفس الاتجاه","same dir|same|نفس"],["For substances with close R_f values","للمواد المتقاربة","close|قريب|متقارب"],["Same or different solvent systems","نفس المذيب أو غيره","solvent|مذيب"]]},
+{t:"Two-dimensional",ar:"ثنائي الأبعاد",k:"m",pg:"18–19",f:"two",
+ s:"In two-dimensional chromatography, the paper is dried, rotated [[90]]°, and developed in the second direction with a [[different]] solvent; the first solvent must be completely [[volatile]].",
+ sa:"نجفف الورقة ونلفها 90 درجة ونظهّرها بمذيب ثاني، والأول لازم يتطاير كله.",
+ w:[["two-dimensional","ثنائي الأبعاد"],["perpendicular","عمودي عليه"],["corner","زاوية"],["rotated","ملفوف"]],
+ x:"خلطة فيها مواد كثير ما يكفيها اتجاه واحد. العينة في الزاوية، ونمشي فوق، ثم نلف ونمشي مرة ثانية.",
+ p:[["For large numbers of substances","لعدد كبير من المواد","large num|many|كثير|كبير"],["Sample on one corner of a square paper","العينة في زاوية","corner|زاوية"],["Dry, rotate 90°, develop in the second direction","تجفيف، لف 90، تظهير ثاني","90|rotat|نلف|لف"],["Different solvent system in each direction","مذيب مختلف لكل اتجاه","different|مختلف|ثاني"],["First solvent must be completely volatile","الأول يتطاير كله","volatil|يتطاير"]]}
+]},
+{id:"ce",name:"CE",en:"Electrophoresis",ar:"الفصل الكهربائي",file:"Topic 5, part 2",c:[
+{t:"Electrophoresis",ar:"تعريف الفصل الكهربائي",k:"m",pg:"2",
+ s:"Electrophoresis is a separation method based on the differential rate of [[migration]] of [[charged]] species in an applied dc electric [[field]].",
+ sa:"طريقة فصل تعتمد على فرق سرعة حركة المواد المشحونة في مجال كهربائي مستمر.",
+ w:[["migration","الحركة والانتقال"],["charged species","مواد مشحونة"],["electric field","مجال كهربائي"],["dc","تيار مستمر"]],
+ x:"نحط المواد في مجال كهربائي. كل وحدة تجري للقطب اللي عكس شحنتها، والأسرع يوصل أول.",
+ p:[["Separation based on the rate of migration","الفصل حسب سرعة الحركة","migrat|rate|سرعة|حركة"],["Only charged species","للمشحون فقط","charg|ion|مشحون|شحن"],["In an applied dc electric field","في مجال كهربائي مستمر","field|dc|مجال"],["Used for ions, amino acids, drugs, proteins, nucleic acids","للأيونات والبروتينات والأحماض النووية والأدوية","amino|protein|nucle|drug|بروتين|ادوية|أدوية"]]},
+{t:"How it is done",ar:"كيف تنعمل",k:"u",pg:"3–4",f:"race",
+ s:"A small [[band]] of the sample is injected into an aqueous [[buffer]], and a high [[voltage]] is applied by a pair of [[electrodes]].",
+ sa:"كمية صغيرة من العينة في محلول منظم، ونشغّل جهد عالي بين قطبين.",
+ w:[["band","شريط صغير من العينة"],["buffer","محلول منظم"],["voltage","جهد كهربائي"],["pair of electrodes","قطبين"]],
+ x:"المكان إما أنبوب رفيع، أو سطح مسامي مثل الورق والجل. نسبة الشحنة للحجم هي اللي تحدد السرعة.",
+ p:[["Small band of sample into an aqueous buffer","شريط عينة في محلول منظم","band|buffer|منظم"],["In a narrow tube or a flat porous medium (paper, gel)","في أنبوب أو ورق أو جل","tube|gel|paper|انبوب|أنبوب|جل"],["High voltage across the buffer by two electrodes","جهد عالي بين قطبين","voltage|electrod|جهد|قطب"],["Ions migrate toward one of the electrodes","الأيونات تروح لواحد من القطبين","toward|migrat|تروح"],["Larger charge-to-size ratio → faster","نسبة شحنة لحجم أكبر يعني أسرع","ratio|charge|نسبة"]]},
+{t:"Migration rate",ar:"سرعة الهجرة",k:"m",pg:"5",fm:"ν = μ<sub>e</sub> E",
+ s:"The migration rate equals the [[product]] of the field [[strength]] E and the electrophoretic [[mobility]].",
+ sa:"السرعة تساوي قوة المجال ضرب الحركية الكهربائية.",
+ w:[["product","حاصل ضرب"],["field strength","قوة المجال"],["mobility","قابلية الحركة"],["inversely proportional","يتناسب عكسي"]],
+ x:"الحركية رقم خاص بكل أيون: تزيد مع الشحنة وتقل مع الاحتكاك.",
+ p:[["ν = μ_e × E","السرعة = الحركية × المجال","e|حركي|مجال"],["ν in cm/s, E in V/cm, μ_e in cm² V⁻¹ s⁻¹","الوحدات","cm|v/cm|وحد"],["μ_e is proportional to ionic charge","الحركية تزيد مع الشحنة","charge|شحن"],["μ_e is inversely proportional to frictional factors","وتقل مع الاحتكاك","fric|احتكاك"]]},
+{t:"Charge, size and friction",ar:"الشحنة والحجم والاحتكاك",k:"m",pg:"6",f:"race",
+ s:"For ions of the same size, the [[greater|larger|higher]] the charge the faster the migration; for the same charge, the [[smaller]] ion is faster; [[neutral]] species are not separated.",
+ sa:"نفس الحجم: شحنة أكبر أسرع. نفس الشحنة: الأصغر أسرع. والمتعادل ما ينفصل.",
+ w:[["greater","أكبر"],["neutral","متعادل بدون شحنة"],["frictional force","قوة الاحتكاك"],["viscosity","اللزوجة"]],
+ x:"الشحنة زي قوة الموتور، والحجم زي عرض السيارة. موتور أقوى أسرع، وسيارة أعرض أبطأ.",
+ p:[["The field acts only on ions","المجال يأثر على الأيونات بس","only|ions|ايون|أيون"],["Neutral species are not separated","المتعادل ما ينفصل","neutral|متعادل"],["Friction depends on size, shape and viscosity","الاحتكاك من الحجم والشكل واللزوجة","shape|viscos|شكل|لزوج"],["Same size: greater charge is faster","نفس الحجم: شحنة أكبر أسرع","greater|higher|larger|شحنة أكبر|شحنة اكبر"],["Same charge: smaller ion is faster","نفس الشحنة: الأصغر أسرع","small|اصغر|أصغر"]]},
+{t:"Voltage and length",ar:"الجهد والطول",k:"m",pg:"7",fm:"ν = μ<sub>e</sub> × V / L",
+ s:"The electric field is proportional to the applied [[voltage]] V and [[inversely]] proportional to the [[length]] L, so high voltage gives [[fast|rapid]] separations.",
+ sa:"المجال يزيد مع الجهد ويقل مع الطول، فالجهد العالي يعطي فصل سريع.",
+ w:[["applied voltage","الجهد المستخدم"],["magnitude","المقدار"],["desirable","مرغوب"],["rapid","سريع"]],
+ x:"E هي V على L. فلو نبغى سرعة أكثر: نزيد الجهد، أو نقصّر الأنبوب.",
+ p:[["E is proportional to V","المجال يزيد مع الجهد","voltage|\\bv\\b|جهد"],["E is inversely proportional to L","ويقل مع الطول","length|\\bl\\b|طول"],["ν = μ_e × V / L","المعادلة","v ?/ ?l"],["High voltage: rapid migration and fast separation","جهد عالي يعني فصل سريع","high|fast|rapid|سريع"]]},
+{t:"Plate count in CE",ar:"عدد الصفائح في CE",k:"m",pg:"8",fm:"N = μ<sub>e</sub>V / 2D",
+ s:"In electrophoresis N = μ_e V / 2D, where D is the [[diffusion]] coefficient, so higher [[voltage]] increases the plate count and the [[resolution]].",
+ sa:"عدد الصفائح يزيد مع الجهد، وبكذا الفصل يتحسن. و D هو معامل الانتشار.",
+ w:[["diffusion coefficient","معامل الانتشار"],["plate count","عدد الصفائح"],["power supply","مصدر الطاقة"],["improvement","تحسّن"]],
+ x:"الطول ما له مكان في المعادلة هذي. الجهد فوق، والانتشار تحت.",
+ p:[["N = μ_e V / 2D","المعادلة","2 ?d"],["D: diffusion coefficient of the solute (cm² s⁻¹)","D معامل الانتشار","diffus|انتشار"],["Higher voltage → larger N → better resolution","جهد أعلى يعني فصل أحسن","high|voltage|جهد"],["Typical field: 100–400 V/cm","المجال 100 لين 400","400"],["Power supplies: 10–25 kV","مصدر الجهد 10 لين 25 كيلو فولت","25"]],
+ trap:"مصدر الجهد العادي 10 لين 25 kV في سلايد 8، والجهد على القطبين 5 لين 30 kV في سلايد 13. رقمين لشيئين."},
+{t:"Slab electrophoresis",ar:"الطريقة القديمة: الجل",k:"m",pg:"9–10",
+ s:"Slab electrophoresis is the [[classical]] method, carried out on a thin flat layer of porous [[gel]], and the separated species are visualized by [[staining]].",
+ sa:"الطريقة الكلاسيكية: طبقة جل مسطحة، ونشوف النتيجة بالصبغ.",
+ w:[["slab","لوح"],["semisolid gel","جل شبه صلب"],["staining","الصبغ"],["cumbersome","متعب"]],
+ x:"نحط العينات نقاط أو أشرطة على الجل، نشغّل الكهرباء وقت محدد، نطفيها، ونصبغ عشان نشوف.",
+ p:[["Classical method","الطريقة الكلاسيكية","classic|كلاسيك|قديم"],["Thin flat layer of porous semisolid gel with buffer","طبقة جل فيها محلول منظم","gel|جل"],["Samples as spots or bands, field for a fixed period","عينات نقاط أو أشرطة، ووقت محدد","spot|band|fixed|وقت|نقاط"],["Visualized by staining","الإظهار بالصبغ","stain|صبغ"],["Slow, hard to automate, larger samples","بطيئة وصعب تصير آلية وعينتها أكبر","slow|automat|larger|بطي"]]},
+{t:"Capillary electrophoresis",ar:"الفصل الكهربائي الشعري CE",k:"m",pg:"11–12",
+ s:"Capillary electrophoresis offers high-[[speed]], high-[[resolution]] separations using very small sample volumes of [[0.1]] to [[10]] nanoliters.",
+ sa:"سريع وفصله عالي وعينته صغيرة جداً، من عُشر لين عشرة نانولتر.",
+ w:[["capillary","أنبوب شعري"],["nanoliter","جزء من مليار من اللتر"],["alternative","بديل"],["quantitative detectors","كواشف كمية"]],
+ x:"طلعت في نص لين آخر الثمانينات بديل عن الجل. وتقبل نفس كواشف HPLC فنقدر نحسب الكمية.",
+ p:[["Emerged in the mid-to-late 1980s","من نص لين آخر الثمانينات","1980|ثمانين"],["High speed","سرعة عالية","speed|fast|سريع|سرعة"],["High resolution","فصل عالي","resol|فصل"],["Sample 0.1–10 nL","عينة 0.1 لين 10 نانولتر","0\\.1|nl|nano|نانو"],["Allows quantitative detectors like HPLC","يقبل كواشف كمية زي HPLC","quantit|detector|كمي|كاشف|كواشف"]]},
+{t:"CE instrument",ar:"جهاز CE",k:"m",pg:"13",f:"ce",
+ s:"A [[buffer]]-filled fused-[[silica]] capillary extends between two buffer [[reservoirs]] that also hold [[platinum]] electrodes.",
+ sa:"أنبوب شعري من السيليكا مليان محلول منظم، بين خزانين فيهم أقطاب بلاتين.",
+ w:[["fused silica","سيليكا مصهورة"],["platinum","بلاتين"],["polyimide","بولي إيميد"],["flexibility","مرونة"]],
+ x:"العينة تدخل من طرف، والكاشف عند الطرف الثاني، والجهد العالي بين الخزانين.",
+ p:[["Fused-silica capillary filled with buffer","أنبوب سيليكا مليان محلول منظم","silica|capill|سيليكا"],["Internal diameter 10–100 µm, length 30–100 cm","القطر 10 لين 100 ميكرو، والطول 30 لين 100 سم","100|30"],["Two buffer reservoirs with platinum electrodes","خزانين وأقطاب بلاتين","platin|reserv|بلاتين|خزان"],["Outside coated with polyimide for flexibility and stability","طلاء polyimide للمرونة والثبات","polyim|flexib|مرون"],["Voltage 5–30 kV dc","جهد 5 لين 30 كيلو فولت","kv|30"],["Sample at one end, detection at the other","العينة من طرف والكشف من الثاني","one end|other|طرف"]]},
+{t:"Electrokinetic injection",ar:"الحقن بالكهرباء",k:"m",pg:"14–15",f:"cinj",
+ s:"In electrokinetic injection, one end of the capillary and its [[electrode]] are placed in a small [[cup]] of sample, and a [[potential|voltage]] is applied for a measured [[time]].",
+ sa:"نحط طرف الأنبوب وقطبه في كوب العينة، ونشغّل جهد لوقت محسوب.",
+ w:[["electrokinetic","حركي كهربائي"],["cup","كوب"],["potential","جهد"],["measured time","وقت محسوب"]],
+ x:"الكهرباء نفسها تسحب العينة للداخل. الوقت يحدد الكمية.",
+ p:[["Capillary end and electrode moved to the sample cup","طرف الأنبوب والقطب في كوب العينة","cup|electrode|كوب|قطب"],["Potential applied","نشغّل جهد","potent|volt|جهد"],["For a measured time","لوقت محسوب","time|وقت"]]},
+{t:"Pressure injection",ar:"الحقن بالضغط",k:"m",pg:"16",f:"cinj",
+ s:"Pressure injection can be done by applying [[vacuum]] at the detector end, by [[pressurizing|pressurising]] the sample, or by [[elevating|raising]] the sample end.",
+ sa:"ثلاث طرق: شفط عند الكاشف، أو ضغط على العينة، أو رفع طرف العينة.",
+ w:[["vacuum","شفط، تفريغ"],["pressurizing","نضغط على"],["elevating","نرفع"],["siphoning","سحب بفرق الارتفاع"]],
+ x:"نسحب من قدام، أو ندف من ورا، أو نرفع العينة وتنزل بوزنها.",
+ p:[["Pressure difference drives the sample","فرق الضغط يحرك العينة","differ|pressure|فرق|ضغط"],["Vacuum at the detector end","شفط عند الكاشف","vacuum|شفط"],["Pressurizing the sample","ضغط على العينة","pressuri|ضغط على"],["Elevating the sample end","رفع طرف العينة","elevat|rais|رفع|نرفع"]]},
+{t:"CE detection",ar:"الكشف في CE",k:"s",pg:"17",
+ s:"In CE, [[fluorescence]] and mass [[spectrometry]] can detect down to 0.01 [[attomoles|attomole]], while absorption detects 1 to 1000.",
+ sa:"الفلورة ومطياف الكتلة يوصلون لـ 0.01 أتومول، والامتصاص من 1 لين 1000.",
+ w:[["attomole","جزء من مليار مليار من المول"],["detection limit","أقل كمية تنكشف"],["electropherogram","رسمة نتيجة CE"],["conductivity","التوصيل الكهربائي"]],
+ x:"كل ما كان الرقم أصغر، كان الكاشف أحسّ. أحسّ واحد في الجدول chemiluminescence، يوصل لـ 0.0001.",
+ p:[["Spectrometry: absorption, fluorescence, Raman, mass spectrometry","الطيفية: امتصاص وفلورة وكتلة","absorp|fluor|mass|raman|فلور|امتصاص"],["Electrochemical: conductivity, potentiometry, amperometry","الكهروكيميائية","conduct|potentio|ampero|electroch|كهرو"],["Fluorescence and MS: 1–0.01 attomoles","الفلورة والكتلة: 1 لين 0.01","0\\.01"],["Chemiluminescence: 1–0.0001 attomoles, the lowest","الأقل chemiluminescence","chemilum|0\\.0001"]]},
+{t:"CE advantages and limits",ar:"مميزات وحدود CE",k:"m",pg:"18–19",
+ s:"CE is not well suited for low molecular weight [[volatile]] compounds or for [[nonionic|non-ionic]], high molecular weight [[polymers]].",
+ sa:"ما ينفع للمواد الخفيفة المتطايرة، ولا للبوليمرات الكبيرة غير الأيونية.",
+ w:[["well suited","مناسب"],["molecular weight","الوزن الجزيئي"],["reproducibility","يعطي نفس النتيجة كل مرة"],["efficiency","كفاءة"]],
+ x:"منطقية: المتطاير يروح لـ GC. وغير الأيوني ما له شحنة فما يتحرك في المجال.",
+ p:[["High separation efficiency","كفاءة فصل عالية","efficien|كفاء"],["Small sample, 0.1–10 nL","عينة صغيرة","small|0\\.1|صغير"],["Fast, 1 to 45 min","سريع، 1 لين 45 دقيقة","45|fast|سريع"],["Easy and predictable selectivity","انتقائية سهلة ومتوقعة","select|predict|انتقائ"],["Automation","تشغيل آلي","automat|آلي|الي"],["Low operating cost","تكلفة تشغيل قليلة","cost|تكلف"],["Reproducibility","نفس النتيجة كل مرة","reprod|نفس النتيجة"],["Limit: volatile, low molecular weight compounds","حد: المتطايرة الخفيفة","volatil|متطاير"],["Limit: nonionic, high molecular weight polymers","حد: بوليمرات غير أيونية","nonion|non-ion|polymer|بوليمر"]]}
+]}
+];
+/* comparison tables to fill in: rows [en, ar, [cells], [regex per cell]] */
+const TABLES=[
+{id:"t-det",l:"gc",t:"TCD, FID and ECD",ar:"الكواشف الثلاثة",cols:["TCD","FID","ECD"],rows:[
+ ["What it uses","يشتغل بإيش",["heated filament","hydrogen flame","beta emitter (⁶³Ni)"],["filament|wire|سلك","flame|hydrogen|لهب","beta|63|radio|بيتا|مشع"]],
+ ["Destructive?","يخرّب العينة؟",["no","yes","largely no"],["^no|non|لا","yes|^destr|نعم|ايوه|يخرب","no|non|لا"]],
+ ["Linear range","المدى",["10⁵","10⁷","10²"],["105|10-5","107|10-7","102|10-2"]],
+ ["Sensitivity","الحساسية",["10⁻⁸ g/mL","10⁻¹³ g/s","10⁻¹⁵ g/s"],["10-8|108|low|ضعيف","10-13|1013","10-15|1015"]],
+ ["Responds to","يستجيب لإيش",["organic and inorganic","carbon atoms","electronegative groups"],["all|general|organic|كل|عضوي","carbon|organic|كربون","electro|halog|nitro|هالوج|سالب"]],
+ ["Signal when solute arrives","الإشارة لما توصل المادة",["filament hotter","current goes up","current goes down"],["hot|temp|increas|heat|حرارة|يسخن","up|increas|high|يزيد|يطلع","down|decreas|reduc|low|يقل|ينزل"]]]},
+{id:"t-pump",l:"hp",t:"Two HPLC pumps",ar:"المضختين",cols:["Reciprocating","Displacement"],rows:[
+ ["Chamber","الغرفة",["small, with a piston","large, syringe-like"],["small|piston|صغير|مكبس","large|syring|كبير|ابرة|إبرة"]],
+ ["Flow","التدفق",["pulsed","pulse free"],["^puls|نبض","free|no puls|without|smooth|بدون"]],
+ ["Volume","الحجم",["35–400 µL","250 mL"],["35|400","250"]],
+ ["Main disadvantage","أهم عيب",["pulses give baseline noise","limited solvent capacity"],["noise|puls|تشويش|نبض","limit|capacity|250|سعة|محدود|chang"]]]},
+{id:"t-npr",l:"sub",t:"Normal and reversed phase",ar:"العادي والمعكوس",cols:["Normal-phase","Reversed-phase"],rows:[
+ ["Stationary phase","الثابت",["polar","nonpolar"],["^(highly )?polar|^قطبي","non|غير"]],
+ ["Mobile phase","المتحرك",["nonpolar","polar"],["non|hexane|غير","^(relatively )?polar|water|methanol|^قطبي"]],
+ ["Example solvent","مثال مذيب",["hexane","water, methanol"],["hexan|ether|هكسان","water|methan|acetonit|موية|ميثانول"]],
+ ["Elutes first","يطلع أول",["least polar","most polar"],["least|less|non|اقل|أقل","most|more|اكثر|أكثر"]],
+ ["More polar mobile phase","لو زادت قطبية المتحرك",["time decreases","time increases"],["decreas|less|short|fast|يقل|اقل|أقل","increas|more|long|slow|يزيد|اطول|أطول"]]]},
+{id:"t-four",l:"sub",t:"What each type separates by",ar:"كل نوع يفصل على إيش",cols:["Stationary phase","Separates by"],rows:[
+ ["Partition","التوزيع",["liquid","solubility"],["liquid|سائل","solub|partit|ذوبان"]],
+ ["Adsorption","الامتزاز",["solid (silica)","adsorption affinity"],["solid|silica|alumina|صلب|سيليكا","adsor|affin|التصاق|امتزاز"]],
+ ["Ion exchange","التبادل الأيوني",["charged groups / resin","charge"],["charg|resin|ion|راتنج|مشحون","charge|ion|affin|شحن"]],
+ ["Size exclusion","الاستبعاد الحجمي",["porous beads","size"],["por|bead|silica|polym|مسام","size|حجم"]]]},
+{id:"t-dev",l:"tlc",t:"Multiple and two-dimensional",ar:"المتكرر وثنائي الأبعاد",cols:["Multiple development","Two-dimensional"],rows:[
+ ["Direction","الاتجاه",["same direction","rotated 90°"],["same|نفس","90|perp|rotat|عمودي"]],
+ ["Solvent","المذيب",["same or different","different"],["same|either|نفس","diff|مختلف|ثاني"]],
+ ["Used for","متى نستخدمه",["close R_f values","many substances"],["close|قريب|متقارب","many|large|number|كثير|كبير"]]]},
+{id:"t-ce",l:"ce",t:"Slab and capillary",ar:"الجل والأنبوب الشعري",cols:["Slab","Capillary (CE)"],rows:[
+ ["Medium","الوسط",["gel","fused-silica capillary"],["gel|جل","silica|capill|tube|انبوب|أنبوب"]],
+ ["Speed","السرعة",["slow","fast"],["slow|بطي","fast|high|speed|سريع"]],
+ ["Sample volume","حجم العينة",["larger","0.1–10 nL"],["larg|big|more|كبير|اكبر|أكبر","0\\.1|nl|nano|small|صغير"]],
+ ["Detection","الكشف",["staining","quantitative detectors"],["stain|صبغ","detector|quantit|كاشف|كواشف"]],
+ ["Automation","التشغيل الآلي",["difficult","easy"],["diff|hard|no|صعب","eas|yes|auto|سهل"]]]}
+];
+
+/* written questions: model answers built from the slides */
+const WRITTEN=[
+{l:"gc",q:"Why does the TCD signal change when an organic compound leaves the column?",ar:"ليش إشارة TCD تتغير لما تطلع مادة عضوية من العمود؟",p:[["Helium cools the hot filament because it has the highest thermal conductivity","الهيليوم يبرّد السلك لأنه أعلى توصيل","helium|conductiv|هيليوم|توصيل"],["The organic compound replaces some helium and cools the filament less","المادة تاخذ مكان جزء منه وتبرّد أقل","less|displac|replac|اقل|أقل"],["The filament temperature increases, and this is the signal","حرارة السلك تطلع وهذي الإشارة","increas|hot|temperat|تطلع|حرارة"]]},
+{l:"gc",q:"A water sample contains volatile organic compounds. Why is the FID a good choice?",ar:"عينة موية فيها مواد عضوية متطايرة. ليش FID مناسب؟",p:[["The FID does not respond to water","ما يستجيب للموية","water|موية|ماء"],["So no pretreatment is needed","فما نحتاج تجهيز","pretreat|تجهيز"],["It responds to carbon atoms with high sensitivity","يستجيب للكربون بحساسية عالية","carbon|sensitiv|كربون|حساسي"]]},
+{l:"gc",q:"You need to measure traces of a chlorinated pesticide. Which GC detector would you use, and why?",ar:"نبغى نقيس أثر بسيط من مبيد فيه كلور. أي كاشف وليش؟",p:[["Electron capture detector (ECD)","كاشف ECD","ecd|electron capt"],["Chlorine is electronegative and captures electrons, so the current decreases","الكلور يلقط الإلكترونات فينزل التيار","captur|electroneg|halog|تلقط|يلقط"],["It is selective and very sensitive, 10⁻¹⁵ g/s","انتقائي وحساسيته عالية جداً","selectiv|sensitiv|10-15|انتقائي|حساسي"]]},
+{l:"gc",q:"You must collect the solutes after detection. TCD or FID? Give the reason.",ar:"لازم نجمع المواد بعد الكشف. TCD أو FID؟ وليش؟",p:[["TCD","TCD","tcd|thermal"],["It is nondestructive, so solutes can be collected","ما يخرّب العينة","nondes|non-des|collect|ما يخرب|ما يخرّب"],["The FID burns the sample in a flame, so it is destructive","FID يحرقها في اللهب","fid|burn|flame|destruct|يحرق|لهب"]]},
+{l:"gc",q:"A mixture has a wide boiling point range. Why is temperature programming better than isothermal?",ar:"خلطة درجات غليانها متباعدة. ليش برمجة الحرارة أحسن من الثابتة؟",p:[["Isothermal works best only for a narrow boiling range","الثابتة تنفع للمدى الضيق بس","narrow|ضيق"],["One high temperature gives poor resolution for light compounds; one low temperature is slow and broadens the peaks","عالية تلخبط الخفيفة، ومنخفضة بطيئة وتعرّض القمم","poor|slow|broad|بطي|ضعيف"],["Programming starts low and increases, so all compounds elute well in a reasonable time","البرمجة تبدأ منخفضة وتزيد فالكل يطلع في وقت معقول","increas|start|reasonable|تزيد|تبدأ|معقول"]]},
+{l:"gc",q:"Why must the detector be hot, and why is the TCD kept at the minimum temperature required?",ar:"ليش الكاشف لازم يكون حار؟ وليش TCD نخليه على أقل حرارة تكفي؟",p:[["Hot: to prevent condensation of the sample components","عشان ما تتكثف العينة","condens|تكثف|تتكثف"],["TCD sensitivity decreases as temperature increases","حساسية TCD تنزل مع الحرارة","sensitiv|decreas|حساسي"]]},
+{l:"gc",q:"Can GC retention time alone prove that a compound is present? How is the problem solved?",ar:"هل زمن الاحتجاز لحاله يثبت وجود المادة؟ وكيف نحل المشكلة؟",p:[["No, many analytes have very similar retention times","لا، مواد كثير زمنها متشابه","no|similar|لا|متشابه"],["GC confirms absence rather than existence","يأكد الغياب مو الوجود","absence|غياب"],["Couple GC with a structural method such as MS","نربطه مع مطياف الكتلة","ms|mass|كتلة"]]},
+{l:"gc",q:"Fatty acids and metals are not volatile. How can GC still be used for them?",ar:"الأحماض الدهنية والمعادن ما تتطاير. كيف نحللها بـ GC؟",p:[["Derivatization: convert them to volatile derivatives","نحولها لمشتقات تتطاير","deriv|convert|مشتق|نحول"],["Fatty acids to methyl esters","الأحماض الدهنية لميثيل إستر","ester|استر|إستر"],["Metals by complexation, e.g. with trifluoroacetylacetone","المعادن بتكوين معقد","complex|معقد"]]},
+{l:"hp",q:"Why must HPLC packing particles be small and the stationary phase a thin film?",ar:"ليش حبيبات HPLC صغيرة والطور الثابت رقيق؟",p:[["The distribution is diffusion-controlled","الانتشار هو المتحكم","diffus|انتشار"],["Diffusion in liquids is 1000 to 10,000 times slower than in gases","الانتشار في السائل أبطأ من الغاز بألف لعشرة آلاف","slow|1000|10000|ابطأ|أبطأ|بطي"],["Small particles and a thin film shorten the path and the time","نقصّر المسافة والوقت","short|time|small|thin|قصير|نقصر|وقت"]]},
+{l:"hp",q:"Why are dissolved gases removed from the mobile phase?",ar:"ليش نشيل الغازات الذايبة من المتحرك؟",p:[["They lead to irreproducible flow rates","تخلي التدفق مو ثابت","flow|irreprod|تدفق"],["They cause band spreading","تعرّض القمم","spread|broad|تعرض|تفرش"]]},
+{l:"hp",q:"Compare reciprocating and displacement pumps.",ar:"نقارن بين المضختين.",p:[["Reciprocating: small chamber, motor-driven piston","الترددية: غرفة صغيرة ومكبس","piston|small|مكبس"],["Displacement: large syringe-like chamber with a plunger","الإزاحة: زي الإبرة","syring|plunger|ابرة|إبرة"],["Reciprocating flow is pulsed and gives baseline noise","الترددية نبضية وتطلع تشويش","puls|noise|نبض|تشويش"],["Displacement flow is pulse free but capacity is limited to 250 mL","الإزاحة بدون نبضات وسعتها 250","250|capacity|free|سعة|بدون"]]},
+{l:"hp",q:"Describe what happens in the six-port valve in the load and the inject positions.",ar:"نشرح إيش يصير في الصمام في وضع التعبئة ووضع الحقن.",f:"valve",p:[["Load: sample enters port 2, fills the loop between 1 and 4","التعبئة: من 2 ويعبي اللفة بين 1 و 4","loop|port 2|لفة"],["Load: excess leaves through port 3 to waste","الزايد من 3 للنفايات","waste|port 3|نفايات"],["Load: pump flow goes from port 6 to port 5 and the column","المضخة من 6 لـ 5 للعمود","port 6|port 5|pump|مضخ"],["Inject: rotor turns 60°","الحقن: يلف 60 درجة","60"],["Inject: the pump flow carries the loop contents to the column","المضخة تاخذ العينة من اللفة للعمود","column|carr|push|عمود"]]},
+{l:"hp",q:"What causes extra-column band broadening, and how can it be reduced?",ar:"إيش يسبب عرض القمم برا العمود؟ وكيف نقلله؟",p:[["Open tubes in the injector, the detector region and the connecting piping","الأنابيب المفتوحة في الحاقن والكاشف والتوصيلات","tub|pip|inject|انابيب|أنابيب"],["Liquid at the center moves faster than liquid near the wall","النص أسرع من الجدار","center|wall|النص|جدار"],["Reduce the radius to 0.010 inch or less and keep tubing short","نضيّق لـ 0.010 بوصة ونقصّر الأنبوب","0\\.01|radius|short|نقصر|قصير"],["Use properly fitted connections","وصلات مضبوطة","connect|fit|وصلات"]]},
+{l:"hp",q:"When would you choose a fluorescence detector instead of UV-Visible?",ar:"متى نختار كاشف الفلورة بدل UV؟",p:[["When the analyte is a fluorescent molecule","لو المادة تفلور","fluoresc.*mol|molecul|تفلور"],["When very high sensitivity is needed: 10 to 1000 times more than UV","لو نبغى حساسية أعلى بـ 10 لين 1000","sensitiv|1000|حساسي"]]},
+{l:"sub",q:"Solutes have polarities A > B > C. Give the elution order in reversed-phase, and the effect of a more polar mobile phase.",ar:"القطبية: A أعلى من B أعلى من C. إيش ترتيب الطلوع في المعكوس؟ ولو زادت قطبية المتحرك؟",f:"npr",p:[["A first, then B, then C","A ثم B ثم C","a.{0,12}b.{0,12}c"],["Because the most polar solute prefers the polar mobile phase","لأن الأكثر قطبية يحب المتحرك القطبي","most polar|prefer|polar mob|الاكثر|الأكثر"],["A more polar mobile phase increases the elution time","الوقت يزيد","increas|long|يزيد|اطول|أطول"]]},
+{l:"sub",q:"Compare normal-phase and reversed-phase chromatography.",ar:"نقارن بين العادي والمعكوس.",p:[["Normal: polar stationary phase, nonpolar mobile phase","العادي: ثابت قطبي ومتحرك غير قطبي","normal|عادي"],["Reversed: nonpolar stationary phase, polar mobile phase","المعكوس: ثابت غير قطبي ومتحرك قطبي","revers|معكوس"],["Normal: least polar elutes first. Reversed: most polar elutes first","العادي الأقل أول، والمعكوس الأكثر أول","least|most|first|اول|أول"],["More polar mobile phase: shorter time in normal, longer in reversed","زيادة قطبية المتحرك: أقل في العادي وأطول في المعكوس","short|long|increas|decreas|يقل|يزيد"]]},
+{l:"sub",q:"Which ion is held more strongly by a cation-exchange resin, Na⁺ or Ca²⁺? Why?",ar:"مين ينمسك أقوى في راتنج الكاتيون: Na⁺ أو Ca²⁺؟ وليش؟",p:[["Ca²⁺","Ca²⁺","ca|كالسيوم"],["Polyvalent ions are held more strongly than singly charged ions","متعدد الشحنة ينمسك أقوى","polyval|charge|شحن"],["Its K_ex is larger, so it elutes later","ثابته أكبر فيطلع متأخر","k|later|slow|متأخر|يتأخر"]]},
+{l:"sub",q:"At pH 6, what happens to aspartic acid (pI 2.77), alanine (pI 6.01) and lysine (pI 9.74) in an anion column followed by a cation column?",ar:"عند pH 6، إيش يصير للثلاثة في عمود أنيون وبعده عمود كاتيون؟",f:"pi",p:[["Aspartic acid: pH > pI, negative, held by the anion column","الأسبارتيك سالب ويمسكه عمود الأنيون","aspart.*neg|negativ|سالب"],["Alanine: pH ≈ pI, net charge about zero, passes through both","الألانين متعادل تقريباً ويمر من الاثنين","zero|neutral|pass|صفر|متعادل|يمر"],["Lysine: pH < pI, positive, held by the cation column","اللايسين موجب ويمسكه عمود الكاتيون","positiv|موجب"]]},
+{l:"sub",q:"Why do large molecules elute before small ones in size exclusion chromatography?",ar:"ليش الكبيرة تطلع قبل الصغيرة في SEC؟",f:"sec",p:[["The beads contain pores of defined size","الكريات فيها مسام","pore|مسام"],["Large molecules cannot enter the pores, so they travel a shorter path","الكبيرة ما تدخل فطريقها أقصر","large|exclud|cannot|short|كبير|ما تدخل"],["Small molecules enter the pores and take longer to come out","الصغيرة تدخل وتتأخر","small|long|صغير|تتأخر"]]},
+{l:"sub",q:"A water-soluble, nonionic polymer has molecular mass 50,000 and size about 100 nm. Which method, and why?",ar:"بوليمر يذوب في الموية وغير أيوني، كتلته 50,000 وحجمه 100 نانو. أي طريقة وليش؟",f:"tree",p:[["Molecular (size) exclusion chromatography","الاستبعاد الحجمي","exclusion|sec|استبعاد"],["Molecular mass is above 2000","الكتلة فوق 2000","2000"],["Nonionic, so ion exchange is not suitable","غير أيوني فالتبادل ما ينفع","nonion|non-ion|not ion|غير ايون|غير أيون"],["Size is between 30 and 400 nm","الحجم بين 30 و 400","30|400"]]},
+{l:"tlc",q:"Write the steps of a TLC experiment in order.",ar:"نكتب خطوات تجربة TLC بالترتيب.",f:"tank",p:[["Prepare the chamber: solvent 0.5–1 cm, closed 30 min to saturate","تجهيز الوعاء وتشبيعه","chamber|jar|solvent|وعاء"],["Mark the plate with a pencil 2 cm from the bottom","تعليم اللوح بالرصاص","pencil|mark|2 ?cm|رصاص"],["Spot the samples with a capillary tube","تنقيط العينات","spot|capill|تنقيط|ننقط"],["Develop the plate, then trace the solvent front","التظهير ثم رسم خط المذيب","develop|front|تظهير|خط"],["Visualize the spots: UV lamp or reagent","إظهار البقع","uv|visual|reagent|اظهار|إظهار"],["Calculate R_f and compare with standards","حساب Rf والمقارنة","rf|r_f|calcul|حساب|نحسب"]]},
+{l:"tlc",q:"Two spots have the same R_f. Are they the same substance? What is the best way to identify a compound?",ar:"بقعتين لها نفس Rf. هل هي نفس المادة؟ وإيش أحسن طريقة نتعرف على المركب؟",p:[["They may be identical, but it is not certain","ممكن، بس مو أكيد","may|not cert|ممكن"],["Different R_f values mean they are not identical","لو القيم مختلفة فأكيد مو نفسها","differ|مختلف"],["Spot the authentic substance next to the unknown on the same plate","نحط المعروف جنب المجهول على نفس اللوح","authent|known|same plate|معروف"]]},
+{l:"tlc",q:"When do we use two-dimensional chromatography instead of multiple development?",ar:"متى نستخدم ثنائي الأبعاد بدل المتكرر؟",f:"two",p:[["Two-dimensional: large numbers of substances","ثنائي الأبعاد: مواد كثير","large|many|number|كثير"],["Multiple development: substances with close R_f values, same direction","المتكرر: قيم متقاربة ونفس الاتجاه","close|same|قريب|متقارب|نفس"],["2D: dry, rotate 90°, use a different solvent","تجفيف، لف 90، مذيب مختلف","90|rotat|نلف|لف"],["The first solvent must be completely volatile","المذيب الأول يتطاير كله","volatil|يتطاير"]]},
+{l:"tlc",q:"What are the stationary and mobile phases in paper chromatography?",ar:"إيش الثابت والمتحرك في كروماتوغرافيا الورق؟",p:[["Stationary: water adsorbed on the cellulose fibres","الثابت: موية على السليلوز","water|cellul|موية|سليلوز"],["Mobile: organic solvent","المتحرك: مذيب عضوي","organic|عضوي"],["The paper is only an inert support","الورق دعامة خاملة بس","inert|support|دعامة|خامل"]]},
+{l:"ce",q:"Why are neutral species not separated by electrophoresis?",ar:"ليش المتعادل ما ينفصل في الفصل الكهربائي؟",p:[["The electric field acts only on ions","المجال يأثر على الأيونات بس","only|field|ion|مجال"],["Neutral species have no charge, so they are not affected by the field","ما عنده شحنة فما يتأثر","no charge|not affect|neutral|شحنة"]]},
+{l:"ce",q:"Why are high voltages used in capillary electrophoresis? Use the two equations.",ar:"ليش نستخدم جهد عالي في CE؟ بالمعادلتين.",p:[["ν = μ_e V / L: higher V gives faster migration","جهد أعلى يعني أسرع","fast|rapid|v ?/ ?l|اسرع|أسرع|سريع"],["N = μ_e V / 2D: higher V gives more plates","جهد أعلى يعني صفائح أكثر","2 ?d|plate|صفائح"],["More plates means higher resolution","صفائح أكثر يعني فصل أحسن","resol|فصل"]]},
+{l:"ce",q:"Compare slab and capillary electrophoresis.",ar:"نقارن بين الجل والشعري.",p:[["Slab: classical, gel, seen by staining","الجل: كلاسيكي وبالصبغ","gel|stain|classic|جل|صبغ"],["Slab: slow, difficult to automate, larger sample","بطيء وصعب آلياً وعينته أكبر","slow|automat|larg|بطي"],["CE: high speed and high resolution","CE سريع وفصله عالي","speed|fast|resol|سريع"],["CE: sample 0.1–10 nL","عينته 0.1 لين 10 نانولتر","0\\.1|nl|nano|small|نانو"],["CE: quantitative detectors like HPLC","يقبل كواشف كمية","detector|quantit|كواشف|كاشف"]]},
+{l:"ce",q:"Describe the two common ways to introduce the sample in CE.",ar:"نشرح طريقتين إدخال العينة في CE.",f:"cinj",p:[["Electrokinetic: capillary end and electrode in the sample cup, potential applied for a measured time","الكهربائي: الطرف والقطب في العينة وجهد لوقت محسوب","electrokin|potent|volt|جهد"],["Pressure: a pressure difference drives the sample","الضغط: فرق ضغط يحرك العينة","pressure|ضغط"],["By vacuum at the detector end, pressurizing the sample, or elevating the sample end","شفط، أو ضغط، أو رفع","vacuum|elevat|rais|شفط|رفع"]]}
+];
+
+/* calculations: numbers chosen by me inside the slides' ranges, except where src says slide */
+const CALC=[
+{l:"gc",q:"The average boiling point of the sample is 120 °C. What injector temperature T_I should be used?",ar:"متوسط الغليان 120. كم حرارة الحاقن؟",a:170,u:"°C",st:["T_C = 120 °C","T_I = T_C + 50","T_I = 120 + 50 = 170 °C"]},
+{l:"gc",q:"The detector is set to 230 °C by the 50-degree rule. What is the column temperature T_C?",ar:"الكاشف على 230. كم حرارة العمود؟",a:180,u:"°C",st:["T_D = T_C + 50","T_C = 230 − 50 = 180 °C"]},
+{l:"gc",q:"Retention time is 4 min and the flow rate is 30 mL/min. Find the retention volume V_R.",ar:"الزمن 4 دقايق والتدفق 30. كم الحجم؟",a:120,u:"mL",st:["V_R = t_R × flow rate","V_R = 4 × 30 = 120 mL"]},
+{l:"gc",q:"A column is 25 cm long with plate height H = 0.0025 cm. Find the plate count N.",ar:"الطول 25 سم والارتفاع 0.0025. كم عدد الصفائح؟",a:10000,u:"plates",st:["N = L / H","N = 25 / 0.0025 = 10,000"]},
+{l:"gc",q:"A 15 cm column gives N = 10,000 plates. Find the plate height H in cm.",ar:"الطول 15 سم والصفائح 10,000. كم الارتفاع؟",a:0.0015,u:"cm",st:["H = L / N","H = 15 / 10,000 = 0.0015 cm"]},
+{l:"hp",q:"A column gives 50,000 plates per meter and is 15 cm long. How many plates does it have?",ar:"50,000 صفيحة لكل متر والعمود 15 سم. كم صفيحة فيه؟",a:7500,u:"plates",st:["15 cm = 0.15 m","N = 50,000 × 0.15 = 7,500"]},
+{l:"tlc",src:1,q:"The spot of A moved 2.0 cm and the solvent front moved 5.0 cm. Find R_f.",ar:"البقعة 2.0 والمذيب 5.0. كم Rf؟",a:0.4,u:"",st:["R_f = spot ÷ front","R_f = 2.0 / 5.0 = 0.40"]},
+{l:"tlc",src:1,q:"The spot of D moved 4.0 cm and the solvent front moved 5.0 cm. Find R_f.",ar:"البقعة 4.0 والمذيب 5.0. كم Rf؟",a:0.8,u:"",st:["R_f = 4.0 / 5.0 = 0.80"]},
+{l:"tlc",q:"A compound has R_f = 0.60 and the solvent front moved 5.0 cm. How far did the spot move?",ar:"Rf يساوي 0.60 والمذيب 5.0. كم مشت البقعة؟",a:3,u:"cm",st:["spot = R_f × front","spot = 0.60 × 5.0 = 3.0 cm"]},
+{l:"ce",q:"A voltage of 20,000 V is applied across a 50 cm capillary. Find the field strength E.",ar:"الجهد 20,000 على 50 سم. كم قوة المجال؟",a:400,u:"V/cm",st:["E = V / L","E = 20,000 / 50 = 400 V/cm"]},
+{l:"ce",q:"An ion has μ_e = 0.0005 cm² V⁻¹ s⁻¹ in a field of 400 V/cm. Find the migration rate ν.",ar:"الحركية 0.0005 والمجال 400. كم السرعة؟",a:0.2,u:"cm/s",st:["ν = μ_e × E","ν = 0.0005 × 400 = 0.2 cm/s"]},
+{l:"ce",q:"μ_e = 0.0005 cm² V⁻¹ s⁻¹, V = 20,000 V, D = 0.00001 cm² s⁻¹. Find the plate count N.",ar:"نحسب عدد الصفائح في CE.",a:500000,u:"plates",st:["N = μ_e V / 2D","μ_e V = 0.0005 × 20,000 = 10","2D = 0.00002","N = 10 / 0.00002 = 500,000"]}
+];
+
+/* numbers: [question ar, unit/en, answer, accepted regex on the normalised text, lesson] */
+const NUMS=[
+["أعلى حرارة تشغيل للكاشف المثالي","ideal detector, °C","400","^400","gc"],["مدى TCD","linear range","10⁵","^(105|10-5)$","gc"],["مدى FID","linear range","10⁷","^(107|10-7)$","gc"],["مدى ECD","dynamic range","10²","^(102|100|10-2)$","gc"],["حساسية TCD","g/mL","10⁻⁸","^(10-8|1e-8)","gc"],["حساسية FID","g/s","10⁻¹³","^(10-13|1e-13)","gc"],["حساسية ECD","g/s","10⁻¹⁵","^(10-15|1e-15)","gc"],["نزيد كم على حرارة العمود للحاقن والكاشف","T_C + ?, °C","50","^50","gc"],["نسبة المادة اللي تطلع عند زمن الاحتجاز","t_R, %","50","^50","gc"],["أعلى حرارة عادية لمواد GC","from 50 to ?, °C","300","^300","gc"],["أقصى عدد كربون تقريباً في GC","carbons","25","^25","gc"],
+["قطر حبيبات HPLC","from ? to ? µm","3–10","^3.{0,4}10$","hp"],["نصف قطر الأنابيب برا العمود","inch or less","0.010","^0?\\.010?$","hp"],["سعة خزان المذيب على الأقل","mL","500","^500","hp"],["سعة مضخة الإزاحة","mL","250","^250","hp"],["حجم المضخة الترددية","from ? to ? µL","35–400","^35.{0,4}400","hp"],["دوران الصمام","degrees","60","^60","hp"],["القطر الداخلي الأشهر للعمود","mm","4.6","^4\\.6","hp"],["طول الأعمدة","from ? to ? cm","5–25","^5.{0,4}25","hp"],["فرق حساسية الفلورة عن UV","from ? to ? times","10–1000","^10.{0,4}1000","hp"],
+["قطبية الهكسان","relative polarity","0.009","^0?\\.009","sub"],["قطبية أسيتونيتريل","relative polarity","0.46","^0?\\.46","sub"],["pI للألانين","alanine","6.01","^6\\.01","sub"],["pI للأسبارتيك","aspartic acid","2.77","^2\\.77","sub"],["pI للايسين","lysine","9.74","^9\\.74","sub"],["حجم مسام SEC","from ? to ? Å","40–2500","^40.{0,4}2500","sub"],["الكتلة الفاصلة في اختيار الطريقة","molecular mass","2000","^2000","sub"],
+["عمق المذيب في وعاء TLC","from ? to ? cm","0.5–1","^0?\\.5.{0,4}1$","tlc"],["وقت تشبيع الوعاء","minutes","30","^30","tlc"],["بعد خط البداية عن أسفل اللوح","cm","2","^2$","tlc"],["زاوية اللف في ثنائي الأبعاد","degrees","90","^90","tlc"],
+["حجم عينة CE","from ? to ? nL","0.1–10","^0?\\.1.{0,4}10$","ce"],["القطر الداخلي للأنبوب الشعري","from ? to ? µm","10–100","^10.{0,4}100$","ce"],["طول الأنبوب الشعري","from ? to ? cm","30–100","^30.{0,4}100$","ce"],["الجهد على قطبي CE","from ? to ? kV","5–30","^5.{0,4}30","ce"],["قوة المجال العادية","from ? to ? V/cm","100–400","^100.{0,4}400","ce"],["وقت الفصل في CE","from ? to ? min","1–45","^1.{0,4}45","ce"]
+];
+/* diagrams to label: figure name, answers by number */
+const LABELS=[
+{id:"d-fid",l:"gc",f:"fid",t:"Flame ionization detector",ar:"كاشف اللهب",a:[["collector","المجمّع"],["flame","اللهب"],["hydrogen|H2|H₂","وقود"],["air","هواء"],["column","العمود"]]},
+{id:"d-chrom",l:"gc",f:"chrom",t:"Chromatogram",ar:"الكروماتوجرام",a:[["injection|inject","لحظة البداية"],["retention time|tR|t_R","من البداية لرأس القمة"],["area|peak area","يعطي الكمية"]]},
+{id:"d-hplc",l:"hp",f:"hplc",t:"HPLC system",ar:"جهاز HPLC",a:[["reservoir","خزان"],["pump","مضخة"],["injector","حاقن"],["column","عمود"],["detector","كاشف"],["data system|data","بيانات"]]},
+{id:"d-valve",l:"hp",f:"valve",t:"Six-port valve, load position",ar:"صمام الستة منافذ",a:[["loop|injection loop|sample loop","بين 1 و 4"],["sample in|sample","عند منفذ 2"],["waste|sample waste","عند منفذ 3"],["column|to column","عند منفذ 5"],["pump|from pump","عند منفذ 6"]]},
+{id:"d-sec",l:"sub",f:"sec",t:"SEC chromatogram",ar:"قمم الاستبعاد الحجمي",a:[["large","القمة الأولى"],["medium","الثانية"],["small","الثالثة"]]},
+{id:"d-tank",l:"tlc",f:"tank",t:"TLC chamber",ar:"وعاء TLC",a:[["cover|lid","الغطا"],["plate|TLC plate","اللوح"],["solvent front|front","أعلى المذيب"],["origin","خط البداية"],["solvent|mobile phase","السائل تحت"]]},
+{id:"d-ce",l:"ce",f:"ce",t:"Capillary electrophoresis system",ar:"جهاز CE",a:[["power supply|high voltage power supply|high-voltage power supply","مصدر الجهد"],["capillary","الأنبوب"],["detector","الكاشف"],["buffer|buffer reservoir|buffer reservoirs","الخزانات"],["electrode|electrodes|platinum electrode","القطب"]]}
+];
+/* figures: 340 units wide, Latin labels, left to right. Q = numbered blanks instead of labels */
+const svg=(h,b,l)=>`<svg class="fig" viewBox="0 0 340 ${h}" role="img" aria-label="${l}">${b}</svg>`;
+const T=(x,y,t,c="",an="middle")=>`<text x="${x}" y="${y}" class="${c}" text-anchor="${an}">${String(t).replace(/([A-Za-z])_([A-Za-z]+)/g,(_,a,b)=>a+`<tspan dy="3" class="ss">${b}</tspan><tspan dy="-3">\u200b</tspan>`)}</text>`;
+const R=(x,y,w,h,c="b",r=6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" class="${c}"/>`;
+const C=(x,y,r,c="b")=>`<circle cx="${x}" cy="${y}" r="${r}" class="${c}"/>`;
+const P=(d,c="l")=>`<path d="${d}" class="${c}"/>`;
+const AR=(x1,y1,x2,y2,c="l")=>{const a=Math.atan2(y2-y1,x2-x1),s=6,p=(o)=>`${(x2-s*Math.cos(a+o)).toFixed(1)} ${(y2-s*Math.sin(a+o)).toFixed(1)}`;return P(`M${x1} ${y1}L${x2} ${y2}M${p(.5)}L${x2} ${y2}L${p(-.5)}`,c)};
+const peaks=(ps,x,y,w,h,c="l ac",fill)=>{let d="",n=120;for(let i=0;i<=n;i++){const t=i/n;let v=0;for(const [m,a,s] of ps)v+=a*Math.exp(-((t-m)**2)/(2*s*s));d+=(i?"L":"M")+(x+t*w).toFixed(1)+" "+(y-v*h).toFixed(1)}return (fill?P(d+`L${x+w} ${y}L${x} ${y}Z`,fill):"")+P(d,c)};
+const axis=(x,y,w,h,t="Time")=>P(`M${x} ${y-h}V${y}H${x+w}`)+T(x+w,y+15,t,"m sm","end");
+const LB=(q,n,x,y,t,an,c="")=>q?C(an=="start"?x+11:an=="end"?x-11:x,y-5,12,"qn")+T(an=="start"?x+11:an=="end"?x-11:x,y,"ABCDEF"[n-1],"qt"):T(x,y,t,c,an);
+const dots=(a,c)=>a.map(([x,y,r])=>C(x,y,r||4,c)).join("");
+const zig=(x,y,c)=>P(`M${x} ${y}l6 -9 12 18 12 -18 12 18 12 -18 12 18 6 -9`,c);
+
+const FIG={
+tcd:()=>svg(190,
+ T(6,16,"Only helium","","start")+R(6,24,230,54,"b w",26)+dots([[24,40],[40,60],[60,38],[196,42],[210,62],[222,46],[176,64],[72,64]],"f ac")+zig(86,51,"l ac th")+T(250,46,"filament","","start")+T(250,64,"cooler","tac","start")+
+ T(6,108,"Helium + solute","","start")+R(6,116,230,54,"b w",26)+dots([[24,132],[210,154],[222,138],[176,156]],"f ac")+dots([[42,150,7],[66,132,7],[196,134,7]],"f rose")+zig(86,143,"l rose th")+T(250,138,"filament","","start")+T(250,156,"hotter","trose","start")+T(250,172,"= the signal","sm m","start"),
+ "TCD filament with helium only, then with a solute that cools it less"),
+fid:q=>svg(250,
+ P("M110 30V160H230V30","l th")+R(150,40,40,54,"b mt",3)+P("M170 118c-12 12-10 26 0 28 10-2 12-16 0-28z","f amb")+P("M170 146V232","l th")+P("M190 66H262V150","l")+
+ R(246,96,34,30,"b w",4)+T(263,115,"+ −","sm")+P("M96 176H168","l ac")+P("M172 190H246","l lf")+
+ LB(q,1,66,66,"collector")+P("M100 62H148","l dt")+LB(q,2,66,138,"flame")+P("M92 134H158","l dt")+LB(q,3,252,194,"H₂","start")+LB(q,4,90,180,"air","end")+LB(q,5,184,230,"column","start")+T(290,150,"current","m sm"),
+ "Flame ionization detector: column at the bottom, hydrogen and air feed a flame, a collector above it"),
+ecd:()=>svg(180,
+ P("M40 170V120C10 100 10 50 40 34V12M80 170V120C110 100 110 50 80 34V12","l")+C(60,78,13,"f vio")+T(60,83,"⁶³Ni","wt sm")+dots([[36,66,3],[42,98,3],[84,62,3],[80,98,3],[60,50,3]],"f ac")+AR(60,166,60,134)+T(96,160,"N₂ + sample","sm","start")+T(118,82,"e⁻","tac","start")+
+ axis(170,130,150,100)+P("M172 50H214C226 50 228 104 238 104C248 104 250 50 262 50H318","l rose th")+T(178,42,"high current","sm","start")+T(240,122,"halogen passes","trose sm")+T(244,164,"The dip is the signal","m sm"),
+ "Electron capture detector: a nickel 63 source; the current dips when a halogen passes"),
+iso:()=>svg(200,
+ T(6,16,"High temperature","trose","start")+axis(10,84,320,60)+peaks([[.06,.9,.014],[.1,.8,.016],[.14,.9,.016],[.24,.6,.02],[.33,.4,.022]],10,84,320,58,"l rose")+T(200,50,"fast, poor resolution","m sm","start")+
+ T(6,116,"Low temperature","tac","start")+axis(10,184,320,60)+peaks([[.08,.95,.012],[.18,.75,.016],[.3,.5,.024],[.5,.3,.036],[.8,.14,.05]],10,184,320,58,"l ac")+T(200,146,"separated, broad","m sm","start"),
+ "High column temperature crowds the peaks; low temperature separates and broadens them"),
+tprog:()=>svg(294,
+ [["Low isothermal",[[.08,.95,.012],[.18,.75,.016],[.3,.5,.024],[.5,.3,.036],[.8,.14,.05]],"ac"],["High isothermal",[[.06,.9,.014],[.1,.8,.016],[.14,.9,.016],[.24,.6,.02],[.33,.4,.022]],"rose"],["Programmed",[[.08,.95,.013],[.2,.9,.014],[.33,.85,.014],[.46,.8,.014],[.59,.72,.015],[.72,.66,.015]],"lf"]].map((r,i)=>T(326,24+i*94,r[0],"","end")+axis(10,84+i*94,320,64)+peaks(r[1],10,84+i*94,320,60,"l th "+r[2])).join(""),
+ "Three chromatograms of the same mixture: low isothermal, high isothermal, and programmed with sharp even peaks"),
+zones:()=>svg(150,
+ [[4,"Injector","T_C + 50","flash vaporization","rose"],[120,"Column","T_C","average b.p.","ac"],[236,"Detector","T_C + 50","no condensation","rose"]].map(z=>R(z[0],36,100,64,"b w",10)+T(z[0]+50,62,z[1])+T(z[0]+50,86,z[2],"big t"+z[4])+T(z[0]+50,122,z[3],"m sm")).join("")+AR(105,68,118,68)+AR(221,68,234,68)+T(170,20,"Example: 170 °C → 120 °C → 170 °C","sm m"),
+ "Injector and detector are 50 degrees hotter than the column"),
+chrom:q=>svg(200,
+ axis(30,160,300,140)+peaks([[.55,.85,.05]],30,160,300,120,"l ac th","f acs")+(q?"":peaks([[.25,.4,.025]],30,160,300,120))+P("M30 40V176","l rose")+P("M195 58V160","l dt")+AR(120,186,193,186)+AR(120,186,32,186)+
+ LB(q,1,38,32,"injection","start")+(q?LB(q,2,112,191,""):R(96,176,36,20,"bg",0)+T(114,191,"t_R"))+LB(q,3,q?195:246,q?134:104,"area = amount",q?"middle":"start","sm")+(q?"":T(108,100,"peak = 1 component","sm m")),
+ "Chromatogram: injection line, retention time to the peak maximum, and the area under the peak"),
+plates:()=>svg(170,
+ [[60,4,"H large","N small"],[200,12,"H small","N large"]].map(z=>R(z[0],14,60,110,"b w",4)+Array.from({length:z[1]-1},(_,i)=>P(`M${z[0]} ${14+110*(i+1)/z[1]}h60`,"l ac")).join("")+T(z[0]+30,144,z[2],"")+T(z[0]+30,162,z[3],"tac")).join("")+AR(286,14,286,124)+AR(286,124,286,14)+T(302,74,"L","big"),
+ "Two columns of the same length: fewer thick plates, more thin plates"),
+deemter:()=>svg(210,
+ P("M40 10V170H330")+T(330,188,"Flow rate","m sm","end")+T(46,20,"Plate height H","m sm","start")+
+ P("M50 86C60 108 80 106 100 98L320 30","l ac th")+P("M50 112C64 140 84 138 110 134L320 112","l vio th")+P("M50 126C62 156 90 154 120 152L320 146","l rose th")+T(286,26,"10 µm","tac","end")+T(322,104,"5 µm","tvio","end")+T(322,138,"3 µm","trose","end"),
+ "Van Deemter plots: the smaller the particle, the lower and flatter the curve"),
+tube:()=>svg(150,
+ P("M10 30H330M10 100H330","l th")+[[20,40],[38,18],[50,0]].map(()=>"").join("")+[[42,60],[54,100],[66,120],[78,100],[90,60]].map(v=>AR(20,v[0]-1,20+v[1],v[0]-1,"l ac")).join("")+P("M200 32C200 50 262 52 262 65C262 78 200 80 200 98","f acs")+T(170,22,"wall: slow","m sm")+T(170,120,"wall: slow","m sm")+T(296,70,"center: fast","tac sm")+T(170,142,"The band stretches, so the peak gets wider","sm"),
+ "Liquid at the center of an open tube moves faster than at the wall, stretching the band"),
+hplc:q=>svg(226,
+ R(14,30,50,70,"b ac2",8)+R(100,40,64,50,"b w")+C(232,64,29,"b w")+R(268,96,22,76,"b mt",4)+R(176,182,72,34,"b w")+R(30,176,86,42,"b w")+
+ AR(64,64,98,64)+AR(164,64,201,64)+P("M261 64H279V94")+P("M279 172V199H252")+P("M174 199H120","l dt")+
+ LB(q,1,39,22,"reservoir")+LB(q,2,132,70,"pump")+LB(q,3,232,69,"injector","middle","sm")+LB(q,4,260,138,"column","end")+LB(q,5,212,204,"detector")+LB(q,6,73,202,"data system"),
+ "HPLC flow path: reservoir, pump, injector, column, detector, data system"),
+pumps:()=>svg(180,
+ T(6,16,"Reciprocating: pulsed","trose","start")+P("M10 76H330")+P("M10 58"+Array.from({length:12},()=>"q6.5 -24 13 0t13 0").join(""),"l rose th")+T(6,112,"Displacement: pulse free","tac","start")+P("M10 168H330")+P("M10 140H322","l ac th"),
+ "Reciprocating pump output waves; displacement pump output is flat"),
+valve:(q,inj=S_VALVE())=>{const c=[170,120],r=62,pt=n=>{const a=(-90+(n-1)*60)*Math.PI/180;return[c[0]+r*Math.cos(a),c[1]+r*Math.sin(a)]},link=(a,b,k)=>{const A=pt(a),B=pt(b);return P(`M${A}Q${(A[0]+B[0])/2*1.1-c[0]*.1} ${(A[1]+B[1])/2*1.1-c[1]*.1} ${B}`,"l th4 "+k)};
+ const s=inj&&!q?link(6,1,"ac")+link(4,5,"ac")+link(2,3,"rose"):link(2,1,"rose")+link(4,3,"rose")+link(6,5,"ac");
+ const ext=(n,k)=>{const A=pt(n);return P(`M${A}L${c[0]+(A[0]-c[0])*1.62} ${c[1]+(A[1]-c[1])*1.62}`,"l th "+k)};
+ return svg(246,C(c[0],c[1],84,"b w")+s+P(`M${pt(1)}V88q-12 5 0 10t0 10t0 10t0 10t0 10t0 10V${pt(4)[1]}`,"l th "+(inj&&!q?"ac":"rose"))+ext(2,"rose")+ext(3,"rose")+ext(5,"ac")+ext(6,"ac")+[1,2,3,4,5,6].map(n=>{const A=pt(n);return C(A[0],A[1],12,"f ink")+T(A[0],A[1]+5,n,"iv")}).join("")+
+ LB(q,1,190,126,"loop","start")+LB(q,2,268,66,"sample in","start")+LB(q,3,268,184,"waste","start")+LB(q,4,72,184,"to column","end")+LB(q,5,72,66,"from pump","end")+T(170,240,q?"LOAD":inj?"INJECT: the pump pushes the loop to the column":"LOAD: the sample fills the loop","sm"),"Six-port valve")},
+zcell:()=>svg(180,
+ P("M120 14V70H216V166","l th4 ac")+AR(20,70,104,70,"l vio")+AR(232,70,310,70,"l vio dt")+T(50,58,"UV light","tvio")+T(276,58,"less light","tvio")+T(290,92,"detector","m sm")+T(112,24,"from column","sm","end")+T(224,160,"to waste","sm","start")+T(168,60,"flow cell","tac")+T(84,150,"path 2–10 mm","m sm")+T(84,168,"volume 1–10 µL","m sm"),
+ "Z-shaped flow cell: the light passes along the sample path"),
+four:()=>svg(300,[["Partition","solubility"],["Adsorption","surface"],["Ion exchange","charge"],["Size exclusion","size"]].map((n,i)=>{const x=i%2*172,y=(i>>1)*150;
+ return `<g transform="translate(${x+1} ${y+2})">`+R(0,0,164,96,"b w",10)+[
+ P("M82 0V96","l dt")+C(46,40,9,"f rose")+C(116,56,9,"f rose")+AR(58,44,102,54)+AR(102,60,58,50)+T(40,88,"mobile","m sm")+T(122,88,"liquid","m sm"),
+ P("M110 0V96","l th4")+C(100,36,9,"f rose")+C(48,60,9,"f rose")+AR(60,56,88,42)+T(136,54,"solid","sm")+T(48,88,"mobile","m sm"),
+ P("M110 0V96","l th4")+[20,48,76].map(v=>T(122,v+5,"−","big trose")).join("")+C(98,48,10,"f ac")+T(98,53,"+","wt")+C(44,34,10,"f ac")+T(44,39,"+","wt"),
+ [[70,34],[108,30],[92,66],[132,64]].map(p=>C(p[0],p[1],15,"b mt")).join("")+C(32,50,13,"f amb")+C(108,30,4,"f lf")+C(92,66,4,"f lf")+T(34,88,"large","sm")][i]+T(82,116,n[0])+T(82,133,n[1],"m sm")+"</g>"}).join(""),
+ "Four mechanisms: solubility between liquids, sticking to a surface, charge attraction, and size"),
+bonded:()=>svg(150,
+ P("M52 20C30 40 30 110 52 130","l th4")+T(24,144,"silica","m sm")+T(66,82,"Si","big")+T(106,82,"O","big trose")+T(148,82,"Si","big")+T(192,82,"R","big tac")+P("M78 76H96M116 76H136M160 76H180M148 58V44M148 92V106")+T(148,38,"CH₃","sm")+T(148,122,"CH₃","sm")+T(214,48,"polar R:","","start")+T(214,65,"amino, cyano, diol","sm m","start")+T(214,98,"nonpolar R:","","start")+T(214,115,"C18, C8, phenyl","sm m","start"),
+ "Bonded phase: silica, Si, O, Si, then group R that decides polarity"),
+npr:()=>svg(262,
+ [["Normal","C","B","A"],["Reversed","A","B","C"]].map((n,i)=>{const x=i*172;return `<g transform="translate(${x} 0)">`+T(82,16,n[0]+"-phase",i?"tac":"trose")+[0,1].map(j=>{const y=100+j*110,wide=i?j:!j,ps=wide?[[.2,.9,.03],[.48,.75,.04],[.78,.55,.05]]:[[.14,.95,.02],[.28,.85,.022],[.42,.75,.024]];return axis(6,y,156,60)+peaks(ps,6,y,156,52,"l th "+(i?"ac":"rose"))+ps.map((p,k)=>T(6+p[0]*156,y-p[1]*52-5,n[k+1],"sm")).join("")+T(6,y-68,j?"more polar mobile phase":"less polar mobile phase","m sm","start")}).join("")+"</g>"}).join("")+T(170,254,"Solute polarity: A > B > C","sm"),
+ "In normal phase C elutes first and a more polar mobile phase shortens time; in reversed phase A elutes first and time gets longer"),
+polar:()=>svg(150,[["hexane",.009],["MTBE",.124],["acetonitrile",.46],["water",1]].map((s,i)=>T(92,26+i*34,s[0],"","end")+R(102,12+i*34,Math.max(3,s[1]*180),20,"f ac",4)+T(108+Math.max(3,s[1]*180),27+i*34,s[1],"sm","start")).join(""),"Bars of relative polarity: hexane 0.009, MTBE 0.124, acetonitrile 0.46, water 1"),
+iex:()=>svg(170,
+ P("M210 6V150","l th4")+T(270,24,"resin","m")+[36,76,116].map(y=>T(230,y+6,"SO₃⁻","trose","start")).join("")+C(194,36,13,"f ac")+T(194,41,"B⁺","wt sm")+C(194,76,13,"b w")+T(194,81,"H⁺","sm")+C(194,116,13,"b w")+T(194,121,"H⁺","sm")+C(70,50,13,"f ac")+T(70,55,"B⁺","wt sm")+AR(88,54,176,72,"l ac")+C(70,110,13,"b w")+T(70,115,"H⁺","sm")+AR(176,84,88,106)+T(70,24,"mobile phase","m sm")+T(170,166,"B⁺ takes the place of H⁺","sm"),
+ "A cation B plus replaces H plus on the sulfonic acid resin"),
+resins:()=>svg(150,[["Cation exchangers","strong acid  –SO₃⁻H⁺","weak acid  –COO⁻H⁺","tac"],["Anion exchangers","strong base  –N(CH₃)₃⁺OH⁻","weak base  –NH₃⁺OH⁻","trose"]].map((r,i)=>R(2,4+i*74,336,66,"b w",10)+T(16,28+i*74,r[0],r[3],"start")+T(16,54+i*74,r[1],"sm","start")+T(196,54+i*74,r[2],"sm","start")).join(""),"Two cation exchangers and two anion exchangers"),
+pi:()=>`<div class="demo" data-demo="pi"></div>`,
+sec:q=>svg(200,
+ axis(20,150,310,130)+peaks([[.28,.8,.045],[.55,.62,.04],[.82,.75,.045]],20,150,310,100,"l th")+C(107,42,13,"f amb")+C(190,66,8,"f rose")+C(274,58,5,"f lf")+LB(q,1,107,184,"large")+LB(q,2,190,184,"medium")+LB(q,3,274,184,"small")+(q?"":T(107,20,"first","m sm")+T(274,40,"last","m sm")),
+ "Three peaks in order: large molecules, medium, then small"),
+tree:()=>`<div class="demo" data-demo="tree"></div>`,
+tank:q=>svg(230,
+ P("M90 30V210H230V30","l th")+R(82,20,156,12,"b mt",3)+R(92,182,136,27,"f acs",0)+P("M136 52L122 200H172L186 52Z","b w")+P("M132 92H182","l rose dt")+P("M124 172H176","l")+C(140,172,4,"f vio")+C(158,172,4,"f vio")+C(148,120,5,"f vio")+C(162,140,5,"f amb")+
+ LB(q,1,250,30,"cover","start")+LB(q,2,250,66,"TLC plate","start")+P("M184 61H246","l dt")+LB(q,3,250,98,"solvent front","start")+P("M182 93H246","l dt")+LB(q,4,250,168,"origin","start")+P("M176 170L246 164","l dt")+LB(q,5,250,204,"solvent","start")+(q?"":T(80,176,"2 cm","m sm","end")+T(80,200,"0.5–1 cm","m sm","end")),
+ "TLC tank: cover, plate leaning inside, solvent front, origin line above the solvent"),
+agents:()=>svg(150,[["Alkaloids","Dragendorff's reagent","vio"],["Glycosides","Antimony trichloride","amb"],["Sugar","Aniline phthalate","lf"],["Amino acids","Ninhydrin","rose"]].map((a,i)=>C(14,20+i*36,8,"f "+a[2])+T(32,25+i*36,a[0],"","start")+AR(128,20+i*36,160,20+i*36)+T(172,25+i*36,a[1],"","start")).join(""),"Four visualizing agents and what each one shows"),
+rf:()=>svg(236,
+ R(90,8,150,220,"b w",4)+P("M80 36H250","l rose dt")+P("M80 206H250","l")+[["A",112,.4],["B",140,.6],["U",168,.6],["U",168,.16],["C",196,.16],["D",222,.8]].map(s=>C(s[1],206-s[2]*170,7,"f vio")+T(s[1],222,s[0],"sm")).join("")+AR(68,206,68,38)+T(60,126,"5.0 cm","sm","end")+AR(264,206,264,138,"l vio")+T(272,176,"2.0 cm","tvio sm","start")+T(272,196,"spot A","m sm","start")+P("M112 138H262","l dt")+T(256,32,"solvent front","trose sm","start")+T(256,222,"origin","m sm","start")+T(6,20,"A: 2.0/5.0","sm","start")+T(6,38,"= 0.40","tvio","start"),
+ "TLC plate: spot A moved 2.0 of the 5.0 cm the solvent moved, so Rf is 0.40"),
+two:()=>svg(200,
+ T(75,16,"Multiple")+R(14,26,122,122,"b w",4)+AR(40,140,40,44,"l ac")+AR(58,140,58,44,"l ac")+C(94,104,5,"f vio")+C(94,92,5,"f rose")+C(116,82,5,"f vio")+C(116,56,5,"f rose")+T(75,168,"same direction, again","m sm")+
+ T(257,16,"Two-dimensional")+R(196,26,122,122,"b w",4)+T(208,142,"×","trose")+AR(186,140,186,40,"l ac")+AR(204,158,306,158,"l vio")+dots([[222,126],[236,112],[250,96],[268,82],[286,104],[230,52],[300,60]],"f vio")+T(176,96,"A","tac sm","end")+T(316,176,"B, after 90°","tvio sm","end")+T(236,194,"different solvent","m sm"),
+ "Multiple development repeats in one direction; two dimensional rotates ninety degrees and changes solvent"),
+race:()=>svg(200,T(4,16,"Same size","tac","start")+T(4,104,"Same charge","trose","start")+[["","charge +2",11,240,"ac"],["","charge +1",11,140,"ac"],["","small ion",8,230,"rose"],["","large ion",15,110,"rose"]].map((r,i)=>{const y=[40,70,128,164][i];return T(4,y+1,r[1],"sm","start")+P(`M76 ${y-4}H${76+r[3]-r[2]-3}`,"l dt")+C(76+r[3],y-4,r[2],"f "+r[4])}).join("")+T(334,194,"farther = faster","m sm","end"),"Higher charge moves farther; for the same charge the smaller ion moves farther"),
+ce:q=>svg(206,
+ R(4,36,86,44,"b w")+(q?LB(q,1,47,63,""):T(47,54,"high-voltage","sm")+T(47,70,"power supply","sm"))+R(104,110,66,60,"b ac2",4)+R(262,110,66,60,"b ac2",4)+P("M90 58H124V152","l")+P("M150 158V74Q150 46 178 46H258Q282 46 282 74V158","l th ac")+P("M308 152V90H330","l")+P("M124 126V156M308 126V156","l th4")+R(196,30,62,32,"b w",4)+
+ LB(q,2,q?178:160,q?26:34,"capillary",q?"middle":"middle")+(q?LB(q,3,227,51,""):T(227,51,"detector","sm"))+LB(q,4,216,150,q?"":"buffer")+P("M192 146H174M240 146H258","l dt")+LB(q,5,124,194,q?"":"Pt electrode")+P("M124 158V178","l dt"),
+ "Capillary electrophoresis: power supply, two buffer reservoirs with electrodes, a capillary between them and a detector"),
+cinj:()=>svg(250,(()=>{const cup=(x,y,s)=>R(x,y,38,32,s?"b ro2":"b ac2",3),cap=(x,y,x2,y2)=>P(`M${x} ${y}V${Math.min(y,y2)-34}H${x2}V${y2}`,"l th ac");return[
+ [0,0,"Electrokinetic","voltage for a time",cup(20,62,1)+cup(106,62)+cap(38,78,124,78)+P("M26 78V106H132V78","l rose")+T(80,102,"+ −","trose sm")],
+ [172,0,"Vacuum","at the detector end",cup(20,62,1)+cup(106,62)+cap(38,78,118,78)+AR(134,66,152,46,"l rose")],
+ [0,126,"Pressure","on the sample",cup(20,62,1)+cup(106,62)+cap(42,78,124,78)+AR(28,34,28,60,"l rose")],
+ [172,126,"Elevate","the sample end",cup(20,42,1)+cup(106,70)+cap(38,58,124,86)+P("M12 76H66V104H152","l")]].map(g=>`<g transform="translate(${g[0]} ${g[1]})">`+T(4,14,g[2],"","start")+T(4,120,g[3],"m sm","start")+g[4]+"</g>").join("")})(),
+ "Four ways to inject the sample into the capillary")
+};
+let valveInj=false;function S_VALVE(){return valveInj}
+
+/* interactive demos */
+const AA=[["Aspartic acid",2.77],["Alanine",6.01],["Lysine",9.74]];
+function piDemo(el,ph=6){el.innerHTML=`<label for="ph">نحرّك الـ pH ونشوف الشحنة</label><div class="phv" dir="ltr">pH <b id="phn">${ph.toFixed(1)}</b></div><input id="ph" type="range" min="1" max="13" step="0.1" value="${ph}" dir="ltr"><div class="aa" dir="ltr"></div>`;
+ const d=()=>{const v=+el.querySelector("#ph").value;el.querySelector("#phn").textContent=v.toFixed(1);el.querySelector(".aa").innerHTML=AA.map(([n,p])=>{const z=Math.abs(v-p)<.35?0:v<p?1:-1;return `<div class="${z>0?"pos":z<0?"neg":"zer"}"><b lang="en">${n}</b><span>pI ${p}</span><strong>${z>0?"+":z<0?"−":"0"}</strong><em lang="ar" dir="rtl">${z>0?"يمسكه عمود الكاتيون":z<0?"يمسكه عمود الأنيون":"يمر من الاثنين"}</em></div>`}).join("")};
+ el.querySelector("#ph").addEventListener("input",d);d()}
+const TREE={q:"الكتلة الجزيئية؟",o:[["< 2000",{q:"يذوب في إيش؟",o:[["Organic solvents",{q:"أي مذيب عضوي؟",o:[["Weakly polar (hexane to CHCl₃)","Bonded reversed-phase"],["CHCl₃, moderately polar","Adsorption"],["Alcohol, acetonitrile, ethyl acetate","Bonded normal-phase"]]}],["Water",{q:"أيوني؟",o:[["Nonionic","Bonded normal-phase or hydrophilic interaction"],["Ionic","Ion-exchange or ion chromatography"]]}]]}],["> 2000",{q:"يذوب في إيش؟",o:[["Organic solvents",{q:"حجم الجزيء؟",o:[["< 30 nm","Bonded reversed-phase"],["30–400 nm","Molecular exclusion"]]}],["Water",{q:"أيوني؟",o:[["Nonionic",{q:"حجم الجزيء؟",o:[["< 30 nm","Bonded reversed-phase or hydrophobic interaction"],["30–400 nm","Molecular exclusion"]]}],["Ionic","Ion-exchange"]]}]]}]]};
+function treeDemo(el,path=[]){let n=TREE;const seen=[];for(const i of path){seen.push(n.o[i][0]);n=n.o[i][1]}
+ el.innerHTML=`<p class="hint">نجاوب الأسئلة وتطلع الطريقة</p>${seen.length?`<p class="crumb" dir="ltr" lang="en">${seen.join(" · ")}</p>`:""}`+(typeof n=="string"?`<p class="res" dir="ltr" lang="en">${n}</p>`:`<p class="tq">${n.q}</p><div class="opts" dir="ltr">${n.o.map((o,i)=>`<button type="button" data-i="${i}" lang="en">${o[0]}</button>`).join("")}</div>`)+(path.length?`<button type="button" class="ghost" data-i="r">من الأول</button>`:"");
+ el.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{treeDemo(el,b.dataset.i=="r"?[]:[...path,+b.dataset.i]);el.querySelector("button")?.focus()}))}
+</script><script>{
+/* helpers */
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],main=$("#main"),dlg=$("#dlg");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sub=s=>s.replace(/([A-Za-zμ])_([A-Za-z]{1,2})(?![A-Za-z])/g,"$1<sub>$2</sub>");
+const en=(s,c="")=>`<span class="en ${c}" lang="en">${sub(esc(s))}</span>`;
+/* isolate each Latin or numeric run inside Arabic text */
+const mx=s=>s.replace(/[–<>]?\s?[A-Za-zμν][\wμν .,+\-–\/()×=₀-₉⁰¹²³⁴-⁹⁺⁻%'&]*|\d[\d.,]*/g,m=>{let t=m,o="",lead="";while(/^[\s<>]/.test(t)&&!/^[<>]\s?[A-Za-z]/.test(t)){lead+=t[0];t=t.slice(1)}
+ for(;;){const op=(t.match(/\(/g)||[]).length,cl=(t.match(/\)/g)||[]).length;if(/[\s.,(\-–]$/.test(t)||(t.endsWith(")")&&cl>op)){o=t.slice(-1)+o;t=t.slice(0,-1)}else break}
+ return t?lead+en(t)+esc(o):esc(m)});
+const SUP="⁰¹²³⁴⁵⁶⁷⁸⁹",SUB="₀₁₂₃₄₅₆₇₈₉";
+const norm=s=>String(s).toLowerCase().replace(/[٠-٩]/g,c=>"٠١٢٣٤٥٦٧٨٩".indexOf(c)).replace(/[⁰¹²³⁴-⁹]/g,c=>SUP.indexOf(c)).replace(/[₀-₉]/g,c=>SUB.indexOf(c)).replace(/[⁻–−]/g,"-").replace(/⁺/g,"+").replace(/[\^,’'_]/g,"").replace(/(\d) (?=\d{3}\b)/g,"$1").replace(/\s+/g," ").trim();
+const lev=(a,b)=>{let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(p[j]+1,q[j-1]+1,p[j-1]+(a[i-1]!=b[j-1]));p=q}return p[b.length]};
+const flat=s=>norm(s).replace(/[^a-z0-9.\-+μ]/g,"");
+const near=(a,b)=>a==b||(!/\d/.test(b)&&b.length>=5&&lev(a,b)<=(b.length>=9?2:1));
+const same=(v,ans)=>{const x=flat(v);return !!x&&ans.split("|").some(a=>{const b=flat(a);return near(x,b)||(/^10-?\d+$/.test(b)&&x.replace("10-","10")==b)})};
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const les=id=>LESSONS.find(l=>l.id==id),CARDS=LESSONS.flatMap(l=>l.c.map((c,i)=>Object.assign(c,{id:l.id+"-"+c.t.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,""),l:l.id,i})));
+const parts=s=>s.split(/(\[\[.+?\]\])/).filter(Boolean).map(x=>x.startsWith("[[")?{a:x.slice(2,-2)}:{t:x}),plain=s=>s.replace(/\[\[(.+?)\]\]/g,(_,a)=>a.split("|")[0]);
+
+/* state */
+const KEY="chroma-write-v1";
+let S={v:1,done:{},st:{},dr:{},miss:{},x:{},mode:"key",ink:{},notes:[],date:"",last:"",tm:{},goal:null,focus:false};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
+let mock=S.mock||null,shown=S.shown||{};delete S.mock;delete S.shown;
+let svT;const save=()=>{clearTimeout(svT);svT=setTimeout(flush,250)},flush=()=>{try{localStorage.setItem(KEY,JSON.stringify({...S,mock,shown}))}catch(e){S.ink={}}};
+addEventListener("pagehide",flush);addEventListener("visibilitychange",flush);
+
+/* flowers: one species per lesson */
+const SP={gc:[6,3.6,"--f1"],hp:[10,2.1,"--f2"],sub:[5,4.2,"--f3"],tlc:[13,1.6,"--f4"],ce:[8,2.8,"--f5"]};
+const FC={"--f1":"#F0776A","--f2":"#4C86E0","--f3":"#9068DC","--f4":"#F2B632","--f5":"#E4669A"};
+const petals=(sp,k=1)=>{const [n,w,c]=SP[sp];return Array.from({length:n},(_,i)=>`<ellipse cx="0" cy="-6" rx="${w}" ry="5" transform="rotate(${i*360/n})" fill="${FC[c]}" stroke="#0002" stroke-width=".3"/>`).join("")+`<circle r="3" fill="${sp=="tlc"?"#8A5A1F":"#FFD968"}"/>`};
+const bud=sp=>`<path d="M0 5C-6 1-4-6 0-8C4-6 6 1 0 5Z" fill="${FC[SP[sp][2]]}"/><path d="M-5 1C-4 6 4 6 5 1C3 3-3 3-5 1Z" fill="#2F8F5B"/>`;
+const flower=(sp,o={})=>`<svg viewBox="-12 -12 24 24" aria-hidden="true"><g class="${o.anim?"blm":""}">${o.none?`<circle r="4" fill="none" stroke="var(--edge)" stroke-width="1.4"/>`:o.bud?bud(sp):petals(sp)}</g></svg>`;
+$("#logo").innerHTML=petals("ce");
+const pic=id=>{const d=S.done[id];return flower(id.split("-")[0],{none:d==null,bud:d!=null&&d<.7})};
+let lvT;const say=(t,sp)=>{const l=$("#live");l.innerHTML=sp?flower(sp,{anim:1})+`<div><b>شطورة</b><div class="sm">${t}</div></div>`:`<div>${t}</div>`;clearTimeout(lvT);lvT=setTimeout(()=>l.innerHTML="",sp?3200:2600)};
+const bravo=(sp,t,isBud)=>`<div class="brv" tabindex="-1">${flower(sp,{anim:1,bud:isBud})}<strong>شطورة</strong><p>${t}</p></div>`;
+
+/* writing pad: keyboard, pen or paper */
+const MODES=[["key","كيبورد"],["pen","قلم"],["pap","على ورق"]];
+const pad=(k,ph)=>`<div class="pad" data-k="${k}"><div class="row"><div class="modes" role="group" aria-label="طريقة الكتابة">${MODES.map(m=>`<button type="button" data-a="mode" data-v="${m[0]}" aria-pressed="${S.mode==m[0]}">${m[1]}</button>`).join("")}</div>${S.mode=="pen"?`<button type="button" class="btn" data-a="undo">تراجع</button><button type="button" class="btn" data-a="wipe">مسح</button>`:""}</div><div class="paper" style="margin-top:10px">${S.mode=="key"?`<textarea id="t-${k}" dir="auto" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="مساحة الكتابة" placeholder="${ph||""}">${esc(S.dr[k]||"")}</textarea>`:S.mode=="pen"?`<canvas id="cv" aria-label="ورقة للكتابة بالقلم أو الأصبع"></canvas>`:`<p class="note">الكتابة على ورقة برا الجهاز. لما تخلص، نضغط الزر تحت.</p>`}</div></div>`;
+let penSeen=false;
+function wirePads(r){$$(".pad",r).forEach(p=>{const k=p.dataset.k,cv=$("canvas",p);if(!cv)return;const g=cv.getContext("2d");let cur=null;const st=()=>S.ink[k]||(S.ink[k]=[]);
+ const draw=()=>{const d=devicePixelRatio||1,w=cv.clientWidth,h=cv.clientHeight;if(!w)return;cv.width=w*d;cv.height=h*d;g.scale(d,d);g.lineCap=g.lineJoin="round";g.strokeStyle=getComputedStyle(cv).color;st().forEach(line)};
+ const line=s=>{g.beginPath();g.lineWidth=2.4;s.length<4?g.arc(s[0],s[1],.8,0,7):g.moveTo(s[0],s[1]);for(let i=2;i<s.length;i+=2)g.lineTo(s[i],s[i+1]);g.stroke()};
+ const at=e=>{const b=cv.getBoundingClientRect();return[Math.round(e.clientX-b.left),Math.round(e.clientY-b.top)]};
+ cv.onpointerdown=e=>{if(e.pointerType=="pen")penSeen=true;if(penSeen&&e.pointerType=="touch")return;cv.setPointerCapture(e.pointerId);cur=[...at(e)];st().push(cur);line(cur);e.preventDefault()};
+ cv.onpointermove=e=>{if(!cur)return;for(const q of e.getCoalescedEvents?.()||[e]){const [x,y]=at(q),n=cur.length;if(Math.abs(x-cur[n-2])+Math.abs(y-cur[n-1])<2)continue;g.beginPath();g.lineWidth=2.4;g.moveTo(cur[n-2],cur[n-1]);g.lineTo(x,y);g.stroke();cur.push(x,y)}};
+ cv.onpointerup=cv.onpointercancel=()=>{if(cur){cur=null;const ks=Object.keys(S.ink);if(ks.length>6)delete S.ink[ks.find(q=>q!=k)];save();gate()}};
+ cv.redraw=draw;const ro=new ResizeObserver(draw);ro.observe(cv)})}
+const wrote=k=>S.mode=="pap"||(S.mode=="pen"?(S.ink[k]||[]).length>=5:(S.dr[k]||"").trim().length>=8);
+
+/* recall: write first, then reveal the points and tick them */
+const recall=(k,p,btn="نكشف الجواب")=>shown[k]?`<h3>نقارن: إيش كتبنا وإيش نسينا؟</h3><p class="sm mut">${S.mode=="key"?"اللي لقيناه في الكتابة معلّم لحاله، ونقدر نعدّل عليه.":"نعلّم على كل نقطة انكتبت."}</p><ul class="pts" data-k="${k}">${p.map((q,i)=>`<li><label><input type="checkbox" id="p${i}" ${shown[k][i]?"checked":""}>${en(q[0])}<span class="ar">${mx(q[1])}</span></label></li>`).join("")}</ul>`:`<div><button type="button" class="btn go" data-a="reveal" data-k="${k}" data-need="write">${btn}</button> <span class="sm mut why"></span></div>`;
+const hits=(k,p)=>{const t=S.mode=="key"?norm(S.dr[k]||""):"";return p.map(q=>!!t&&new RegExp(q[2]).test(t))};
+const share=k=>{const a=shown[k]||[];return a.length?a.filter(Boolean).length/a.length:0};
+/* a button that waits for writing says why */
+function gate(){$$("[data-need=write]").forEach(b=>{const ok=wrote(b.dataset.k);b.disabled=!ok;const w=b.parentElement.querySelector(".why");if(w)w.textContent=ok?"":"يفتح بعد ما نكتب شي"});
+ const c=$("#cpy");if(c){const r=copyState();c.disabled=!r.ok;$("#cpw").textContent=r.ok?"":r.why}}
+
+/* cards */
+const need=t=>/^[a-z0-9.\-+]+$/.test(flat(t))&&/[a-z0-9]/.test(flat(t))&&!/[()μν]/.test(t);
+let cur=null,view="",round=null,filt="all";
+function copyState(){const k=cur.id+"-c";const el=$$(".model .w");if(S.mode!="key"){const ok=wrote(k);return{ok,why:"يفتح بعد ما نكتب الجملة"}}
+ const A=el.filter(e=>need(e.textContent)),a=A.map(e=>flat(e.textContent)),b=(S.dr[k]||"").split(/\s+/).map(flat).filter(Boolean),m=a.length,n=b.length,d=Array.from({length:m+1},()=>new Uint8Array(n+1));
+ for(let i=m-1;i>=0;i--)for(let j=n-1;j>=0;j--)d[i][j]=near(b[j],a[i])?d[i+1][j+1]+1:Math.max(d[i+1][j],d[i][j+1]);
+ const on=new Set();let i=0,j=0;while(i<m&&j<n){if(near(b[j],a[i])&&d[i][j]==d[i+1][j+1]+1){on.add(i);i++;j++}else d[i+1][j]>=d[i][j+1]?i++:j++}
+ A.forEach((e,q)=>e.classList.toggle("ok",on.has(q)));const left=Math.ceil(m*.85)-on.size;return{ok:left<=0,why:"باقي "+(left==1?"كلمة وحدة":left==2?"كلمتين":left<11?left+" كلمات":left+" كلمة")}}
+const fig=(f,q)=>f?FIG[f](q):"";
+const vbtn=f=>f=="valve"?`<div class="row" style="justify-content:center"><button type="button" class="btn" data-a="valve">${valveInj?"نرجع لوضع التعبئة LOAD":"نلف الصمام 60 درجة"}</button></div>`:"";
+const cardHead=c=>{const l=les(c.l);return `<div class="row hf" style="justify-content:space-between"><a class="btn" href="#les-${l.id}">${arrow("b")}${en(l.name)}</a><span class="mut">بطاقة <b class="num">${c.i+1}</b> من <b class="num">${l.c.length}</b></span></div>`};
+const arrow=d=>`<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d=="b"?"M9 5l7 7-7 7":"M15 5l-7 7 7 7"}"/></svg>`;
+function vCard(id){const c=cur=CARDS.find(x=>x.id==id);if(!c)return vHome();const s=S.st[id]||(S.st[id]={n:0,ok:[]}),l=les(c.l);S.last=id;save();
+ const names=["نقرأ وننسخ","نعبّي الفراغ","من الذاكرة"];let b="";
+ if(s.n==0)b=`<div class="panel"><div><h1 class="term en" lang="en">${sub(esc(c.t))}</h1><p style="font:700 19px var(--h)">${mx(c.ar)}</p><p><span class="tag ${c.k}">${({m:"للحفظ",u:"للفهم",s:"للاطلاع"})[c.k]}</span> <span class="sm mut">سلايد <span class="num">${c.pg}</span></span></p></div>
+ ${fig(c.f)}${vbtn(c.f)}<p>${mx(c.x)}</p>${c.fm?`<div class="fm" lang="en">${c.fm}</div>`:""}
+ <dl class="words">${c.w.map(w=>`<dt class="en" lang="en">${esc(w[0])}</dt><dd>${mx(w[1])}</dd>`).join("")}</dl>${c.trap?`<div class="trap"><b>فخ الامتحان</b>${mx(c.trap)}</div>`:""}</div>
+ <div class="panel"><h2>ننسخ الجملة</h2><p class="model" lang="en">${parts(c.s).map(p=>(p.a?p.a.split("|")[0]:p.t).split(/(\s+)/).map(w=>/\S/.test(w)?`<span class="w ${p.a?"k":""}">${sub(esc(w))}</span>`:w).join("")).join("")}</p><p>${mx(c.sa)}</p>${pad(id+"-c","نكتب الجملة هنا")}<div><button type="button" class="btn go" id="cpy" data-a="copied">خلصت النسخ</button> <span class="sm mut" id="cpw"></span></div></div>`;
+ else if(s.n==1)b=`<div class="panel"><p class="en blk mut" lang="en">${sub(esc(c.t))}</p><h2>نكتب الكلمات الناقصة</h2><p>${mx(c.sa)}</p>${blanks(c.s)}<div class="row"><button type="button" class="btn go" data-a="chk">نشيّك</button><span class="sm mut">زر Enter ينقلنا للفراغ الجاي</span></div></div>`;
+ else if(s.n==2)b=`<div class="panel"><h1 class="term en" lang="en">${sub(esc(c.t))}</h1><p style="font-weight:700">${mx(c.ar)}</p><p>نكتب كل اللي نتذكره، بالإنجليزي أو بالعربي. فيه <b class="num">${c.p.length}</b> نقاط.</p>${pad(id+"-r","بدون ما نرجع للشرح")}${recall(id+"-r",c.p)}${shown[id+"-r"]?`<button type="button" class="btn go" data-a="finish">خلصت البطاقة</button>`:""}</div>`;
+ else{const d=S.done[id],ok=d>=.7,nx=CARDS[CARDS.indexOf(c)+1],end=c.i==l.c.length-1,all=l.c.every(x=>S.done[x.id]!=null);
+  b=bravo(c.l,`كتبنا ${en(Math.round(d*c.p.length)+" / "+c.p.length)} نقاط من الذاكرة. ${ok?"انزرعت وردة جديدة في الدفتر.":"هذي برعم للحين. لو نعيد الكتابة من الذاكرة تفتّح."}`,!ok)+(end&&all?bravo(c.l,`خلص درس ${en(l.name)} كامل.`):"")+
+  `<div class="row" style="justify-content:center">${ok?"":`<button type="button" class="btn" data-a="again">نعيد من الذاكرة</button>`}${nx?`<a class="btn go" href="#c-${nx.id}">${end?"الدرس الجاي":"البطاقة الجاية"}${arrow("f")}</a>`:`<a class="btn go" href="#train">نروح للتدريب</a>`}</div>${ok?`<button type="button" class="btn" data-a="again" style="justify-self:center">نكتبها مرة ثانية</button>`:""}`}
+ const pv=CARDS[CARDS.indexOf(c)-1],nx=CARDS[CARDS.indexOf(c)+1];
+ return `<div class="wrap stack">${cardHead(c)}<div class="steps" role="group" aria-label="خطوات البطاقة">${names.map((n,i)=>`<button type="button" data-a="step" data-v="${i}" ${s.n==i?'aria-current="step"':""}>${s.ok[i]?flower(c.l)+'<span class="vh">خلصت</span>':""}${n}</button>`).join("")}</div>${b}<div class="row hf" style="justify-content:space-between">${pv?`<a class="btn" href="#c-${pv.id}">${arrow("b")}السابقة</a>`:"<span></span>"}${nx&&s.n<3?`<a class="btn" href="#c-${nx.id}">نعدّيها${arrow("f")}</a>`:""}</div></div>`}
+const blanks=(s,n0=0)=>{let n=n0;return `<p class="fill" lang="en">${parts(s).map(p=>p.a?`<span class="bl"><input class="wr" id="b${n}" data-ans="${esc(p.a)}" size="${Math.max(5,p.a.split("|")[0].length+1)}" aria-label="فراغ ${++n}" autocapitalize="off" autocomplete="off" spellcheck="false"></span>`:sub(esc(p.t))).join("")}</p>`};
+const addMiss=(w,ar,src)=>{const m=S.miss[w]||(S.miss[w]={ar,src,n:0});m.n++;save();nav()};
+/* check inputs; wrong ones show the answer and must be written again */
+function check(list,ok,ans,note){let bad=0;list.forEach(i=>{if(i.classList.contains("ok"))return;i.parentElement.querySelector(".fix")?.remove();if(ok(i)){i.classList.remove("no");i.classList.add("ok");i.readOnly=true;const a=i.dataset.ans;if(a&&!a.split("|").some(x=>flat(x)==flat(i.value))){i.value=ans(i);i.insertAdjacentHTML("afterend",`<span class="fix" style="color:var(--good)">صلّحنا الإملاء</span>`)}}else{bad++;if(!i.dataset.m){i.dataset.m=1;note?.(i)}i.classList.add("no");i.value="";i.insertAdjacentHTML("afterend",`<span class="fix en" lang="en">✗ ${esc(ans(i))}</span>`)}});if(bad){say(bad==1?"باقي وحدة. الجواب تحتها، نكتبها صح":"الجواب الصح تحت كل غلط. نكتبه ونشيّك مرة ثانية");list.find(i=>i.classList.contains("no"))?.focus()}return!bad}
+
+/* home */
+function vHome(){cur=null;const done=CARDS.filter(c=>S.done[c.id]!=null).length,nx=(S.last&&S.done[S.last]==null&&CARDS.find(c=>c.id==S.last))||CARDS.find(c=>S.done[c.id]==null);
+ let cd="";if(S.date){const [y,m,d]=S.date.split("-").map(Number),t=new Date;const n=Math.round((new Date(y,m-1,d)-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/864e5);cd=n>0?`باقي <b class="num">${n}</b> يوم`:n==0?"الاختبار اليوم":"الاختبار عدّى"}
+ return `<section class="hero"><div class="wrap"><h1>دفتر الكروماتوغرافي</h1><p class="mut">نقرأ، نكتب، ونتذكر. كل بطاقة تخلص تزرع وردة على الرسمة.</p><svg id="garden" role="img" aria-label="حديقة على شكل كروماتوجرام: ${done} من ${CARDS.length} بطاقة"></svg><div class="row" style="margin-top:12px">${nx?`<a class="btn go" href="#c-${nx.id}">${done||S.last?"نكمّل":"نبدأ"}: ${en(nx.t)}</a>`:`<a class="btn go" href="#mock">خلص الدفتر. نجرب الاختبار</a>`}<span class="mut"><b class="num">${done} / ${CARDS.length}</b> بطاقة</span></div></div></section>
+ <div class="wrap stack" style="margin-top:22px"><h2>الدروس الخمسة</h2>${LESSONS.map(l=>{const n=l.c.filter(c=>S.done[c.id]!=null).length;return `<a class="les" href="#les-${l.id}">${flower(l.id)}<span><b class="en blk" lang="en">${esc(l.en)}</b><span class="sm mut">${mx(l.ar)}</span></span><span class="num">${n}/${l.c.length}</span><span class="bar" style="grid-column:1/-1"><i style="width:${n/l.c.length*100}%"></i></span></a>`}).join("")}
+ <h2>تدريب بالكتابة</h2>${tiles()}
+ <div class="date"><label for="exd"><b>تاريخ الاختبار</b></label><input type="date" id="exd" value="${esc(S.date)}"><span>${cd||"نحطه هنا ويطلع العد التنازلي"}</span></div>
+ <details><summary>طريقة الاستخدام</summary><ul><li>كل بطاقة ثلاث خطوات: ننسخ الجملة، نعبّي الفراغ، نكتب من الذاكرة.</li><li>الكتابة بالكيبورد، أو بالقلم على الشاشة، أو على ورق.</li><li>وردة مفتّحة تعني 70% من النقاط أو أكثر. البرعم يحتاج إعادة.</li><li>السهم يمين ويسار ينقل بين البطاقات.</li><li>التقدم محفوظ في هذا المتصفح على هذا الجهاز بس.</li></ul></details>
+ <details><summary>أشياء تنتبه لها في السلايدات</summary><ul>${[["TCD: سلايد المميزات يقول حساسيته عالية، وسلايد عيوبه يقول ضعيفة.","Topic 3, 4 + 24"],["كروماتوغرافيا الورق: المذيب العضوي مكتوب stationary phase، والصح mobile phase.","Topic 5-1, 15"],["رسمة Rf: مسافة A ومسافة B معكوسة على الرسم، والحساب صح.","Topic 5-1, 11"],["مجموعة N(CH₃)₃⁺ مكتوبة tertiary amine، واسمها الدقيق quaternary ammonium.","Topic 4-2, 14"],["قوائم ترتيب الأيونات وأسماء الأعمدة تحت شجرة الاختيار مشطوبة بالأحمر في الملف، فما دخلت في الحفظ.","Topic 4-2, 17 + 26 + 27"]].map(x=>`<li>${mx(x[0])} <span class="en sm mut" lang="en">${x[1]}</span></li>`).join("")}</ul><p class="sm mut" style="padding-bottom:12px">الشرح والأسئلة والأجوبة النموذجية مكتوبة من السلايدات، وليست من الدكتورة. في السلايدات ثلاث فيديوهات ما دخل كلامها هنا:</p><ul>${[["GC","PV4NYBUaUrQ"],["HPLC 1","eCj0cRtJvJg"],["HPLC 2","i4U4ndf2ayg"]].map(v=>`<li><a style="color:var(--ac)" href="https://www.youtube.com/watch?v=${v[1]}">فيديو ${en(v[0])}</a></li>`).join("")}</ul></details>
+ <div class="row"><button type="button" class="btn" data-a="reset">نمسح كل التقدم</button></div></div>`}
+const TR=[["written","أسئلة كتابية","علّل، قارن، واشرح، مع جواب نموذجي",()=>WRITTEN.length],["tables","جداول المقارنة","جدول فاضي نعبّيه من الراس",()=>TABLES.length],["labels","تسمية الرسومات","نكتب اسم كل جزء",()=>LABELS.length],["words","إملاء المصطلحات","نشوف العربي ونكتب الإنجليزي",()=>WORDS.length],["nums","الأرقام","كل رقم مهم في الشابتر",()=>NUMS.length],["calc","المسائل","تطبيق على كل قانون",()=>CALC.length],["blank","فرّغ الصفحة","9 دقايق، صفحة بيضا، ودرس واحد",()=>5],["mock","اختبار كتابي","30 درجة في 40 دقيقة",()=>16],["sheet","ورقة الحفظ","إنجليزي وعربي مع زر الإخفاء",()=>WORDS.length]];
+const tiles=()=>`<div class="tiles">${TR.map(t=>`<a class="tile" href="#${t[0]}"><b>${t[1]}</b><span>${mx(t[2])}</span><span class="num">${t[3]()}</span></a>`).join("")}</div>`;
+const WORDS=(()=>{const m=new Map();CARDS.forEach(c=>c.w.forEach(w=>{const k=w[0].toLowerCase();if(!m.has(k))m.set(k,{en:w[0],ar:w[1],l:c.l})}));return[...m.values()]})();
+function garden(){const s=$("#garden");if(!s)return;const W=s.clientWidth,H=Math.min(330,Math.max(230,W*.42)),b=H-44,bw=(W-16)/5,r=Math.max(5.5,Math.min(11,bw/13));s.setAttribute("height",H);s.setAttribute("viewBox",`0 0 ${W} ${H}`);
+ const hs=[.95,.72,.82,.62,.68],f=(i,t)=>hs[i]*Math.exp(-((t-.5)**2)/.052)*(b-r*2.4);let h="",tr="";
+ LESSONS.forEach((l,i)=>{const x0=8+i*bw;for(let k=0;k<=30;k++)tr+=(tr?"L":"M")+(x0+bw*k/30).toFixed(1)+" "+(b-f(i,k/30)).toFixed(1)});
+ h+=`<path d="${tr}L${W-8} ${b}L8 ${b}Z" fill="var(--acs)"/><path d="${tr}" fill="none" stroke="var(--ac)" stroke-width="2"/><path d="M8 ${b}H${W-8}" stroke="var(--edge)" stroke-width="1.5"/>`;
+ LESSONS.forEach((l,i)=>{const x0=8+i*bw,n=l.c.length;h+=`<a href="#les-${l.id}" aria-label="${esc(l.en)}"><rect x="${x0}" y="0" width="${bw}" height="${H}" fill="#0000"/>`;
+  l.c.forEach((c,k)=>{const t=(k+.5)/n,x=x0+bw*t,y=b-f(i,t),d=S.done[c.id];h+=d==null?`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.6" fill="var(--sf)" stroke="var(--ac)" stroke-width="1.5"/>`:`<path d="M${x.toFixed(1)} ${b}V${y.toFixed(1)}" stroke="#2F8F5B" stroke-width="1.6"/><g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${(r/11*(d<.7?.8:1)).toFixed(2)})">${d<.7?bud(l.id):petals(l.id)}</g>`});
+  h+=`<text x="${x0+bw/2}" y="${b+20}" text-anchor="middle">${l.name}</text><text class="n" x="${x0+bw/2}" y="${b+38}" text-anchor="middle">${l.c.filter(c=>S.done[c.id]!=null).length}/${n}</text></a>`});s.innerHTML=h}
+
+/* lesson and practice lists */
+const item=(h,ic,e,a)=>`<li><a href="#${h}">${ic}<span class="en" lang="en">${sub(esc(e))}</span><span class="ar">${mx(a)}</span></a></li>`;
+const mark=(k,sp)=>flower(sp,{none:S.x[k]==null,bud:S.x[k]<.7});
+function vLes(id){const l=les(id);if(!l)return vHome();const nx=l.c.find(c=>S.done[c.id]==null)||l.c[0],m=(A,p)=>A.map((x,i)=>[x,i]).filter(x=>x[0].l==id);
+ return `<div class="wrap stack"><a class="btn" href="#home" style="justify-self:start">${arrow("b")}الدفتر</a><div><h1 class="en blk" lang="en">${esc(l.en)}</h1><p>${mx(l.ar)}</p><p class="sm mut en blk" lang="en">${l.file}</p></div><a class="btn go" href="#c-${nx.id}" style="justify-self:start">نبدأ من: ${en(nx.t)}</a>
+ <h2>البطاقات</h2><ul class="list">${l.c.map(c=>item("c-"+c.id,pic(c.id),c.t,c.ar)).join("")}</ul>
+ <h2>بعد البطاقات</h2><ul class="list">${TABLES.filter(t=>t.l==id).map(t=>item("tb-"+t.id,mark(t.id,id),t.t,"لا تخلط بينها: "+t.ar)).join("")}${LABELS.filter(t=>t.l==id).map(t=>item("lb-"+t.id,mark(t.id,id),t.t,"تسمية الرسمة: "+t.ar)).join("")}${m(WRITTEN).map(([w,i])=>item("w-"+i,mark("w"+i,id),w.q,w.ar)).join("")}${item("bp-"+id,mark("bp-"+id,id),"Blank page: "+l.name,"نفرّغ كل اللي في الراس عن الدرس")}</ul></div>`}
+const chips=()=>`<div class="chips" role="group" aria-label="الدرس">${[["all","الكل"],...LESSONS.map(l=>[l.id,l.name])].map(f=>`<button type="button" data-a="filt" data-v="${f[0]}" aria-pressed="${filt==f[0]}">${f[1]}</button>`).join("")}</div>`;
+const F=a=>a.map((x,i)=>[x,i]).filter(x=>filt=="all"||x[0].l==filt);
+const page=(h,p,b)=>`<div class="wrap stack"><div class="hf"><a class="btn" href="#train">${arrow("b")}التدريب</a></div><div><h1>${h}</h1>${p?`<p class="mut">${mx(p)}</p>`:""}</div>${b}</div>`;
+const list=(A,f)=>chips()+`<ul class="list">${F(A).map(([x,i])=>f(x,i)).join("")||"<li>ما فيه شي لهذا الدرس.</li>"}</ul>`;
+
+/* written question, table, diagram, blank page */
+function vW(i){const w=WRITTEN[i];if(!w)return vHome();const k="w"+i;return page("سؤال كتابي","",`<div class="panel"><p class="ask en blk" lang="en">${sub(esc(w.q))}</p><p>${mx(w.ar)}</p>${pad(k,"نكتب الجواب كامل")}${recall(k,w.p,"نكشف الجواب النموذجي")}${shown[k]?(fig(w.f)+`<button type="button" class="btn go" data-a="wdone" data-i="${i}">خلصت السؤال</button>`):""}</div><div class="row" style="justify-content:space-between">${i?`<a class="btn" href="#w-${i-1}">${arrow("b")}السابق</a>`:"<span></span>"}${WRITTEN[i+1]?`<a class="btn" href="#w-${i+1}">الجاي${arrow("f")}</a>`:""}</div>`)}
+function vTb(id){const t=TABLES.find(x=>x.id==id);if(!t)return vHome();let n=0;return page(mx(t.ar),"كلمتين تكفي في كل خانة، بالعربي أو بالإنجليزي.",`<p class="en blk" lang="en"><b>${esc(t.t)}</b></p><div class="cmp">${t.rows.map((r,i)=>`<fieldset><legend>${en(r[0])} · ${mx(r[1])}</legend><div class="g">${r[2].map((a,j)=>`<label for="b${n}"><span lang="en">${t.cols[j]}</span><input class="wr" id="b${n++}" data-r="${i}" data-c="${j}" autocapitalize="off" autocomplete="off" spellcheck="false"></label>`).join("")}</div></fieldset>`).join("")}</div><div class="row"><button type="button" class="btn go" data-a="tbchk" data-id="${id}">نشيّك الجدول</button></div>`)}
+function vLb(id){const d=LABELS.find(x=>x.id==id);if(!d)return vHome();return page(mx(d.ar),"نكتب اسم كل حرف على الرسمة بالإنجليزي.",`<div class="panel"><p class="en blk" lang="en"><b>${esc(d.t)}</b></p>${FIG[d.f](true)}<div class="lab">${d.a.map((a,i)=>`<label for="b${i}"><span class="n">${"ABCDEF"[i]}</span><span><input class="wr" id="b${i}" data-ans="${esc(a[0])}" data-ar="${esc(a[1])}" autocapitalize="off" autocomplete="off" spellcheck="false"></span><small>${mx(a[1])}</small></label>`).join("")}</div><div class="row"><button type="button" class="btn go" data-a="lbchk" data-id="${id}">نشيّك</button></div></div>`)}
+let bp=null;
+function vBp(id){const l=les(id),k="bp-"+id;if(!l)return vHome();if(!bp||bp.id!=id)bp={id,end:0};return page("فرّغ الصفحة","كل اللي نتذكره عن الدرس، بدون ما نفتح شي.",`<p class="en blk" lang="en"><b>${esc(l.en)}</b></p>${shown[k]?"":`<div class="row"><button type="button" class="btn" data-a="bpt">${bp.end?"الوقت شغال":"نشغّل 9 دقايق"}</button><span class="num" id="bpt" style="font-size:22px">9:00</span></div>`}<div class="panel">${pad(k,"أسماء، أرقام، قوانين، أي شي")}${shown[k]?`<h3>إيش اللي انكتب؟</h3><p class="sm mut">اللي بدون علامة هو الثغرة، والضغط على اسمه يفتح بطاقته.</p><ul class="pts" data-k="${k}">${l.c.map((c,i)=>`<li><label><input type="checkbox" id="p${i}" ${shown[k][i]?"checked":""}>${en(c.t)}<span class="ar">${mx(c.ar)} · <a href="#c-${c.id}">البطاقة</a></span></label></li>`).join("")}</ul><button type="button" class="btn go" data-a="bpdone" data-id="${id}">خلصت</button>`:`<div><button type="button" class="btn go" data-a="bprev" data-k="${k}" data-id="${id}" data-need="write">نقارن بالدرس</button> <span class="sm mut why"></span></div>`}</div>`)}
+
+/* rounds: words, numbers, calculations */
+const KIND={words:{h:"إملاء المصطلحات",n:10,mk:()=>F(WORDS).map(([w])=>({l:w.l,q:mx(w.ar),s:"",a:w.en,ok:v=>same(v,w.en)}))},nums:{h:"الأرقام",n:8,mk:()=>NUMS.filter(x=>filt=="all"||x[4]==filt).map(x=>({l:x[4],q:mx(x[0]),s:x[1],a:x[2],ok:v=>new RegExp(x[3]).test(norm(v).replace(/\s*(to|الى|لين)\s*/,"-").replace(/ /g,""))}))},calc:{h:"المسائل",n:12,seq:1,mk:()=>F(CALC).map(([x])=>({l:x.l,q:en(x.q,"blk"),s2:x.ar,s:x.u,a:x.a.toLocaleString("en-US",{maximumFractionDigits:6})+(x.u?" "+x.u:""),st:x.st,src:x.src,ok:v=>{const n=parseFloat(norm(v).replace(/ /g,""));return Math.abs(n-x.a)<=Math.abs(x.a)*.011}}))}};
+const newRound=k=>{const q=KIND[k].mk();round={k,q:(KIND[k].seq?q:shuf(q)).slice(0,KIND[k].n),i:0,miss:0,bad:false}};
+function vRound(k){if(!round||round.k!=k)newRound(k);const K=KIND[k],r=round,q=r.q[r.i];if(!r.q.length)return page(K.h,"",chips()+`<p>ما فيه أسئلة لهذا الدرس.</p>`);
+ if(!q)return page(K.h,"",chips()+bravo(r.q[0].l,`خلصت الجولة: ${en((r.q.length-r.miss)+" / "+r.q.length)} من أول مرة.`)+`<div class="row" style="justify-content:center"><button type="button" class="btn go" data-a="rnew">جولة جديدة</button>${r.miss?`<a class="btn" href="#miss">نراجع الأخطاء</a>`:""}</div>`);
+ return page(K.h,"",chips()+`<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${r.q.length}" aria-valuenow="${r.i}" aria-label="التقدم"><i style="width:${r.i/r.q.length*100}%"></i></div><form class="panel" id="rf"><p class="mut"><b class="num">${r.i+1} / ${r.q.length}</b></p><p class="ask">${q.q}</p>${q.s2?`<p>${mx(q.s2)}</p>`:""}${k=="calc"?`<p class="sm mut">${q.src?"أرقام من السلايد.":"أرقام المسألة من عندي على قوانين السلايدات."}</p>${pad("calc-"+r.i+"-"+q.l,"نكتب الحل خطوة خطوة")}`:""}<label for="ra">${k=="words"?"الكلمة بالإنجليزي":"الجواب"} ${q.s?en(q.s,"mut"):""}</label><input class="wr" id="ra" style="font-size:20px;width:100%" autocapitalize="off" autocomplete="off" spellcheck="false">${r.bad?`<p class="fix en" lang="en" style="font-size:18px">✗ ${esc(q.a)}</p>${q.st?`<div class="fm">${q.st.map(s=>sub(esc(s))).join("<br>")}</div>`:""}<p>نكتبها صح عشان نكمّل.</p>`:""}<div class="row"><button class="btn go">نشيّك</button>${r.bad?"":`<button type="button" class="btn" data-a="rshow">ما أتذكرها</button>`}</div></form>`)}
+const rMiss=()=>{const q=round.q[round.i];if(!round.bad){round.bad=true;round.miss++;if(round.k!="calc")addMiss(q.a,round.k=="nums"?q.q.replace(/<[^>]+>/g,"")+(q.s?" ("+q.s+")":""):q.q.replace(/<[^>]+>/g,""),round.k)}draw();$("#ra")?.focus()};
+
+/* mistakes, sheet, mock */
+function vMiss(){const m=Object.entries(S.miss);if(!m.length)return `<div class="wrap stack"><h1>أخطائي</h1><div class="panel"><p>ما فيه أخطاء محفوظة. أي كلمة تنكتب غلط في الفراغات أو الإملاء تجي هنا لحالها، ونكتبها ثلاث مرات.</p><a class="btn go" href="#words" style="justify-self:start">نبدأ جولة إملاء</a></div></div>`;
+ return `<div class="wrap stack"><h1>أخطائي</h1><p class="mut">كل كلمة نكتبها ثلاث مرات صح، وبعدها تطلع من القائمة.</p>${m.sort((a,b)=>b[1].n-a[1].n).map(([w,x],i)=>`<div class="panel ms" data-w="${esc(w)}"><p class="term en" lang="en" style="font-size:22px">${sub(esc(w))}</p><p>${mx(x.ar||"")}</p><div class="tiles" style="grid-template-columns:repeat(3,minmax(0,1fr))">${[0,1,2].map(j=>`<input class="wr mi" id="m${i}-${j}" aria-label="المرة ${j+1}" autocapitalize="off" autocomplete="off" spellcheck="false">`).join("")}</div></div>`).join("")}</div>`}
+let hide="ar";
+function vSheet(){return page("ورقة الحفظ","الضغط على الخانة المخفية يكشفها.",chips()+`<div class="row"><button type="button" class="btn" data-a="hide" data-v="ar" aria-pressed="${hide=="ar"}">${hide=="ar"?"نظهر العربي":"نخفي العربي"}</button><button type="button" class="btn" data-a="hide" data-v="en" aria-pressed="${hide=="en"}">${hide=="en"?"نظهر الإنجليزي":"نخفي الإنجليزي"}</button></div><table><thead><tr><th class="en" lang="en" style="text-align:left">English</th><th>العربي</th></tr></thead><tbody>${F(WORDS).map(([w])=>`<tr><td class="en" lang="en">${hide=="en"?`<button type="button" class="hid" data-a="peek" data-t="${esc(w.en)}" aria-label="نكشف الكلمة"></button>`:esc(w.en)}</td><td>${hide=="ar"?`<button type="button" class="hid" data-a="peek" data-t="${esc(w.ar)}" aria-label="نكشف المعنى"></button>`:mx(w.ar)}</td></tr>`).join("")}</tbody></table>`)}
+function newMock(){const b=shuf(CARDS.filter(c=>c.k=="m")).slice(0,10).map(c=>{const ps=parts(c.s),bs=ps.filter(p=>p.a),keep=bs[Math.random()*bs.length|0];return{l:c.l,s:ps.map(p=>p.a?(p==keep?`[[${p.a}]]`:p.a.split("|")[0]):p.t).join("")}});const w=[];for(const l of shuf(LESSONS)){if(w.length<4)w.push(shuf(WRITTEN.map((_,i)=>i).filter(i=>WRITTEN[i].l==l.id))[0])}
+ w.forEach((_,i)=>{delete S.dr["mk"+i];delete S.ink["mk"+i];delete shown["mk"+i]});mock={b,w,c:shuf(CALC.map((_,i)=>i)).slice(0,2),end:Date.now()+24e5,done:false,v:{}}}
+function vMock(){if(!mock)return page("اختبار كتابي","شكل الاختبار الحقيقي ما هو مكتوب في السلايدات. هذا تجريبي من عندي على محتواها.",`<div class="panel"><ul style="margin:0;padding-inline-start:20px"><li>10 فراغات، كل واحد بدرجة</li><li>4 أسئلة كتابية، كل واحد بـ 4 درجات</li><li>مسألتين، كل وحدة بدرجتين</li></ul><p>المجموع 30 درجة في 40 دقيقة. الأجوبة ما تطلع إلا في الآخر.</p><button type="button" class="btn go" data-a="mstart" style="justify-self:start">نبدأ الاختبار</button>${S.x.mock!=null?`<p>آخر درجة: <b class="num">${S.x.mock} / 30</b></p>`:""}</div>`);
+ const M=mock,D=M.done;let n=0;const sc=D?mockScore():null;
+ return page("اختبار كتابي","",(D?bravo("ce",`خلصت الاختبار. الدرجة ${en(sc.t+" / 30")}. ${sc.low?`نبدأ المراجعة من ${en(les(sc.low).name)}.`:""}`)+`<p class="sm mut">درجة الأسئلة الكتابية تتغير مع العلامات تحت.</p>`:`<p class="tm on" style="width:fit-content;padding:6px 14px" id="mkt">40:00</p>`)+
+ `<div class="panel"><h2>نكمّل الفراغ</h2>${M.b.map((q,i)=>D?`<p class="fill" lang="en" style="line-height:2">${parts(q.s).map(p=>p.a?`<b style="color:var(--${M.r[i]?"good":"bad"})">${M.r[i]?"✓":"✗"} ${esc(p.a.split("|")[0])}</b>${M.r[i]?"":(M.v["b"+i]?` <s class="mut">${esc(M.v["b"+i])}</s>`:"")}`:sub(esc(p.t))).join("")}</p>`:blanks(q.s,n++).replace("<input",`<input value="${esc(M.v["b"+i]||"")}" data-mk="b${i}"`)).join("")}</div>`+
+ M.w.map((w,i)=>`<div class="panel"><h2>سؤال كتابي ${en(String(i+1))}</h2><p class="ask en blk" lang="en">${sub(esc(WRITTEN[w].q))}</p>${pad("mk"+i,"")}${D?recall("mk"+i,WRITTEN[w].p):""}</div>`).join("")+
+ `<div class="panel"><h2>مسائل</h2>${M.c.map((c,i)=>`<div><p class="en blk" lang="en">${sub(esc(CALC[c].q))}</p>${D?`<p><b style="color:var(--${M.cr[i]?"good":"bad"})">${M.cr[i]?"✓ صح":"✗ كتبنا: "+esc(M.v["c"+i]||"فاضي")}</b></p><div class="fm">${CALC[c].st.map(s=>sub(esc(s))).join("<br>")}</div>`:`<input class="wr" id="mc${i}" data-mk="c${i}" value="${esc(M.v["c"+i]||"")}" aria-label="جواب المسألة ${i+1}" autocomplete="off"> ${en(CALC[c].u)}`}</div>`).join("")}</div>`+(D?`<button type="button" class="btn go" data-a="mnew">اختبار جديد</button>`:`<button type="button" class="btn go" data-a="mend">نسلّم الورقة</button>`))}
+function mockScore(){const M=mock,by={};const add=(l,g,o)=>{(by[l]||(by[l]=[0,0]))[0]+=g;by[l][1]+=o};M.b.forEach((q,i)=>add(q.l,+M.r[i],1));M.c.forEach((c,i)=>add(CALC[c].l,M.cr[i]?2:0,2));M.w.forEach((w,i)=>add(WRITTEN[w].l,share("mk"+i)*4,4));const v=Object.entries(by),t=Math.round(v.reduce((a,x)=>a+x[1][0],0)*2)/2,low=v.sort((a,b)=>a[1][0]/a[1][1]-b[1][0]/b[1][1])[0];S.x.mock=t;save();return{t,low:low[1][0]<low[1][1]?low[0]:null}}
+function endMock(){const M=mock;M.r=M.b.map((q,i)=>same(M.v["b"+i]||"",parts(q.s).find(p=>p.a).a));M.b.forEach((q,i)=>{if(!M.r[i]){const a=parts(q.s).find(p=>p.a).a.split("|")[0];addMiss(a,meaning(a),"mock")}});M.cr=M.c.map((c,i)=>{const n=parseFloat(norm(M.v["c"+i]||"").replace(/ /g,""));return Math.abs(n-CALC[c].a)<=Math.abs(CALC[c].a)*.011});M.w.forEach((w,i)=>shown["mk"+i]=hits("mk"+i,WRITTEN[w].p));M.done=true;save();draw();scrollTo(0,0)}
+const meaning=a=>{const f=flat(a),w=WORDS.find(w=>flat(w.en)==f)||WORDS.find(w=>w.en.toLowerCase().split(" ").some(x=>near(flat(x),f)));return w?w.ar:""};
+
+/* router */
+const V={home:vHome,train:()=>`<div class="wrap stack"><h1>التدريب</h1>${tiles()}</div>`,written:()=>page("أسئلة كتابية","الأسئلة والأجوبة من عندي على كلام السلايدات.",list(WRITTEN,(w,i)=>item("w-"+i,mark("w"+i,w.l),w.q,w.ar))),tables:()=>page("جداول المقارنة","",list(TABLES,t=>item("tb-"+t.id,mark(t.id,t.l),t.t,t.ar))),labels:()=>page("تسمية الرسومات","",list(LABELS,t=>item("lb-"+t.id,mark(t.id,t.l),t.t,t.ar))),blank:()=>page("فرّغ الصفحة","",`<ul class="list">${LESSONS.map(l=>item("bp-"+l.id,mark("bp-"+l.id,l.id),l.en,l.ar)).join("")}</ul>`),words:()=>vRound("words"),nums:()=>vRound("nums"),calc:()=>vRound("calc"),miss:vMiss,sheet:vSheet,mock:vMock};
+function draw(){const h=location.hash.slice(1)||"home",m=h.match(/^(c|les|w|tb|lb|bp)-(.+)$/);view=h;main.innerHTML=m?({c:vCard,les:vLes,w:x=>vW(+x),tb:vTb,lb:vLb,bp:vBp})[m[1]](m[2]):(V[h]||vHome)();
+ $$("[data-demo]",main).forEach(e=>e.dataset.demo=="pi"?piDemo(e):treeDemo(e));wirePads(main);gate();garden();nav();document.body.classList.toggle("focus",S.focus);$("#fb").setAttribute("aria-pressed",S.focus)}
+function nav(){const t=/^(home|les|c-)/.test(view)||!view?"home":view=="miss"?"miss":"train";$$("nav a").forEach(a=>a.dataset.n==t?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));const n=Object.keys(S.miss).length;$("#mc").textContent=n?`(${n})`:""}
+const go=()=>{draw();scrollTo(0,0);main.focus({preventScroll:true})};addEventListener("hashchange",go);
+const gro=new ResizeObserver(garden);gro.observe(main);
+const passStep=(i,t)=>{const s=S.st[cur.id];s.ok[i]=1;s.n=i+1;save();say(t,cur.l);go()};
+const xdone=(k,v,l,t)=>{S.x[k]=v;save();say(t,l)};
+
+/* actions */
+const A={
+ mode(b){S.mode=b.dataset.v;save();const k=b.closest(".pad").dataset.k;draw();$(`[data-k="${k}"] [data-v="${S.mode}"]`)?.focus()},
+ undo(b){const p=b.closest(".pad");(S.ink[p.dataset.k]||[]).pop();$("canvas",p).redraw();save();gate()},wipe(b){const p=b.closest(".pad");S.ink[p.dataset.k]=[];$("canvas",p).redraw();save();gate()},
+ step(b){S.st[cur.id].n=+b.dataset.v;save();go()},copied(){passStep(0,"خلص النسخ. الحين الفراغات")},
+ chk(){const c=cur;if(check($$(".fill .wr"),i=>same(i.value,i.dataset.ans),i=>i.dataset.ans.split("|")[0],i=>{const a=i.dataset.ans.split("|")[0];addMiss(a,meaning(a),c.id)}))passStep(1,"كل الفراغات صح. باقي الذاكرة")},
+ reveal(b){const k=b.dataset.k,p=k.startsWith("w")?WRITTEN[+k.slice(1)].p:cur.p;shown[k]=hits(k,p);const y=scrollY;draw();scrollTo(0,y);$(".pts input")?.focus({preventScroll:true})},
+ finish(){const k=cur.id+"-r",v=share(k);S.done[cur.id]=v;delete shown[k];if(S.goal&&S.goal.d<S.goal.n)S.goal.d++;passStep(2,`${en(cur.t)}`);$("#live").innerHTML="";if(S.goal&&S.goal.d==S.goal.n){say("وصلنا هدف الجلسة",cur.l);S.goal=null;save()}},
+ again(){delete S.dr[cur.id+"-r"];delete S.ink[cur.id+"-r"];delete shown[cur.id+"-r"];S.st[cur.id].n=2;save();go()},
+ valve(){valveInj=!valveInj;const y=scrollY;draw();scrollTo(0,y);$("[data-a=valve]").focus({preventScroll:true})},
+ filt(b){filt=b.dataset.v;round=null;draw();$(`[data-a=filt][data-v="${filt}"]`)?.focus()},
+ wdone(b){const i=+b.dataset.i,k="w"+i,v=share(k);const w=WRITTEN[i];delete shown[k];S.x[k]=v;save();main.innerHTML=page("سؤال كتابي","",bravo(w.l,`جاوبنا ${en(Math.round(v*w.p.length)+" / "+w.p.length)} نقاط.`,v<.7)+`<div class="row" style="justify-content:center"><button type="button" class="btn" data-a="wagain" data-k="${k}">نعيد السؤال</button>${WRITTEN[i+1]?`<a class="btn go" href="#w-${i+1}">السؤال الجاي${arrow("f")}</a>`:`<a class="btn go" href="#train">التدريب</a>`}</div>`);scrollTo(0,0)},
+ wagain(b){delete S.dr[b.dataset.k];delete S.ink[b.dataset.k];go()},
+ tbchk(b){const t=TABLES.find(x=>x.id==b.dataset.id),I=$$(".cmp .wr"),first=I.filter(i=>!i.dataset.m).length;if(check(I,i=>i.value.trim()&&new RegExp(t.rows[i.dataset.r][3][i.dataset.c]).test(norm(i.value)),i=>t.rows[i.dataset.r][2][i.dataset.c])){xdone(t.id,I.filter(i=>!i.dataset.m).length/I.length,t.l,"الجدول كامل");b.parentElement.outerHTML=bravo(t.l,`عبّينا الجدول: ${en(I.filter(i=>!i.dataset.m).length+" / "+I.length)} من أول مرة.`);$(".brv").scrollIntoView({block:"center"})}},
+ lbchk(b){const d=LABELS.find(x=>x.id==b.dataset.id),I=$$(".lab .wr");if(check(I,i=>same(i.value,i.dataset.ans),i=>i.dataset.ans.split("|")[0],i=>addMiss(i.dataset.ans.split("|")[0],i.dataset.ar,d.id))){const g=I.filter(i=>!i.dataset.m).length;xdone(d.id,g/I.length,d.l,"الرسمة كاملة");b.parentElement.outerHTML=bravo(d.l,`سمّينا ${en(g+" / "+I.length)} من أول مرة.`);$(".brv").scrollIntoView({block:"center"})}},
+ bpt(){if(!bp.end)bp.end=Date.now()+54e4;draw();$("textarea")?.focus()},
+ bprev(b){const l=les(b.dataset.id),k=b.dataset.k;shown[k]=l.c.map(c=>hits(k,c.p).filter(Boolean).length>=2);bp.end=0;draw()},
+ bpdone(b){const l=les(b.dataset.id),k="bp-"+l.id,a=shown[k],g=a.filter(Boolean).length;S.x[k]=g/a.length;save();const gaps=l.c.filter((_,i)=>!a[i]);delete shown[k];main.innerHTML=page("فرّغ الصفحة","",bravo(l.id,`طلع من الراس ${en(g+" / "+a.length)} موضوع.`,g/a.length<.7)+(gaps.length?`<h2>الثغرات</h2><ul class="list">${gaps.map(c=>item("c-"+c.id,pic(c.id),c.t,c.ar)).join("")}</ul>`:""));scrollTo(0,0)},
+ rnew(){newRound(round.k);draw();$("#ra")?.focus()},rshow(){rMiss()},
+ hide(b){hide=hide==b.dataset.v?"":b.dataset.v;const y=scrollY;draw();scrollTo(0,y)},peek(b){b.outerHTML=esc(b.dataset.t)},
+ mstart(){newMock();save();go()},mnew(){mock=null;save();go()},mend(){const e=mock.b.filter((_,i)=>!mock.v["b"+i]).length;ask("نسلّم الورقة؟",e?`فيه ${en(String(e))} فراغات فاضية.`:"بعد التسليم تطلع الأجوبة.","نسلّم",endMock)},
+ reset(){ask("نمسح كل التقدم؟","الورود والكتابة والأخطاء كلها تروح، وما ترجع.","نمسح",()=>{S={v:1,done:{},st:{},dr:{},miss:{},x:{},mode:S.mode,ink:{},notes:S.notes,date:S.date,last:"",tm:{},goal:null,focus:false};shown={};mock=null;flush();go()})},
+ close(){dlg.close()}};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(b&&!b.disabled)A[b.dataset.a]?.(b)});
+main.addEventListener("input",e=>{const t=e.target;if(t.tagName=="TEXTAREA"){S.dr[t.id.slice(2)]=t.value;save();gate()}if(t.dataset.mk){mock.v[t.dataset.mk]=t.value;save()}
+ if(t.classList.contains("mi")){const p=t.closest(".ms"),I=$$(".mi",p),w=p.dataset.w;const ok=flat(t.value)==flat(w)||(flat(w).startsWith("10")&&same(t.value,w));t.classList.toggle("ok",ok);if(ok){t.readOnly=true;const n=I.find(i=>!i.classList.contains("ok"));if(n)n.focus();else{const nx=p.nextElementSibling;delete S.miss[w];save();say(en(w)+" ثلاث مرات صح","ce");p.remove();nav();nx?$(".mi",nx)?.focus():draw()}}}});
+main.addEventListener("change",e=>{const t=e.target;if(t.id=="exd"){S.date=t.value;save();draw()}const u=t.closest(".pts");if(u){shown[u.dataset.k][+t.id.slice(1)]=t.checked;if(view=="mock"){const b=$(".brv p");const s=mockScore();b.innerHTML=`خلصت الاختبار. الدرجة ${en(s.t+" / 30")}.`}}});
+main.addEventListener("submit",e=>{e.preventDefault();const q=round.q[round.i],v=$("#ra").value;if(!v.trim())return say("نكتب الجواب أول");if(q.ok(v)||(round.bad&&flat(v)==flat(q.a))){const l=q.l,sp=round.k=="words"&&flat(v)!=flat(q.a);round.i++;round.bad=false;say(round.i>=round.q.length?"خلصت الجولة":sp?"صح، والإملاء: "+en(q.a):"صح",l);draw();$("#ra")?.focus()}else rMiss()});
+addEventListener("keydown",e=>{const f=e.target.matches?.("input,textarea,select");if(e.key=="Enter"&&e.target.matches?.(".wr:not(#ra):not(.mi)")){e.preventDefault();const I=$$(".wr:not(.ok)",main),n=I[I.indexOf(e.target)+1];n?n.focus():$("[data-a=chk],[data-a=tbchk],[data-a=lbchk]")?.click()}
+ if(e.key=="Enter"&&(e.ctrlKey||e.metaKey))$(".btn.go:not([disabled])",main)?.click();
+ if(!f&&!dlg.open&&cur&&/^c-/.test(view)&&/^Arrow(Left|Right)$/.test(e.key)){const n=CARDS[CARDS.indexOf(cur)+(e.key=="ArrowLeft"?1:-1)];if(n)location.hash="c-"+n.id}});
+
+/* dialogs, notes, focus, timer */
+let yes=null;const open=h=>{dlg.innerHTML=h;if(!dlg.open)dlg.showModal()};
+const ask=(t,p,y,f)=>{yes=f;open(`<div class="stack"><h2>${t}</h2><p>${p}</p><div class="row"><button type="button" class="btn go" id="yes">${y}</button><button type="button" class="btn" data-a="close">لا، نرجع</button></div></div>`)};
+dlg.addEventListener("click",e=>{if(e.target.id=="yes"){dlg.close();yes?.()}if(e.target==dlg)dlg.close()});
+$("#nb").onclick=()=>{const L=()=>S.notes.map((n,i)=>`<li>${esc(n)} <button type="button" class="ic" style="display:inline-grid" data-d="${i}" aria-label="نحذف الفكرة">✕</button></li>`).join("");open(`<div class="stack"><h2>فكرة طلعت فجأة؟</h2><label for="nt">نكتبها هنا ونرجع للمذاكرة. تستنانا بعدين.</label><textarea id="nt" dir="auto"></textarea><div class="row"><button type="button" class="btn go" id="ns">نحفظها ونكمّل</button><button type="button" class="btn" data-a="close">نرجع</button></div><ul id="nl" style="margin:0;padding-inline-start:18px">${L()}</ul></div>`);
+ $("#ns").onclick=()=>{const v=$("#nt").value.trim();if(v){S.notes.unshift(v);save();say("انحفظت. نكمّل")}dlg.close()};$("#nl").onclick=e=>{const d=e.target.dataset.d;if(d!=null){S.notes.splice(d,1);save();$("#nl").innerHTML=L()}}};
+$("#fb").onclick=()=>{S.focus=!S.focus;save();draw();say(S.focus?"وضع التركيز شغال":"رجعت القوايم")};
+let ax;const beep=()=>{try{ax=ax||new AudioContext;[0,.25,.5].forEach(t=>{const o=ax.createOscillator(),g=ax.createGain();o.frequency.value=660;g.gain.setValueAtTime(.12,ax.currentTime+t);g.gain.exponentialRampToValueAtTime(.001,ax.currentTime+t+.2);o.connect(g).connect(ax.destination);o.start(ax.currentTime+t);o.stop(ax.currentTime+t+.21)})}catch(e){}};
+const mmss=ms=>{const s=Math.max(0,Math.ceil(ms/1e3));return (s/60|0)+":"+String(s%60).padStart(2,"0")};
+$("#tm").onclick=()=>{const t=S.tm;try{ax=ax||new AudioContext}catch(e){}if(t.end){return open(`<div class="stack"><h2>${t.brk?"وقت الراحة":"الجلسة شغالة"}</h2>${S.goal?`<p>الهدف: <b class="num">${S.goal.d} / ${S.goal.n}</b> بطاقات</p>`:""}<div class="row"><button type="button" class="btn go" data-a="close">نكمّل</button><button type="button" class="btn" id="ts">نوقف المؤقت</button></div></div>`),$("#ts").onclick=()=>{S.tm={};S.goal=null;save();dlg.close();tick()}}
+ open(`<div class="stack"><h2>جلسة 25 دقيقة</h2><label for="gl">كم بطاقة نخلص فيها؟</label><select id="gl">${[2,3,4,5,6,8].map(n=>`<option ${n==4?"selected":""}>${n}</option>`).join("")}</select><div class="row"><button type="button" class="btn go" id="ts">نبدأ</button><button type="button" class="btn" data-a="close">بعدين</button></div></div>`);
+ $("#ts").onclick=()=>{S.goal={n:+$("#gl").value,d:0};S.tm={end:Date.now()+15e5};save();dlg.close();tick()}};
+function tick(){const t=S.tm,b=$("#tm");b.textContent=t.end?mmss(t.end-Date.now()):"25:00";b.classList.toggle("on",!!t.end);
+ if(t.end&&Date.now()>=t.end){beep();if(t.brk){S.tm={};open(`<div class="stack"><h2>خلصت الراحة</h2><button type="button" class="btn go" data-a="close">نرجع للكتابة</button></div>`)}else{S.tm={end:Date.now()+3e5,brk:1};open(`<div class="stack">${bravo("ce","25 دقيقة تركيز كاملة.")}<p>الحين 5 دقايق راحة: موية، تمدد، وبدون سوشال.</p><button type="button" class="btn go" data-a="close">تمام</button></div>`)}save()}
+ const q=$("#bpt");if(q&&bp?.end){q.textContent=mmss(bp.end-Date.now());if(Date.now()>=bp.end){bp.end=0;beep();say("خلصت الـ 9 دقايق. نقارن بالدرس")}}
+ const m=$("#mkt");if(m&&mock&&!mock.done){m.textContent=mmss(mock.end-Date.now());if(Date.now()>=mock.end){beep();endMock()}}}
+setInterval(tick,1000);
+
+/* a new version of the page keeps what was being written */
+const start=d=>{if(d&&d.S){S=Object.assign(S,d.S);shown=d.shown||{};mock=d.mock||null}draw();tick()};
+window.claude?.hot?.snapshot?.(()=>({S,shown,mock}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}</script></body></html>

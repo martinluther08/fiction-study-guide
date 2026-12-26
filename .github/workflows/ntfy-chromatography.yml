@@ -1,0 +1,40 @@
+# Sends phone notifications about the chromatography notebook through ntfy.sh.
+# The topic name works like a password, so it is read from the repository
+# secret NTFY_TOPIC. Without that secret the job does nothing.
+name: ntfy chromatography
+
+on:
+  schedule:
+    - cron: "13 14 * * *" # every day at 17:13 in Riyadh (UTC+3)
+  push:
+    branches: [main]
+    paths: ["chromatography/**"]
+  workflow_dispatch: # the "Run workflow" button, for a test
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Send to ntfy
+        env:
+          TOPIC: ${{ secrets.NTFY_TOPIC }}
+          EVENT: ${{ github.event_name }}
+          SITE: https://martinluther08.github.io/fiction-study-guide/chromatography/
+          SERVER: https://ntfy.sh
+        run: |
+          if [ -z "$TOPIC" ]; then
+            echo "::notice::NTFY_TOPIC is not set yet, so nothing was sent."
+            exit 0
+          fi
+          case "$EVENT" in
+            schedule) title="وقت الدفتر"; msg="أربع بطاقات بس اليوم. زر «نكمّل» يفتح من آخر مكان." ;;
+            push) title="دفتر الكروماتوغرافي"; msg="نزل تحديث جديد على الدفتر." ;;
+            *) title="دفتر الكروماتوغرافي"; msg="التنبيهات شغالة. الضغط هنا يفتح الدفتر." ;;
+          esac
+          jq -n --arg topic "$TOPIC" --arg title "$title" --arg message "$msg" --arg click "$SITE" \
+            '{$topic, $title, $message, $click, tags: ["cherry_blossom"]}' |
+            curl -fsS --retry 4 --retry-delay 20 --retry-all-errors -H "Content-Type: application/json" -d @- "$SERVER" > /dev/null
+          echo "Sent."
